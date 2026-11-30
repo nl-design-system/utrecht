@@ -61,9 +61,9 @@ export const OuterMargins: Story = {
           <table>
             <tbody>
               <tr>
-                <td>
+                <th scope="row">
                   <p>Uittreksel</p>
-                </td>
+                </th>
                 <td>
                   <p>€ 12,50</p>
                 </td>
