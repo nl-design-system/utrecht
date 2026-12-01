@@ -203,6 +203,10 @@ export namespace Components {
     }
     interface UtrechtIcon {
     }
+    interface UtrechtIconAanmelden {
+    }
+    interface UtrechtIconActueel {
+    }
     interface UtrechtIconAfspraakMaken {
     }
     interface UtrechtIconAfval {
@@ -219,25 +223,53 @@ export namespace Components {
     }
     interface UtrechtIconAfvalkalender {
     }
+    interface UtrechtIconAirborne {
+    }
     interface UtrechtIconAlleen {
+    }
+    interface UtrechtIconArmoede {
     }
     interface UtrechtIconArrow {
     }
+    interface UtrechtIconAsbest {
+    }
+    interface UtrechtIconAttentie {
+    }
     interface UtrechtIconAuto {
     }
+    interface UtrechtIconBed {
+    }
+    interface UtrechtIconBedrijventerrein {
+    }
     interface UtrechtIconBegroting {
+    }
+    interface UtrechtIconBelOns {
+    }
+    interface UtrechtIconBericht {
+    }
+    interface UtrechtIconBeschermdWonen {
     }
     interface UtrechtIconBestemmingsplan {
     }
     interface UtrechtIconBetaaldatum {
     }
+    interface UtrechtIconBevolking {
+    }
+    interface UtrechtIconBevrijding {
+    }
     interface UtrechtIconBewijsstukken {
     }
+    interface UtrechtIconBezwaar {
+    }
     interface UtrechtIconBijstand {
+    }
+    interface UtrechtIconBijzondereBijstand {
     }
     interface UtrechtIconBlad {
     }
     interface UtrechtIconBluesky {
+    }
+    interface UtrechtIconBomen {
     }
     interface UtrechtIconBouwProjecten {
     }
@@ -245,19 +277,23 @@ export namespace Components {
     }
     interface UtrechtIconBrandgevaar {
     }
+    interface UtrechtIconBrief {
+    }
     interface UtrechtIconBriefBetalen {
     }
+    interface UtrechtIconBurgemeester {
+    }
     interface UtrechtIconBuurtcentra {
+    }
+    interface UtrechtIconChat {
     }
     interface UtrechtIconCheckmark {
     }
     interface UtrechtIconChevronDown {
     }
     interface UtrechtIconChevronLeft {
-        "direction": string;
     }
     interface UtrechtIconChevronRight {
-        "direction": string;
     }
     interface UtrechtIconChevronUp {
     }
@@ -266,6 +302,12 @@ export namespace Components {
     interface UtrechtIconCoffee {
     }
     interface UtrechtIconCollegeBW {
+    }
+    interface UtrechtIconComputer {
+    }
+    interface UtrechtIconComputerregeling {
+    }
+    interface UtrechtIconContactGemeente {
     }
     interface UtrechtIconContainer {
     }
@@ -287,6 +329,8 @@ export namespace Components {
     }
     interface UtrechtIconCross {
     }
+    interface UtrechtIconCultuur {
+    }
     interface UtrechtIconDakloos {
     }
     interface UtrechtIconDementie {
@@ -295,7 +339,11 @@ export namespace Components {
     }
     interface UtrechtIconDocumenten {
     }
+    interface UtrechtIconDossier {
+    }
     interface UtrechtIconDuurzaam {
+    }
+    interface UtrechtIconEconomie {
     }
     interface UtrechtIconEenzaamheid {
     }
@@ -309,6 +357,12 @@ export namespace Components {
     }
     interface UtrechtIconEnergietransitie {
     }
+    interface UtrechtIconEnquete {
+    }
+    interface UtrechtIconErfgoed {
+    }
+    interface UtrechtIconErfpacht {
+    }
     interface UtrechtIconError {
     }
     interface UtrechtIconEvenementen {
@@ -321,25 +375,41 @@ export namespace Components {
     }
     interface UtrechtIconFlickr {
     }
+    interface UtrechtIconFormulier {
+    }
     interface UtrechtIconGeboorte {
+    }
+    interface UtrechtIconGebruiker {
     }
     interface UtrechtIconGebruikerCentraal {
     }
     interface UtrechtIconGebruikerIngelogd {
     }
+    interface UtrechtIconGebruikersvraag {
+    }
     interface UtrechtIconGegevenswoordenboek {
     }
+    interface UtrechtIconGeld {
+    }
     interface UtrechtIconGeluid {
+    }
+    interface UtrechtIconGemeente {
     }
     interface UtrechtIconGemeenteLocatie {
     }
     interface UtrechtIconGemeenteraad {
     }
+    interface UtrechtIconGemeenteraadsvergadering {
+    }
     interface UtrechtIconGereedschap {
+    }
+    interface UtrechtIconGevondenvoorwerpen {
     }
     interface UtrechtIconGezicht {
     }
     interface UtrechtIconGezin {
+    }
+    interface UtrechtIconGezondheid {
     }
     interface UtrechtIconGlasAfval {
     }
@@ -357,7 +427,13 @@ export namespace Components {
     }
     interface UtrechtIconHerdenking {
     }
+    interface UtrechtIconHond {
+    }
     interface UtrechtIconHondenbelasting {
+    }
+    interface UtrechtIconHoogbouw {
+    }
+    interface UtrechtIconHoogwater {
     }
     interface UtrechtIconHoreca {
     }
@@ -381,15 +457,23 @@ export namespace Components {
     }
     interface UtrechtIconIdee {
     }
+    interface UtrechtIconIdkaart {
+    }
     interface UtrechtIconInformatie {
     }
     interface UtrechtIconInformation {
+    }
+    interface UtrechtIconInkomen {
+    }
+    interface UtrechtIconInloggen {
     }
     interface UtrechtIconInnovatie {
     }
     interface UtrechtIconInspraakInwoners {
     }
     interface UtrechtIconInstagram {
+    }
+    interface UtrechtIconIsolatie {
     }
     interface UtrechtIconKalender {
     }
@@ -399,7 +483,13 @@ export namespace Components {
     }
     interface UtrechtIconKlachten {
     }
+    interface UtrechtIconKopenVerkopen {
+    }
     interface UtrechtIconKroon {
+    }
+    interface UtrechtIconLaadStation {
+    }
+    interface UtrechtIconLaadenEnLossen {
     }
     interface UtrechtIconLaadpaal {
     }
@@ -409,9 +499,15 @@ export namespace Components {
     }
     interface UtrechtIconLantaarnpaalOud {
     }
+    interface UtrechtIconLeerlingenvervoer {
+    }
     interface UtrechtIconLeren {
     }
     interface UtrechtIconLetOp {
+    }
+    interface UtrechtIconLevensloop {
+    }
+    interface UtrechtIconLiefdadigheid {
     }
     interface UtrechtIconLinkedin {
     }
@@ -421,13 +517,21 @@ export namespace Components {
     }
     interface UtrechtIconListNumber {
     }
+    interface UtrechtIconLocatie {
+    }
     interface UtrechtIconLoupe {
     }
     interface UtrechtIconMail {
     }
+    interface UtrechtIconManege {
+    }
     interface UtrechtIconMarkt {
     }
+    interface UtrechtIconMarktgelden {
+    }
     interface UtrechtIconMastodon {
+    }
+    interface UtrechtIconMeeuwenoverlast {
     }
     interface UtrechtIconMelding {
     }
@@ -459,11 +563,29 @@ export namespace Components {
     }
     interface UtrechtIconMobiliteit {
     }
+    interface UtrechtIconMonitorAgrofood {
+    }
+    interface UtrechtIconMonitorDuurzaamheid {
+    }
+    interface UtrechtIconMonitorSociaal {
+    }
+    interface UtrechtIconMonitorVirus {
+    }
+    interface UtrechtIconMonitorWoningmarkt {
+    }
+    interface UtrechtIconMonument {
+    }
+    interface UtrechtIconMonumentWoning {
+    }
+    interface UtrechtIconMuseum {
+    }
     interface UtrechtIconNatuur {
     }
     interface UtrechtIconNieuwHuis {
     }
     interface UtrechtIconNieuwsbrief {
+    }
+    interface UtrechtIconNieuwsbriefDigitaal {
     }
     interface UtrechtIconNummerbord {
     }
@@ -471,7 +593,11 @@ export namespace Components {
     }
     interface UtrechtIconOmgeving {
     }
+    interface UtrechtIconOmgevingsvergunning {
+    }
     interface UtrechtIconOmgevingsvisie {
+    }
+    interface UtrechtIconOmgevingsvisie1 {
     }
     interface UtrechtIconOmgevingswet {
     }
@@ -479,11 +605,23 @@ export namespace Components {
     }
     interface UtrechtIconOndernemen {
     }
+    interface UtrechtIconOnderscheidingen {
+    }
+    interface UtrechtIconOnderwijs {
+    }
+    interface UtrechtIconOnderwijsBasis {
+    }
+    interface UtrechtIconOnderwijsHoger {
+    }
     interface UtrechtIconOpeningstijden {
+    }
+    interface UtrechtIconOpeningstijden1 {
     }
     interface UtrechtIconOverDeStad {
     }
     interface UtrechtIconOverlijden {
+    }
+    interface UtrechtIconOverlijden1 {
     }
     interface UtrechtIconPanden {
     }
@@ -491,7 +629,11 @@ export namespace Components {
     }
     interface UtrechtIconParkeerkaart {
     }
+    interface UtrechtIconParkeerplattegrond {
+    }
     interface UtrechtIconParkeervergunning {
+    }
+    interface UtrechtIconParkeervoorzieningGehandicapten {
     }
     interface UtrechtIconParken {
     }
@@ -499,11 +641,17 @@ export namespace Components {
     }
     interface UtrechtIconParkerenBedrijven {
     }
+    interface UtrechtIconParkerenBedrijvenExtra {
+    }
     interface UtrechtIconParkerenBetaalautomaat {
     }
     interface UtrechtIconParkerenBetalen {
     }
+    interface UtrechtIconParticipatie {
+    }
     interface UtrechtIconParticipatieCampagne {
+    }
+    interface UtrechtIconParticipatieChecklist {
     }
     interface UtrechtIconParticipatieLike {
     }
@@ -511,11 +659,21 @@ export namespace Components {
     }
     interface UtrechtIconPaspoort {
     }
+    interface UtrechtIconPaspoortIdkaart {
+    }
+    interface UtrechtIconPaspoortInternationaal {
+    }
     interface UtrechtIconPhone {
     }
     interface UtrechtIconPinterest {
     }
+    interface UtrechtIconPlattegrond {
+    }
     interface UtrechtIconPolarisatie {
+    }
+    interface UtrechtIconPolitiek {
+    }
+    interface UtrechtIconPortemonnee {
     }
     interface UtrechtIconPresentatie {
     }
@@ -523,15 +681,35 @@ export namespace Components {
     }
     interface UtrechtIconReadAloud {
     }
+    interface UtrechtIconReclame {
+    }
+    interface UtrechtIconReclamebelasting {
+    }
+    interface UtrechtIconRecreatie {
+    }
+    interface UtrechtIconRecylce {
+    }
+    interface UtrechtIconRekenhulp {
+    }
     interface UtrechtIconReport {
     }
     interface UtrechtIconRijbewijs {
     }
+    interface UtrechtIconRiool {
+    }
     interface UtrechtIconRioolheffing {
+    }
+    interface UtrechtIconRioolwerkzaamheden {
+    }
+    interface UtrechtIconRoerendeZaakbelasting {
     }
     interface UtrechtIconRolstoel {
     }
     interface UtrechtIconSchildGemeenteUtrecht {
+    }
+    interface UtrechtIconSchoolkostenregeling {
+    }
+    interface UtrechtIconSchuldhulpverlening {
     }
     interface UtrechtIconSearch {
     }
@@ -543,13 +721,19 @@ export namespace Components {
     }
     interface UtrechtIconSport {
     }
+    interface UtrechtIconSport1 {
+    }
     interface UtrechtIconSportEnCultuur {
+    }
+    interface UtrechtIconSportEnMuziek {
     }
     interface UtrechtIconSportVoetbal {
     }
     interface UtrechtIconStandaardProjecten {
     }
     interface UtrechtIconStookverbod {
+    }
+    interface UtrechtIconStookverbod1 {
     }
     interface UtrechtIconStraatintimidatie {
     }
@@ -569,25 +753,41 @@ export namespace Components {
     }
     interface UtrechtIconToeslag {
     }
+    interface UtrechtIconTram {
+    }
     interface UtrechtIconTrein {
     }
     interface UtrechtIconTrouwen {
     }
+    interface UtrechtIconTuinbouw {
+    }
     interface UtrechtIconTwitter {
     }
+    interface UtrechtIconUittreksel {
+    }
     interface UtrechtIconUser {
+    }
+    interface UtrechtIconUwGemeente {
     }
     interface UtrechtIconUwWijk {
     }
     interface UtrechtIconVaccinatie {
     }
+    interface UtrechtIconVeerboot {
+    }
     interface UtrechtIconVeiligeWijk {
     }
+    interface UtrechtIconVeiligheid {
+    }
     interface UtrechtIconVergaderen {
+    }
+    interface UtrechtIconVergaderenDigitaal {
     }
     interface UtrechtIconVergaderendigitaal {
     }
     interface UtrechtIconVergoeding {
+    }
+    interface UtrechtIconVergunningAlgemeen {
     }
     interface UtrechtIconVerhuizen {
     }
@@ -603,9 +803,15 @@ export namespace Components {
     }
     interface UtrechtIconVirus {
     }
+    interface UtrechtIconVlag {
+    }
     interface UtrechtIconVluchtelingen {
     }
+    interface UtrechtIconVoeding {
+    }
     interface UtrechtIconVoorzieningenVervoer {
+    }
+    interface UtrechtIconVragen {
     }
     interface UtrechtIconVrijwilligerswerk {
     }
@@ -621,7 +827,11 @@ export namespace Components {
     }
     interface UtrechtIconWarning {
     }
+    interface UtrechtIconWatertappunt {
+    }
     interface UtrechtIconWeerbaarheid {
+    }
+    interface UtrechtIconWelzijnswerk {
     }
     interface UtrechtIconWerken {
     }
@@ -651,6 +861,14 @@ export namespace Components {
     }
     interface UtrechtIconWijkZwemmen {
     }
+    interface UtrechtIconWijkteam {
+    }
+    interface UtrechtIconWindenergie {
+    }
+    interface UtrechtIconWinkelwagen {
+    }
+    interface UtrechtIconWolf {
+    }
     interface UtrechtIconWonenKosten {
     }
     interface UtrechtIconWoningZoeken {
@@ -660,6 +878,10 @@ export namespace Components {
     interface UtrechtIconYoutube {
     }
     interface UtrechtIconZelfstandigWonen {
+    }
+    interface UtrechtIconZeroEmissie {
+    }
+    interface UtrechtIconZoeken {
     }
     interface UtrechtIconZoomMinus {
     }
@@ -671,7 +893,11 @@ export namespace Components {
     }
     interface UtrechtIconZorgHuis {
     }
+    interface UtrechtIconZorgverzekering {
+    }
     interface UtrechtIconZweefpaal {
+    }
+    interface UtrechtIconZwemabonnement {
     }
     interface UtrechtIconZwemmen {
     }
@@ -1290,6 +1516,18 @@ declare global {
         prototype: HTMLUtrechtIconElement;
         new (): HTMLUtrechtIconElement;
     };
+    interface HTMLUtrechtIconAanmeldenElement extends Components.UtrechtIconAanmelden, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconAanmeldenElement: {
+        prototype: HTMLUtrechtIconAanmeldenElement;
+        new (): HTMLUtrechtIconAanmeldenElement;
+    };
+    interface HTMLUtrechtIconActueelElement extends Components.UtrechtIconActueel, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconActueelElement: {
+        prototype: HTMLUtrechtIconActueelElement;
+        new (): HTMLUtrechtIconActueelElement;
+    };
     interface HTMLUtrechtIconAfspraakMakenElement extends Components.UtrechtIconAfspraakMaken, HTMLStencilElement {
     }
     var HTMLUtrechtIconAfspraakMakenElement: {
@@ -1338,11 +1576,23 @@ declare global {
         prototype: HTMLUtrechtIconAfvalkalenderElement;
         new (): HTMLUtrechtIconAfvalkalenderElement;
     };
+    interface HTMLUtrechtIconAirborneElement extends Components.UtrechtIconAirborne, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconAirborneElement: {
+        prototype: HTMLUtrechtIconAirborneElement;
+        new (): HTMLUtrechtIconAirborneElement;
+    };
     interface HTMLUtrechtIconAlleenElement extends Components.UtrechtIconAlleen, HTMLStencilElement {
     }
     var HTMLUtrechtIconAlleenElement: {
         prototype: HTMLUtrechtIconAlleenElement;
         new (): HTMLUtrechtIconAlleenElement;
+    };
+    interface HTMLUtrechtIconArmoedeElement extends Components.UtrechtIconArmoede, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconArmoedeElement: {
+        prototype: HTMLUtrechtIconArmoedeElement;
+        new (): HTMLUtrechtIconArmoedeElement;
     };
     interface HTMLUtrechtIconArrowElement extends Components.UtrechtIconArrow, HTMLStencilElement {
     }
@@ -1350,17 +1600,59 @@ declare global {
         prototype: HTMLUtrechtIconArrowElement;
         new (): HTMLUtrechtIconArrowElement;
     };
+    interface HTMLUtrechtIconAsbestElement extends Components.UtrechtIconAsbest, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconAsbestElement: {
+        prototype: HTMLUtrechtIconAsbestElement;
+        new (): HTMLUtrechtIconAsbestElement;
+    };
+    interface HTMLUtrechtIconAttentieElement extends Components.UtrechtIconAttentie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconAttentieElement: {
+        prototype: HTMLUtrechtIconAttentieElement;
+        new (): HTMLUtrechtIconAttentieElement;
+    };
     interface HTMLUtrechtIconAutoElement extends Components.UtrechtIconAuto, HTMLStencilElement {
     }
     var HTMLUtrechtIconAutoElement: {
         prototype: HTMLUtrechtIconAutoElement;
         new (): HTMLUtrechtIconAutoElement;
     };
+    interface HTMLUtrechtIconBedElement extends Components.UtrechtIconBed, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBedElement: {
+        prototype: HTMLUtrechtIconBedElement;
+        new (): HTMLUtrechtIconBedElement;
+    };
+    interface HTMLUtrechtIconBedrijventerreinElement extends Components.UtrechtIconBedrijventerrein, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBedrijventerreinElement: {
+        prototype: HTMLUtrechtIconBedrijventerreinElement;
+        new (): HTMLUtrechtIconBedrijventerreinElement;
+    };
     interface HTMLUtrechtIconBegrotingElement extends Components.UtrechtIconBegroting, HTMLStencilElement {
     }
     var HTMLUtrechtIconBegrotingElement: {
         prototype: HTMLUtrechtIconBegrotingElement;
         new (): HTMLUtrechtIconBegrotingElement;
+    };
+    interface HTMLUtrechtIconBelOnsElement extends Components.UtrechtIconBelOns, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBelOnsElement: {
+        prototype: HTMLUtrechtIconBelOnsElement;
+        new (): HTMLUtrechtIconBelOnsElement;
+    };
+    interface HTMLUtrechtIconBerichtElement extends Components.UtrechtIconBericht, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBerichtElement: {
+        prototype: HTMLUtrechtIconBerichtElement;
+        new (): HTMLUtrechtIconBerichtElement;
+    };
+    interface HTMLUtrechtIconBeschermdWonenElement extends Components.UtrechtIconBeschermdWonen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBeschermdWonenElement: {
+        prototype: HTMLUtrechtIconBeschermdWonenElement;
+        new (): HTMLUtrechtIconBeschermdWonenElement;
     };
     interface HTMLUtrechtIconBestemmingsplanElement extends Components.UtrechtIconBestemmingsplan, HTMLStencilElement {
     }
@@ -1374,17 +1666,41 @@ declare global {
         prototype: HTMLUtrechtIconBetaaldatumElement;
         new (): HTMLUtrechtIconBetaaldatumElement;
     };
+    interface HTMLUtrechtIconBevolkingElement extends Components.UtrechtIconBevolking, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBevolkingElement: {
+        prototype: HTMLUtrechtIconBevolkingElement;
+        new (): HTMLUtrechtIconBevolkingElement;
+    };
+    interface HTMLUtrechtIconBevrijdingElement extends Components.UtrechtIconBevrijding, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBevrijdingElement: {
+        prototype: HTMLUtrechtIconBevrijdingElement;
+        new (): HTMLUtrechtIconBevrijdingElement;
+    };
     interface HTMLUtrechtIconBewijsstukkenElement extends Components.UtrechtIconBewijsstukken, HTMLStencilElement {
     }
     var HTMLUtrechtIconBewijsstukkenElement: {
         prototype: HTMLUtrechtIconBewijsstukkenElement;
         new (): HTMLUtrechtIconBewijsstukkenElement;
     };
+    interface HTMLUtrechtIconBezwaarElement extends Components.UtrechtIconBezwaar, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBezwaarElement: {
+        prototype: HTMLUtrechtIconBezwaarElement;
+        new (): HTMLUtrechtIconBezwaarElement;
+    };
     interface HTMLUtrechtIconBijstandElement extends Components.UtrechtIconBijstand, HTMLStencilElement {
     }
     var HTMLUtrechtIconBijstandElement: {
         prototype: HTMLUtrechtIconBijstandElement;
         new (): HTMLUtrechtIconBijstandElement;
+    };
+    interface HTMLUtrechtIconBijzondereBijstandElement extends Components.UtrechtIconBijzondereBijstand, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBijzondereBijstandElement: {
+        prototype: HTMLUtrechtIconBijzondereBijstandElement;
+        new (): HTMLUtrechtIconBijzondereBijstandElement;
     };
     interface HTMLUtrechtIconBladElement extends Components.UtrechtIconBlad, HTMLStencilElement {
     }
@@ -1397,6 +1713,12 @@ declare global {
     var HTMLUtrechtIconBlueskyElement: {
         prototype: HTMLUtrechtIconBlueskyElement;
         new (): HTMLUtrechtIconBlueskyElement;
+    };
+    interface HTMLUtrechtIconBomenElement extends Components.UtrechtIconBomen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBomenElement: {
+        prototype: HTMLUtrechtIconBomenElement;
+        new (): HTMLUtrechtIconBomenElement;
     };
     interface HTMLUtrechtIconBouwProjectenElement extends Components.UtrechtIconBouwProjecten, HTMLStencilElement {
     }
@@ -1416,17 +1738,35 @@ declare global {
         prototype: HTMLUtrechtIconBrandgevaarElement;
         new (): HTMLUtrechtIconBrandgevaarElement;
     };
+    interface HTMLUtrechtIconBriefElement extends Components.UtrechtIconBrief, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBriefElement: {
+        prototype: HTMLUtrechtIconBriefElement;
+        new (): HTMLUtrechtIconBriefElement;
+    };
     interface HTMLUtrechtIconBriefBetalenElement extends Components.UtrechtIconBriefBetalen, HTMLStencilElement {
     }
     var HTMLUtrechtIconBriefBetalenElement: {
         prototype: HTMLUtrechtIconBriefBetalenElement;
         new (): HTMLUtrechtIconBriefBetalenElement;
     };
+    interface HTMLUtrechtIconBurgemeesterElement extends Components.UtrechtIconBurgemeester, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconBurgemeesterElement: {
+        prototype: HTMLUtrechtIconBurgemeesterElement;
+        new (): HTMLUtrechtIconBurgemeesterElement;
+    };
     interface HTMLUtrechtIconBuurtcentraElement extends Components.UtrechtIconBuurtcentra, HTMLStencilElement {
     }
     var HTMLUtrechtIconBuurtcentraElement: {
         prototype: HTMLUtrechtIconBuurtcentraElement;
         new (): HTMLUtrechtIconBuurtcentraElement;
+    };
+    interface HTMLUtrechtIconChatElement extends Components.UtrechtIconChat, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconChatElement: {
+        prototype: HTMLUtrechtIconChatElement;
+        new (): HTMLUtrechtIconChatElement;
     };
     interface HTMLUtrechtIconCheckmarkElement extends Components.UtrechtIconCheckmark, HTMLStencilElement {
     }
@@ -1475,6 +1815,24 @@ declare global {
     var HTMLUtrechtIconCollegeBWElement: {
         prototype: HTMLUtrechtIconCollegeBWElement;
         new (): HTMLUtrechtIconCollegeBWElement;
+    };
+    interface HTMLUtrechtIconComputerElement extends Components.UtrechtIconComputer, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconComputerElement: {
+        prototype: HTMLUtrechtIconComputerElement;
+        new (): HTMLUtrechtIconComputerElement;
+    };
+    interface HTMLUtrechtIconComputerregelingElement extends Components.UtrechtIconComputerregeling, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconComputerregelingElement: {
+        prototype: HTMLUtrechtIconComputerregelingElement;
+        new (): HTMLUtrechtIconComputerregelingElement;
+    };
+    interface HTMLUtrechtIconContactGemeenteElement extends Components.UtrechtIconContactGemeente, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconContactGemeenteElement: {
+        prototype: HTMLUtrechtIconContactGemeenteElement;
+        new (): HTMLUtrechtIconContactGemeenteElement;
     };
     interface HTMLUtrechtIconContainerElement extends Components.UtrechtIconContainer, HTMLStencilElement {
     }
@@ -1536,6 +1894,12 @@ declare global {
         prototype: HTMLUtrechtIconCrossElement;
         new (): HTMLUtrechtIconCrossElement;
     };
+    interface HTMLUtrechtIconCultuurElement extends Components.UtrechtIconCultuur, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconCultuurElement: {
+        prototype: HTMLUtrechtIconCultuurElement;
+        new (): HTMLUtrechtIconCultuurElement;
+    };
     interface HTMLUtrechtIconDakloosElement extends Components.UtrechtIconDakloos, HTMLStencilElement {
     }
     var HTMLUtrechtIconDakloosElement: {
@@ -1560,11 +1924,23 @@ declare global {
         prototype: HTMLUtrechtIconDocumentenElement;
         new (): HTMLUtrechtIconDocumentenElement;
     };
+    interface HTMLUtrechtIconDossierElement extends Components.UtrechtIconDossier, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconDossierElement: {
+        prototype: HTMLUtrechtIconDossierElement;
+        new (): HTMLUtrechtIconDossierElement;
+    };
     interface HTMLUtrechtIconDuurzaamElement extends Components.UtrechtIconDuurzaam, HTMLStencilElement {
     }
     var HTMLUtrechtIconDuurzaamElement: {
         prototype: HTMLUtrechtIconDuurzaamElement;
         new (): HTMLUtrechtIconDuurzaamElement;
+    };
+    interface HTMLUtrechtIconEconomieElement extends Components.UtrechtIconEconomie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconEconomieElement: {
+        prototype: HTMLUtrechtIconEconomieElement;
+        new (): HTMLUtrechtIconEconomieElement;
     };
     interface HTMLUtrechtIconEenzaamheidElement extends Components.UtrechtIconEenzaamheid, HTMLStencilElement {
     }
@@ -1602,6 +1978,24 @@ declare global {
         prototype: HTMLUtrechtIconEnergietransitieElement;
         new (): HTMLUtrechtIconEnergietransitieElement;
     };
+    interface HTMLUtrechtIconEnqueteElement extends Components.UtrechtIconEnquete, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconEnqueteElement: {
+        prototype: HTMLUtrechtIconEnqueteElement;
+        new (): HTMLUtrechtIconEnqueteElement;
+    };
+    interface HTMLUtrechtIconErfgoedElement extends Components.UtrechtIconErfgoed, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconErfgoedElement: {
+        prototype: HTMLUtrechtIconErfgoedElement;
+        new (): HTMLUtrechtIconErfgoedElement;
+    };
+    interface HTMLUtrechtIconErfpachtElement extends Components.UtrechtIconErfpacht, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconErfpachtElement: {
+        prototype: HTMLUtrechtIconErfpachtElement;
+        new (): HTMLUtrechtIconErfpachtElement;
+    };
     interface HTMLUtrechtIconErrorElement extends Components.UtrechtIconError, HTMLStencilElement {
     }
     var HTMLUtrechtIconErrorElement: {
@@ -1638,11 +2032,23 @@ declare global {
         prototype: HTMLUtrechtIconFlickrElement;
         new (): HTMLUtrechtIconFlickrElement;
     };
+    interface HTMLUtrechtIconFormulierElement extends Components.UtrechtIconFormulier, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconFormulierElement: {
+        prototype: HTMLUtrechtIconFormulierElement;
+        new (): HTMLUtrechtIconFormulierElement;
+    };
     interface HTMLUtrechtIconGeboorteElement extends Components.UtrechtIconGeboorte, HTMLStencilElement {
     }
     var HTMLUtrechtIconGeboorteElement: {
         prototype: HTMLUtrechtIconGeboorteElement;
         new (): HTMLUtrechtIconGeboorteElement;
+    };
+    interface HTMLUtrechtIconGebruikerElement extends Components.UtrechtIconGebruiker, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGebruikerElement: {
+        prototype: HTMLUtrechtIconGebruikerElement;
+        new (): HTMLUtrechtIconGebruikerElement;
     };
     interface HTMLUtrechtIconGebruikerCentraalElement extends Components.UtrechtIconGebruikerCentraal, HTMLStencilElement {
     }
@@ -1656,17 +2062,35 @@ declare global {
         prototype: HTMLUtrechtIconGebruikerIngelogdElement;
         new (): HTMLUtrechtIconGebruikerIngelogdElement;
     };
+    interface HTMLUtrechtIconGebruikersvraagElement extends Components.UtrechtIconGebruikersvraag, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGebruikersvraagElement: {
+        prototype: HTMLUtrechtIconGebruikersvraagElement;
+        new (): HTMLUtrechtIconGebruikersvraagElement;
+    };
     interface HTMLUtrechtIconGegevenswoordenboekElement extends Components.UtrechtIconGegevenswoordenboek, HTMLStencilElement {
     }
     var HTMLUtrechtIconGegevenswoordenboekElement: {
         prototype: HTMLUtrechtIconGegevenswoordenboekElement;
         new (): HTMLUtrechtIconGegevenswoordenboekElement;
     };
+    interface HTMLUtrechtIconGeldElement extends Components.UtrechtIconGeld, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGeldElement: {
+        prototype: HTMLUtrechtIconGeldElement;
+        new (): HTMLUtrechtIconGeldElement;
+    };
     interface HTMLUtrechtIconGeluidElement extends Components.UtrechtIconGeluid, HTMLStencilElement {
     }
     var HTMLUtrechtIconGeluidElement: {
         prototype: HTMLUtrechtIconGeluidElement;
         new (): HTMLUtrechtIconGeluidElement;
+    };
+    interface HTMLUtrechtIconGemeenteElement extends Components.UtrechtIconGemeente, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGemeenteElement: {
+        prototype: HTMLUtrechtIconGemeenteElement;
+        new (): HTMLUtrechtIconGemeenteElement;
     };
     interface HTMLUtrechtIconGemeenteLocatieElement extends Components.UtrechtIconGemeenteLocatie, HTMLStencilElement {
     }
@@ -1680,11 +2104,23 @@ declare global {
         prototype: HTMLUtrechtIconGemeenteraadElement;
         new (): HTMLUtrechtIconGemeenteraadElement;
     };
+    interface HTMLUtrechtIconGemeenteraadsvergaderingElement extends Components.UtrechtIconGemeenteraadsvergadering, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGemeenteraadsvergaderingElement: {
+        prototype: HTMLUtrechtIconGemeenteraadsvergaderingElement;
+        new (): HTMLUtrechtIconGemeenteraadsvergaderingElement;
+    };
     interface HTMLUtrechtIconGereedschapElement extends Components.UtrechtIconGereedschap, HTMLStencilElement {
     }
     var HTMLUtrechtIconGereedschapElement: {
         prototype: HTMLUtrechtIconGereedschapElement;
         new (): HTMLUtrechtIconGereedschapElement;
+    };
+    interface HTMLUtrechtIconGevondenvoorwerpenElement extends Components.UtrechtIconGevondenvoorwerpen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGevondenvoorwerpenElement: {
+        prototype: HTMLUtrechtIconGevondenvoorwerpenElement;
+        new (): HTMLUtrechtIconGevondenvoorwerpenElement;
     };
     interface HTMLUtrechtIconGezichtElement extends Components.UtrechtIconGezicht, HTMLStencilElement {
     }
@@ -1697,6 +2133,12 @@ declare global {
     var HTMLUtrechtIconGezinElement: {
         prototype: HTMLUtrechtIconGezinElement;
         new (): HTMLUtrechtIconGezinElement;
+    };
+    interface HTMLUtrechtIconGezondheidElement extends Components.UtrechtIconGezondheid, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconGezondheidElement: {
+        prototype: HTMLUtrechtIconGezondheidElement;
+        new (): HTMLUtrechtIconGezondheidElement;
     };
     interface HTMLUtrechtIconGlasAfvalElement extends Components.UtrechtIconGlasAfval, HTMLStencilElement {
     }
@@ -1746,11 +2188,29 @@ declare global {
         prototype: HTMLUtrechtIconHerdenkingElement;
         new (): HTMLUtrechtIconHerdenkingElement;
     };
+    interface HTMLUtrechtIconHondElement extends Components.UtrechtIconHond, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconHondElement: {
+        prototype: HTMLUtrechtIconHondElement;
+        new (): HTMLUtrechtIconHondElement;
+    };
     interface HTMLUtrechtIconHondenbelastingElement extends Components.UtrechtIconHondenbelasting, HTMLStencilElement {
     }
     var HTMLUtrechtIconHondenbelastingElement: {
         prototype: HTMLUtrechtIconHondenbelastingElement;
         new (): HTMLUtrechtIconHondenbelastingElement;
+    };
+    interface HTMLUtrechtIconHoogbouwElement extends Components.UtrechtIconHoogbouw, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconHoogbouwElement: {
+        prototype: HTMLUtrechtIconHoogbouwElement;
+        new (): HTMLUtrechtIconHoogbouwElement;
+    };
+    interface HTMLUtrechtIconHoogwaterElement extends Components.UtrechtIconHoogwater, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconHoogwaterElement: {
+        prototype: HTMLUtrechtIconHoogwaterElement;
+        new (): HTMLUtrechtIconHoogwaterElement;
     };
     interface HTMLUtrechtIconHorecaElement extends Components.UtrechtIconHoreca, HTMLStencilElement {
     }
@@ -1818,6 +2278,12 @@ declare global {
         prototype: HTMLUtrechtIconIdeeElement;
         new (): HTMLUtrechtIconIdeeElement;
     };
+    interface HTMLUtrechtIconIdkaartElement extends Components.UtrechtIconIdkaart, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconIdkaartElement: {
+        prototype: HTMLUtrechtIconIdkaartElement;
+        new (): HTMLUtrechtIconIdkaartElement;
+    };
     interface HTMLUtrechtIconInformatieElement extends Components.UtrechtIconInformatie, HTMLStencilElement {
     }
     var HTMLUtrechtIconInformatieElement: {
@@ -1829,6 +2295,18 @@ declare global {
     var HTMLUtrechtIconInformationElement: {
         prototype: HTMLUtrechtIconInformationElement;
         new (): HTMLUtrechtIconInformationElement;
+    };
+    interface HTMLUtrechtIconInkomenElement extends Components.UtrechtIconInkomen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconInkomenElement: {
+        prototype: HTMLUtrechtIconInkomenElement;
+        new (): HTMLUtrechtIconInkomenElement;
+    };
+    interface HTMLUtrechtIconInloggenElement extends Components.UtrechtIconInloggen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconInloggenElement: {
+        prototype: HTMLUtrechtIconInloggenElement;
+        new (): HTMLUtrechtIconInloggenElement;
     };
     interface HTMLUtrechtIconInnovatieElement extends Components.UtrechtIconInnovatie, HTMLStencilElement {
     }
@@ -1847,6 +2325,12 @@ declare global {
     var HTMLUtrechtIconInstagramElement: {
         prototype: HTMLUtrechtIconInstagramElement;
         new (): HTMLUtrechtIconInstagramElement;
+    };
+    interface HTMLUtrechtIconIsolatieElement extends Components.UtrechtIconIsolatie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconIsolatieElement: {
+        prototype: HTMLUtrechtIconIsolatieElement;
+        new (): HTMLUtrechtIconIsolatieElement;
     };
     interface HTMLUtrechtIconKalenderElement extends Components.UtrechtIconKalender, HTMLStencilElement {
     }
@@ -1872,11 +2356,29 @@ declare global {
         prototype: HTMLUtrechtIconKlachtenElement;
         new (): HTMLUtrechtIconKlachtenElement;
     };
+    interface HTMLUtrechtIconKopenVerkopenElement extends Components.UtrechtIconKopenVerkopen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconKopenVerkopenElement: {
+        prototype: HTMLUtrechtIconKopenVerkopenElement;
+        new (): HTMLUtrechtIconKopenVerkopenElement;
+    };
     interface HTMLUtrechtIconKroonElement extends Components.UtrechtIconKroon, HTMLStencilElement {
     }
     var HTMLUtrechtIconKroonElement: {
         prototype: HTMLUtrechtIconKroonElement;
         new (): HTMLUtrechtIconKroonElement;
+    };
+    interface HTMLUtrechtIconLaadStationElement extends Components.UtrechtIconLaadStation, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconLaadStationElement: {
+        prototype: HTMLUtrechtIconLaadStationElement;
+        new (): HTMLUtrechtIconLaadStationElement;
+    };
+    interface HTMLUtrechtIconLaadenEnLossenElement extends Components.UtrechtIconLaadenEnLossen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconLaadenEnLossenElement: {
+        prototype: HTMLUtrechtIconLaadenEnLossenElement;
+        new (): HTMLUtrechtIconLaadenEnLossenElement;
     };
     interface HTMLUtrechtIconLaadpaalElement extends Components.UtrechtIconLaadpaal, HTMLStencilElement {
     }
@@ -1902,6 +2404,12 @@ declare global {
         prototype: HTMLUtrechtIconLantaarnpaalOudElement;
         new (): HTMLUtrechtIconLantaarnpaalOudElement;
     };
+    interface HTMLUtrechtIconLeerlingenvervoerElement extends Components.UtrechtIconLeerlingenvervoer, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconLeerlingenvervoerElement: {
+        prototype: HTMLUtrechtIconLeerlingenvervoerElement;
+        new (): HTMLUtrechtIconLeerlingenvervoerElement;
+    };
     interface HTMLUtrechtIconLerenElement extends Components.UtrechtIconLeren, HTMLStencilElement {
     }
     var HTMLUtrechtIconLerenElement: {
@@ -1913,6 +2421,18 @@ declare global {
     var HTMLUtrechtIconLetOpElement: {
         prototype: HTMLUtrechtIconLetOpElement;
         new (): HTMLUtrechtIconLetOpElement;
+    };
+    interface HTMLUtrechtIconLevensloopElement extends Components.UtrechtIconLevensloop, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconLevensloopElement: {
+        prototype: HTMLUtrechtIconLevensloopElement;
+        new (): HTMLUtrechtIconLevensloopElement;
+    };
+    interface HTMLUtrechtIconLiefdadigheidElement extends Components.UtrechtIconLiefdadigheid, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconLiefdadigheidElement: {
+        prototype: HTMLUtrechtIconLiefdadigheidElement;
+        new (): HTMLUtrechtIconLiefdadigheidElement;
     };
     interface HTMLUtrechtIconLinkedinElement extends Components.UtrechtIconLinkedin, HTMLStencilElement {
     }
@@ -1938,6 +2458,12 @@ declare global {
         prototype: HTMLUtrechtIconListNumberElement;
         new (): HTMLUtrechtIconListNumberElement;
     };
+    interface HTMLUtrechtIconLocatieElement extends Components.UtrechtIconLocatie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconLocatieElement: {
+        prototype: HTMLUtrechtIconLocatieElement;
+        new (): HTMLUtrechtIconLocatieElement;
+    };
     interface HTMLUtrechtIconLoupeElement extends Components.UtrechtIconLoupe, HTMLStencilElement {
     }
     var HTMLUtrechtIconLoupeElement: {
@@ -1950,17 +2476,35 @@ declare global {
         prototype: HTMLUtrechtIconMailElement;
         new (): HTMLUtrechtIconMailElement;
     };
+    interface HTMLUtrechtIconManegeElement extends Components.UtrechtIconManege, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconManegeElement: {
+        prototype: HTMLUtrechtIconManegeElement;
+        new (): HTMLUtrechtIconManegeElement;
+    };
     interface HTMLUtrechtIconMarktElement extends Components.UtrechtIconMarkt, HTMLStencilElement {
     }
     var HTMLUtrechtIconMarktElement: {
         prototype: HTMLUtrechtIconMarktElement;
         new (): HTMLUtrechtIconMarktElement;
     };
+    interface HTMLUtrechtIconMarktgeldenElement extends Components.UtrechtIconMarktgelden, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMarktgeldenElement: {
+        prototype: HTMLUtrechtIconMarktgeldenElement;
+        new (): HTMLUtrechtIconMarktgeldenElement;
+    };
     interface HTMLUtrechtIconMastodonElement extends Components.UtrechtIconMastodon, HTMLStencilElement {
     }
     var HTMLUtrechtIconMastodonElement: {
         prototype: HTMLUtrechtIconMastodonElement;
         new (): HTMLUtrechtIconMastodonElement;
+    };
+    interface HTMLUtrechtIconMeeuwenoverlastElement extends Components.UtrechtIconMeeuwenoverlast, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMeeuwenoverlastElement: {
+        prototype: HTMLUtrechtIconMeeuwenoverlastElement;
+        new (): HTMLUtrechtIconMeeuwenoverlastElement;
     };
     interface HTMLUtrechtIconMeldingElement extends Components.UtrechtIconMelding, HTMLStencilElement {
     }
@@ -2052,6 +2596,54 @@ declare global {
         prototype: HTMLUtrechtIconMobiliteitElement;
         new (): HTMLUtrechtIconMobiliteitElement;
     };
+    interface HTMLUtrechtIconMonitorAgrofoodElement extends Components.UtrechtIconMonitorAgrofood, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonitorAgrofoodElement: {
+        prototype: HTMLUtrechtIconMonitorAgrofoodElement;
+        new (): HTMLUtrechtIconMonitorAgrofoodElement;
+    };
+    interface HTMLUtrechtIconMonitorDuurzaamheidElement extends Components.UtrechtIconMonitorDuurzaamheid, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonitorDuurzaamheidElement: {
+        prototype: HTMLUtrechtIconMonitorDuurzaamheidElement;
+        new (): HTMLUtrechtIconMonitorDuurzaamheidElement;
+    };
+    interface HTMLUtrechtIconMonitorSociaalElement extends Components.UtrechtIconMonitorSociaal, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonitorSociaalElement: {
+        prototype: HTMLUtrechtIconMonitorSociaalElement;
+        new (): HTMLUtrechtIconMonitorSociaalElement;
+    };
+    interface HTMLUtrechtIconMonitorVirusElement extends Components.UtrechtIconMonitorVirus, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonitorVirusElement: {
+        prototype: HTMLUtrechtIconMonitorVirusElement;
+        new (): HTMLUtrechtIconMonitorVirusElement;
+    };
+    interface HTMLUtrechtIconMonitorWoningmarktElement extends Components.UtrechtIconMonitorWoningmarkt, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonitorWoningmarktElement: {
+        prototype: HTMLUtrechtIconMonitorWoningmarktElement;
+        new (): HTMLUtrechtIconMonitorWoningmarktElement;
+    };
+    interface HTMLUtrechtIconMonumentElement extends Components.UtrechtIconMonument, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonumentElement: {
+        prototype: HTMLUtrechtIconMonumentElement;
+        new (): HTMLUtrechtIconMonumentElement;
+    };
+    interface HTMLUtrechtIconMonumentWoningElement extends Components.UtrechtIconMonumentWoning, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMonumentWoningElement: {
+        prototype: HTMLUtrechtIconMonumentWoningElement;
+        new (): HTMLUtrechtIconMonumentWoningElement;
+    };
+    interface HTMLUtrechtIconMuseumElement extends Components.UtrechtIconMuseum, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconMuseumElement: {
+        prototype: HTMLUtrechtIconMuseumElement;
+        new (): HTMLUtrechtIconMuseumElement;
+    };
     interface HTMLUtrechtIconNatuurElement extends Components.UtrechtIconNatuur, HTMLStencilElement {
     }
     var HTMLUtrechtIconNatuurElement: {
@@ -2069,6 +2661,12 @@ declare global {
     var HTMLUtrechtIconNieuwsbriefElement: {
         prototype: HTMLUtrechtIconNieuwsbriefElement;
         new (): HTMLUtrechtIconNieuwsbriefElement;
+    };
+    interface HTMLUtrechtIconNieuwsbriefDigitaalElement extends Components.UtrechtIconNieuwsbriefDigitaal, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconNieuwsbriefDigitaalElement: {
+        prototype: HTMLUtrechtIconNieuwsbriefDigitaalElement;
+        new (): HTMLUtrechtIconNieuwsbriefDigitaalElement;
     };
     interface HTMLUtrechtIconNummerbordElement extends Components.UtrechtIconNummerbord, HTMLStencilElement {
     }
@@ -2088,11 +2686,23 @@ declare global {
         prototype: HTMLUtrechtIconOmgevingElement;
         new (): HTMLUtrechtIconOmgevingElement;
     };
+    interface HTMLUtrechtIconOmgevingsvergunningElement extends Components.UtrechtIconOmgevingsvergunning, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOmgevingsvergunningElement: {
+        prototype: HTMLUtrechtIconOmgevingsvergunningElement;
+        new (): HTMLUtrechtIconOmgevingsvergunningElement;
+    };
     interface HTMLUtrechtIconOmgevingsvisieElement extends Components.UtrechtIconOmgevingsvisie, HTMLStencilElement {
     }
     var HTMLUtrechtIconOmgevingsvisieElement: {
         prototype: HTMLUtrechtIconOmgevingsvisieElement;
         new (): HTMLUtrechtIconOmgevingsvisieElement;
+    };
+    interface HTMLUtrechtIconOmgevingsvisie1Element extends Components.UtrechtIconOmgevingsvisie1, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOmgevingsvisie1Element: {
+        prototype: HTMLUtrechtIconOmgevingsvisie1Element;
+        new (): HTMLUtrechtIconOmgevingsvisie1Element;
     };
     interface HTMLUtrechtIconOmgevingswetElement extends Components.UtrechtIconOmgevingswet, HTMLStencilElement {
     }
@@ -2112,11 +2722,41 @@ declare global {
         prototype: HTMLUtrechtIconOndernemenElement;
         new (): HTMLUtrechtIconOndernemenElement;
     };
+    interface HTMLUtrechtIconOnderscheidingenElement extends Components.UtrechtIconOnderscheidingen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOnderscheidingenElement: {
+        prototype: HTMLUtrechtIconOnderscheidingenElement;
+        new (): HTMLUtrechtIconOnderscheidingenElement;
+    };
+    interface HTMLUtrechtIconOnderwijsElement extends Components.UtrechtIconOnderwijs, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOnderwijsElement: {
+        prototype: HTMLUtrechtIconOnderwijsElement;
+        new (): HTMLUtrechtIconOnderwijsElement;
+    };
+    interface HTMLUtrechtIconOnderwijsBasisElement extends Components.UtrechtIconOnderwijsBasis, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOnderwijsBasisElement: {
+        prototype: HTMLUtrechtIconOnderwijsBasisElement;
+        new (): HTMLUtrechtIconOnderwijsBasisElement;
+    };
+    interface HTMLUtrechtIconOnderwijsHogerElement extends Components.UtrechtIconOnderwijsHoger, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOnderwijsHogerElement: {
+        prototype: HTMLUtrechtIconOnderwijsHogerElement;
+        new (): HTMLUtrechtIconOnderwijsHogerElement;
+    };
     interface HTMLUtrechtIconOpeningstijdenElement extends Components.UtrechtIconOpeningstijden, HTMLStencilElement {
     }
     var HTMLUtrechtIconOpeningstijdenElement: {
         prototype: HTMLUtrechtIconOpeningstijdenElement;
         new (): HTMLUtrechtIconOpeningstijdenElement;
+    };
+    interface HTMLUtrechtIconOpeningstijden1Element extends Components.UtrechtIconOpeningstijden1, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOpeningstijden1Element: {
+        prototype: HTMLUtrechtIconOpeningstijden1Element;
+        new (): HTMLUtrechtIconOpeningstijden1Element;
     };
     interface HTMLUtrechtIconOverDeStadElement extends Components.UtrechtIconOverDeStad, HTMLStencilElement {
     }
@@ -2129,6 +2769,12 @@ declare global {
     var HTMLUtrechtIconOverlijdenElement: {
         prototype: HTMLUtrechtIconOverlijdenElement;
         new (): HTMLUtrechtIconOverlijdenElement;
+    };
+    interface HTMLUtrechtIconOverlijden1Element extends Components.UtrechtIconOverlijden1, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconOverlijden1Element: {
+        prototype: HTMLUtrechtIconOverlijden1Element;
+        new (): HTMLUtrechtIconOverlijden1Element;
     };
     interface HTMLUtrechtIconPandenElement extends Components.UtrechtIconPanden, HTMLStencilElement {
     }
@@ -2148,11 +2794,23 @@ declare global {
         prototype: HTMLUtrechtIconParkeerkaartElement;
         new (): HTMLUtrechtIconParkeerkaartElement;
     };
+    interface HTMLUtrechtIconParkeerplattegrondElement extends Components.UtrechtIconParkeerplattegrond, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconParkeerplattegrondElement: {
+        prototype: HTMLUtrechtIconParkeerplattegrondElement;
+        new (): HTMLUtrechtIconParkeerplattegrondElement;
+    };
     interface HTMLUtrechtIconParkeervergunningElement extends Components.UtrechtIconParkeervergunning, HTMLStencilElement {
     }
     var HTMLUtrechtIconParkeervergunningElement: {
         prototype: HTMLUtrechtIconParkeervergunningElement;
         new (): HTMLUtrechtIconParkeervergunningElement;
+    };
+    interface HTMLUtrechtIconParkeervoorzieningGehandicaptenElement extends Components.UtrechtIconParkeervoorzieningGehandicapten, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconParkeervoorzieningGehandicaptenElement: {
+        prototype: HTMLUtrechtIconParkeervoorzieningGehandicaptenElement;
+        new (): HTMLUtrechtIconParkeervoorzieningGehandicaptenElement;
     };
     interface HTMLUtrechtIconParkenElement extends Components.UtrechtIconParken, HTMLStencilElement {
     }
@@ -2172,6 +2830,12 @@ declare global {
         prototype: HTMLUtrechtIconParkerenBedrijvenElement;
         new (): HTMLUtrechtIconParkerenBedrijvenElement;
     };
+    interface HTMLUtrechtIconParkerenBedrijvenExtraElement extends Components.UtrechtIconParkerenBedrijvenExtra, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconParkerenBedrijvenExtraElement: {
+        prototype: HTMLUtrechtIconParkerenBedrijvenExtraElement;
+        new (): HTMLUtrechtIconParkerenBedrijvenExtraElement;
+    };
     interface HTMLUtrechtIconParkerenBetaalautomaatElement extends Components.UtrechtIconParkerenBetaalautomaat, HTMLStencilElement {
     }
     var HTMLUtrechtIconParkerenBetaalautomaatElement: {
@@ -2184,11 +2848,23 @@ declare global {
         prototype: HTMLUtrechtIconParkerenBetalenElement;
         new (): HTMLUtrechtIconParkerenBetalenElement;
     };
+    interface HTMLUtrechtIconParticipatieElement extends Components.UtrechtIconParticipatie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconParticipatieElement: {
+        prototype: HTMLUtrechtIconParticipatieElement;
+        new (): HTMLUtrechtIconParticipatieElement;
+    };
     interface HTMLUtrechtIconParticipatieCampagneElement extends Components.UtrechtIconParticipatieCampagne, HTMLStencilElement {
     }
     var HTMLUtrechtIconParticipatieCampagneElement: {
         prototype: HTMLUtrechtIconParticipatieCampagneElement;
         new (): HTMLUtrechtIconParticipatieCampagneElement;
+    };
+    interface HTMLUtrechtIconParticipatieChecklistElement extends Components.UtrechtIconParticipatieChecklist, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconParticipatieChecklistElement: {
+        prototype: HTMLUtrechtIconParticipatieChecklistElement;
+        new (): HTMLUtrechtIconParticipatieChecklistElement;
     };
     interface HTMLUtrechtIconParticipatieLikeElement extends Components.UtrechtIconParticipatieLike, HTMLStencilElement {
     }
@@ -2208,6 +2884,18 @@ declare global {
         prototype: HTMLUtrechtIconPaspoortElement;
         new (): HTMLUtrechtIconPaspoortElement;
     };
+    interface HTMLUtrechtIconPaspoortIdkaartElement extends Components.UtrechtIconPaspoortIdkaart, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconPaspoortIdkaartElement: {
+        prototype: HTMLUtrechtIconPaspoortIdkaartElement;
+        new (): HTMLUtrechtIconPaspoortIdkaartElement;
+    };
+    interface HTMLUtrechtIconPaspoortInternationaalElement extends Components.UtrechtIconPaspoortInternationaal, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconPaspoortInternationaalElement: {
+        prototype: HTMLUtrechtIconPaspoortInternationaalElement;
+        new (): HTMLUtrechtIconPaspoortInternationaalElement;
+    };
     interface HTMLUtrechtIconPhoneElement extends Components.UtrechtIconPhone, HTMLStencilElement {
     }
     var HTMLUtrechtIconPhoneElement: {
@@ -2220,11 +2908,29 @@ declare global {
         prototype: HTMLUtrechtIconPinterestElement;
         new (): HTMLUtrechtIconPinterestElement;
     };
+    interface HTMLUtrechtIconPlattegrondElement extends Components.UtrechtIconPlattegrond, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconPlattegrondElement: {
+        prototype: HTMLUtrechtIconPlattegrondElement;
+        new (): HTMLUtrechtIconPlattegrondElement;
+    };
     interface HTMLUtrechtIconPolarisatieElement extends Components.UtrechtIconPolarisatie, HTMLStencilElement {
     }
     var HTMLUtrechtIconPolarisatieElement: {
         prototype: HTMLUtrechtIconPolarisatieElement;
         new (): HTMLUtrechtIconPolarisatieElement;
+    };
+    interface HTMLUtrechtIconPolitiekElement extends Components.UtrechtIconPolitiek, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconPolitiekElement: {
+        prototype: HTMLUtrechtIconPolitiekElement;
+        new (): HTMLUtrechtIconPolitiekElement;
+    };
+    interface HTMLUtrechtIconPortemonneeElement extends Components.UtrechtIconPortemonnee, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconPortemonneeElement: {
+        prototype: HTMLUtrechtIconPortemonneeElement;
+        new (): HTMLUtrechtIconPortemonneeElement;
     };
     interface HTMLUtrechtIconPresentatieElement extends Components.UtrechtIconPresentatie, HTMLStencilElement {
     }
@@ -2244,6 +2950,36 @@ declare global {
         prototype: HTMLUtrechtIconReadAloudElement;
         new (): HTMLUtrechtIconReadAloudElement;
     };
+    interface HTMLUtrechtIconReclameElement extends Components.UtrechtIconReclame, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconReclameElement: {
+        prototype: HTMLUtrechtIconReclameElement;
+        new (): HTMLUtrechtIconReclameElement;
+    };
+    interface HTMLUtrechtIconReclamebelastingElement extends Components.UtrechtIconReclamebelasting, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconReclamebelastingElement: {
+        prototype: HTMLUtrechtIconReclamebelastingElement;
+        new (): HTMLUtrechtIconReclamebelastingElement;
+    };
+    interface HTMLUtrechtIconRecreatieElement extends Components.UtrechtIconRecreatie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconRecreatieElement: {
+        prototype: HTMLUtrechtIconRecreatieElement;
+        new (): HTMLUtrechtIconRecreatieElement;
+    };
+    interface HTMLUtrechtIconRecylceElement extends Components.UtrechtIconRecylce, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconRecylceElement: {
+        prototype: HTMLUtrechtIconRecylceElement;
+        new (): HTMLUtrechtIconRecylceElement;
+    };
+    interface HTMLUtrechtIconRekenhulpElement extends Components.UtrechtIconRekenhulp, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconRekenhulpElement: {
+        prototype: HTMLUtrechtIconRekenhulpElement;
+        new (): HTMLUtrechtIconRekenhulpElement;
+    };
     interface HTMLUtrechtIconReportElement extends Components.UtrechtIconReport, HTMLStencilElement {
     }
     var HTMLUtrechtIconReportElement: {
@@ -2256,11 +2992,29 @@ declare global {
         prototype: HTMLUtrechtIconRijbewijsElement;
         new (): HTMLUtrechtIconRijbewijsElement;
     };
+    interface HTMLUtrechtIconRioolElement extends Components.UtrechtIconRiool, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconRioolElement: {
+        prototype: HTMLUtrechtIconRioolElement;
+        new (): HTMLUtrechtIconRioolElement;
+    };
     interface HTMLUtrechtIconRioolheffingElement extends Components.UtrechtIconRioolheffing, HTMLStencilElement {
     }
     var HTMLUtrechtIconRioolheffingElement: {
         prototype: HTMLUtrechtIconRioolheffingElement;
         new (): HTMLUtrechtIconRioolheffingElement;
+    };
+    interface HTMLUtrechtIconRioolwerkzaamhedenElement extends Components.UtrechtIconRioolwerkzaamheden, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconRioolwerkzaamhedenElement: {
+        prototype: HTMLUtrechtIconRioolwerkzaamhedenElement;
+        new (): HTMLUtrechtIconRioolwerkzaamhedenElement;
+    };
+    interface HTMLUtrechtIconRoerendeZaakbelastingElement extends Components.UtrechtIconRoerendeZaakbelasting, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconRoerendeZaakbelastingElement: {
+        prototype: HTMLUtrechtIconRoerendeZaakbelastingElement;
+        new (): HTMLUtrechtIconRoerendeZaakbelastingElement;
     };
     interface HTMLUtrechtIconRolstoelElement extends Components.UtrechtIconRolstoel, HTMLStencilElement {
     }
@@ -2273,6 +3027,18 @@ declare global {
     var HTMLUtrechtIconSchildGemeenteUtrechtElement: {
         prototype: HTMLUtrechtIconSchildGemeenteUtrechtElement;
         new (): HTMLUtrechtIconSchildGemeenteUtrechtElement;
+    };
+    interface HTMLUtrechtIconSchoolkostenregelingElement extends Components.UtrechtIconSchoolkostenregeling, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconSchoolkostenregelingElement: {
+        prototype: HTMLUtrechtIconSchoolkostenregelingElement;
+        new (): HTMLUtrechtIconSchoolkostenregelingElement;
+    };
+    interface HTMLUtrechtIconSchuldhulpverleningElement extends Components.UtrechtIconSchuldhulpverlening, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconSchuldhulpverleningElement: {
+        prototype: HTMLUtrechtIconSchuldhulpverleningElement;
+        new (): HTMLUtrechtIconSchuldhulpverleningElement;
     };
     interface HTMLUtrechtIconSearchElement extends Components.UtrechtIconSearch, HTMLStencilElement {
     }
@@ -2304,11 +3070,23 @@ declare global {
         prototype: HTMLUtrechtIconSportElement;
         new (): HTMLUtrechtIconSportElement;
     };
+    interface HTMLUtrechtIconSport1Element extends Components.UtrechtIconSport1, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconSport1Element: {
+        prototype: HTMLUtrechtIconSport1Element;
+        new (): HTMLUtrechtIconSport1Element;
+    };
     interface HTMLUtrechtIconSportEnCultuurElement extends Components.UtrechtIconSportEnCultuur, HTMLStencilElement {
     }
     var HTMLUtrechtIconSportEnCultuurElement: {
         prototype: HTMLUtrechtIconSportEnCultuurElement;
         new (): HTMLUtrechtIconSportEnCultuurElement;
+    };
+    interface HTMLUtrechtIconSportEnMuziekElement extends Components.UtrechtIconSportEnMuziek, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconSportEnMuziekElement: {
+        prototype: HTMLUtrechtIconSportEnMuziekElement;
+        new (): HTMLUtrechtIconSportEnMuziekElement;
     };
     interface HTMLUtrechtIconSportVoetbalElement extends Components.UtrechtIconSportVoetbal, HTMLStencilElement {
     }
@@ -2327,6 +3105,12 @@ declare global {
     var HTMLUtrechtIconStookverbodElement: {
         prototype: HTMLUtrechtIconStookverbodElement;
         new (): HTMLUtrechtIconStookverbodElement;
+    };
+    interface HTMLUtrechtIconStookverbod1Element extends Components.UtrechtIconStookverbod1, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconStookverbod1Element: {
+        prototype: HTMLUtrechtIconStookverbod1Element;
+        new (): HTMLUtrechtIconStookverbod1Element;
     };
     interface HTMLUtrechtIconStraatintimidatieElement extends Components.UtrechtIconStraatintimidatie, HTMLStencilElement {
     }
@@ -2382,6 +3166,12 @@ declare global {
         prototype: HTMLUtrechtIconToeslagElement;
         new (): HTMLUtrechtIconToeslagElement;
     };
+    interface HTMLUtrechtIconTramElement extends Components.UtrechtIconTram, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconTramElement: {
+        prototype: HTMLUtrechtIconTramElement;
+        new (): HTMLUtrechtIconTramElement;
+    };
     interface HTMLUtrechtIconTreinElement extends Components.UtrechtIconTrein, HTMLStencilElement {
     }
     var HTMLUtrechtIconTreinElement: {
@@ -2394,17 +3184,35 @@ declare global {
         prototype: HTMLUtrechtIconTrouwenElement;
         new (): HTMLUtrechtIconTrouwenElement;
     };
+    interface HTMLUtrechtIconTuinbouwElement extends Components.UtrechtIconTuinbouw, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconTuinbouwElement: {
+        prototype: HTMLUtrechtIconTuinbouwElement;
+        new (): HTMLUtrechtIconTuinbouwElement;
+    };
     interface HTMLUtrechtIconTwitterElement extends Components.UtrechtIconTwitter, HTMLStencilElement {
     }
     var HTMLUtrechtIconTwitterElement: {
         prototype: HTMLUtrechtIconTwitterElement;
         new (): HTMLUtrechtIconTwitterElement;
     };
+    interface HTMLUtrechtIconUittrekselElement extends Components.UtrechtIconUittreksel, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconUittrekselElement: {
+        prototype: HTMLUtrechtIconUittrekselElement;
+        new (): HTMLUtrechtIconUittrekselElement;
+    };
     interface HTMLUtrechtIconUserElement extends Components.UtrechtIconUser, HTMLStencilElement {
     }
     var HTMLUtrechtIconUserElement: {
         prototype: HTMLUtrechtIconUserElement;
         new (): HTMLUtrechtIconUserElement;
+    };
+    interface HTMLUtrechtIconUwGemeenteElement extends Components.UtrechtIconUwGemeente, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconUwGemeenteElement: {
+        prototype: HTMLUtrechtIconUwGemeenteElement;
+        new (): HTMLUtrechtIconUwGemeenteElement;
     };
     interface HTMLUtrechtIconUwWijkElement extends Components.UtrechtIconUwWijk, HTMLStencilElement {
     }
@@ -2418,17 +3226,35 @@ declare global {
         prototype: HTMLUtrechtIconVaccinatieElement;
         new (): HTMLUtrechtIconVaccinatieElement;
     };
+    interface HTMLUtrechtIconVeerbootElement extends Components.UtrechtIconVeerboot, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVeerbootElement: {
+        prototype: HTMLUtrechtIconVeerbootElement;
+        new (): HTMLUtrechtIconVeerbootElement;
+    };
     interface HTMLUtrechtIconVeiligeWijkElement extends Components.UtrechtIconVeiligeWijk, HTMLStencilElement {
     }
     var HTMLUtrechtIconVeiligeWijkElement: {
         prototype: HTMLUtrechtIconVeiligeWijkElement;
         new (): HTMLUtrechtIconVeiligeWijkElement;
     };
+    interface HTMLUtrechtIconVeiligheidElement extends Components.UtrechtIconVeiligheid, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVeiligheidElement: {
+        prototype: HTMLUtrechtIconVeiligheidElement;
+        new (): HTMLUtrechtIconVeiligheidElement;
+    };
     interface HTMLUtrechtIconVergaderenElement extends Components.UtrechtIconVergaderen, HTMLStencilElement {
     }
     var HTMLUtrechtIconVergaderenElement: {
         prototype: HTMLUtrechtIconVergaderenElement;
         new (): HTMLUtrechtIconVergaderenElement;
+    };
+    interface HTMLUtrechtIconVergaderenDigitaalElement extends Components.UtrechtIconVergaderenDigitaal, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVergaderenDigitaalElement: {
+        prototype: HTMLUtrechtIconVergaderenDigitaalElement;
+        new (): HTMLUtrechtIconVergaderenDigitaalElement;
     };
     interface HTMLUtrechtIconVergaderendigitaalElement extends Components.UtrechtIconVergaderendigitaal, HTMLStencilElement {
     }
@@ -2441,6 +3267,12 @@ declare global {
     var HTMLUtrechtIconVergoedingElement: {
         prototype: HTMLUtrechtIconVergoedingElement;
         new (): HTMLUtrechtIconVergoedingElement;
+    };
+    interface HTMLUtrechtIconVergunningAlgemeenElement extends Components.UtrechtIconVergunningAlgemeen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVergunningAlgemeenElement: {
+        prototype: HTMLUtrechtIconVergunningAlgemeenElement;
+        new (): HTMLUtrechtIconVergunningAlgemeenElement;
     };
     interface HTMLUtrechtIconVerhuizenElement extends Components.UtrechtIconVerhuizen, HTMLStencilElement {
     }
@@ -2484,17 +3316,35 @@ declare global {
         prototype: HTMLUtrechtIconVirusElement;
         new (): HTMLUtrechtIconVirusElement;
     };
+    interface HTMLUtrechtIconVlagElement extends Components.UtrechtIconVlag, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVlagElement: {
+        prototype: HTMLUtrechtIconVlagElement;
+        new (): HTMLUtrechtIconVlagElement;
+    };
     interface HTMLUtrechtIconVluchtelingenElement extends Components.UtrechtIconVluchtelingen, HTMLStencilElement {
     }
     var HTMLUtrechtIconVluchtelingenElement: {
         prototype: HTMLUtrechtIconVluchtelingenElement;
         new (): HTMLUtrechtIconVluchtelingenElement;
     };
+    interface HTMLUtrechtIconVoedingElement extends Components.UtrechtIconVoeding, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVoedingElement: {
+        prototype: HTMLUtrechtIconVoedingElement;
+        new (): HTMLUtrechtIconVoedingElement;
+    };
     interface HTMLUtrechtIconVoorzieningenVervoerElement extends Components.UtrechtIconVoorzieningenVervoer, HTMLStencilElement {
     }
     var HTMLUtrechtIconVoorzieningenVervoerElement: {
         prototype: HTMLUtrechtIconVoorzieningenVervoerElement;
         new (): HTMLUtrechtIconVoorzieningenVervoerElement;
+    };
+    interface HTMLUtrechtIconVragenElement extends Components.UtrechtIconVragen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconVragenElement: {
+        prototype: HTMLUtrechtIconVragenElement;
+        new (): HTMLUtrechtIconVragenElement;
     };
     interface HTMLUtrechtIconVrijwilligerswerkElement extends Components.UtrechtIconVrijwilligerswerk, HTMLStencilElement {
     }
@@ -2538,11 +3388,23 @@ declare global {
         prototype: HTMLUtrechtIconWarningElement;
         new (): HTMLUtrechtIconWarningElement;
     };
+    interface HTMLUtrechtIconWatertappuntElement extends Components.UtrechtIconWatertappunt, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconWatertappuntElement: {
+        prototype: HTMLUtrechtIconWatertappuntElement;
+        new (): HTMLUtrechtIconWatertappuntElement;
+    };
     interface HTMLUtrechtIconWeerbaarheidElement extends Components.UtrechtIconWeerbaarheid, HTMLStencilElement {
     }
     var HTMLUtrechtIconWeerbaarheidElement: {
         prototype: HTMLUtrechtIconWeerbaarheidElement;
         new (): HTMLUtrechtIconWeerbaarheidElement;
+    };
+    interface HTMLUtrechtIconWelzijnswerkElement extends Components.UtrechtIconWelzijnswerk, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconWelzijnswerkElement: {
+        prototype: HTMLUtrechtIconWelzijnswerkElement;
+        new (): HTMLUtrechtIconWelzijnswerkElement;
     };
     interface HTMLUtrechtIconWerkenElement extends Components.UtrechtIconWerken, HTMLStencilElement {
     }
@@ -2628,6 +3490,30 @@ declare global {
         prototype: HTMLUtrechtIconWijkZwemmenElement;
         new (): HTMLUtrechtIconWijkZwemmenElement;
     };
+    interface HTMLUtrechtIconWijkteamElement extends Components.UtrechtIconWijkteam, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconWijkteamElement: {
+        prototype: HTMLUtrechtIconWijkteamElement;
+        new (): HTMLUtrechtIconWijkteamElement;
+    };
+    interface HTMLUtrechtIconWindenergieElement extends Components.UtrechtIconWindenergie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconWindenergieElement: {
+        prototype: HTMLUtrechtIconWindenergieElement;
+        new (): HTMLUtrechtIconWindenergieElement;
+    };
+    interface HTMLUtrechtIconWinkelwagenElement extends Components.UtrechtIconWinkelwagen, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconWinkelwagenElement: {
+        prototype: HTMLUtrechtIconWinkelwagenElement;
+        new (): HTMLUtrechtIconWinkelwagenElement;
+    };
+    interface HTMLUtrechtIconWolfElement extends Components.UtrechtIconWolf, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconWolfElement: {
+        prototype: HTMLUtrechtIconWolfElement;
+        new (): HTMLUtrechtIconWolfElement;
+    };
     interface HTMLUtrechtIconWonenKostenElement extends Components.UtrechtIconWonenKosten, HTMLStencilElement {
     }
     var HTMLUtrechtIconWonenKostenElement: {
@@ -2657,6 +3543,18 @@ declare global {
     var HTMLUtrechtIconZelfstandigWonenElement: {
         prototype: HTMLUtrechtIconZelfstandigWonenElement;
         new (): HTMLUtrechtIconZelfstandigWonenElement;
+    };
+    interface HTMLUtrechtIconZeroEmissieElement extends Components.UtrechtIconZeroEmissie, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconZeroEmissieElement: {
+        prototype: HTMLUtrechtIconZeroEmissieElement;
+        new (): HTMLUtrechtIconZeroEmissieElement;
+    };
+    interface HTMLUtrechtIconZoekenElement extends Components.UtrechtIconZoeken, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconZoekenElement: {
+        prototype: HTMLUtrechtIconZoekenElement;
+        new (): HTMLUtrechtIconZoekenElement;
     };
     interface HTMLUtrechtIconZoomMinusElement extends Components.UtrechtIconZoomMinus, HTMLStencilElement {
     }
@@ -2688,11 +3586,23 @@ declare global {
         prototype: HTMLUtrechtIconZorgHuisElement;
         new (): HTMLUtrechtIconZorgHuisElement;
     };
+    interface HTMLUtrechtIconZorgverzekeringElement extends Components.UtrechtIconZorgverzekering, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconZorgverzekeringElement: {
+        prototype: HTMLUtrechtIconZorgverzekeringElement;
+        new (): HTMLUtrechtIconZorgverzekeringElement;
+    };
     interface HTMLUtrechtIconZweefpaalElement extends Components.UtrechtIconZweefpaal, HTMLStencilElement {
     }
     var HTMLUtrechtIconZweefpaalElement: {
         prototype: HTMLUtrechtIconZweefpaalElement;
         new (): HTMLUtrechtIconZweefpaalElement;
+    };
+    interface HTMLUtrechtIconZwemabonnementElement extends Components.UtrechtIconZwemabonnement, HTMLStencilElement {
+    }
+    var HTMLUtrechtIconZwemabonnementElement: {
+        prototype: HTMLUtrechtIconZwemabonnementElement;
+        new (): HTMLUtrechtIconZwemabonnementElement;
     };
     interface HTMLUtrechtIconZwemmenElement extends Components.UtrechtIconZwemmen, HTMLStencilElement {
     }
@@ -3093,6 +4003,8 @@ declare global {
         "utrecht-html-content": HTMLUtrechtHtmlContentElement;
         "utrecht-iban-data": HTMLUtrechtIbanDataElement;
         "utrecht-icon": HTMLUtrechtIconElement;
+        "utrecht-icon-aanmelden": HTMLUtrechtIconAanmeldenElement;
+        "utrecht-icon-actueel": HTMLUtrechtIconActueelElement;
         "utrecht-icon-afspraak-maken": HTMLUtrechtIconAfspraakMakenElement;
         "utrecht-icon-afval": HTMLUtrechtIconAfvalElement;
         "utrecht-icon-afval-container": HTMLUtrechtIconAfvalContainerElement;
@@ -3101,21 +4013,38 @@ declare global {
         "utrecht-icon-afval-pmd": HTMLUtrechtIconAfvalPmdElement;
         "utrecht-icon-afval-scheiden": HTMLUtrechtIconAfvalScheidenElement;
         "utrecht-icon-afvalkalender": HTMLUtrechtIconAfvalkalenderElement;
+        "utrecht-icon-airborne": HTMLUtrechtIconAirborneElement;
         "utrecht-icon-alleen": HTMLUtrechtIconAlleenElement;
+        "utrecht-icon-armoede": HTMLUtrechtIconArmoedeElement;
         "utrecht-icon-arrow": HTMLUtrechtIconArrowElement;
+        "utrecht-icon-asbest": HTMLUtrechtIconAsbestElement;
+        "utrecht-icon-attentie": HTMLUtrechtIconAttentieElement;
         "utrecht-icon-auto": HTMLUtrechtIconAutoElement;
+        "utrecht-icon-bed": HTMLUtrechtIconBedElement;
+        "utrecht-icon-bedrijventerrein": HTMLUtrechtIconBedrijventerreinElement;
         "utrecht-icon-begroting": HTMLUtrechtIconBegrotingElement;
+        "utrecht-icon-bel-ons": HTMLUtrechtIconBelOnsElement;
+        "utrecht-icon-bericht": HTMLUtrechtIconBerichtElement;
+        "utrecht-icon-beschermd-wonen": HTMLUtrechtIconBeschermdWonenElement;
         "utrecht-icon-bestemmingsplan": HTMLUtrechtIconBestemmingsplanElement;
         "utrecht-icon-betaaldatum": HTMLUtrechtIconBetaaldatumElement;
+        "utrecht-icon-bevolking": HTMLUtrechtIconBevolkingElement;
+        "utrecht-icon-bevrijding": HTMLUtrechtIconBevrijdingElement;
         "utrecht-icon-bewijsstukken": HTMLUtrechtIconBewijsstukkenElement;
+        "utrecht-icon-bezwaar": HTMLUtrechtIconBezwaarElement;
         "utrecht-icon-bijstand": HTMLUtrechtIconBijstandElement;
+        "utrecht-icon-bijzondere-bijstand": HTMLUtrechtIconBijzondereBijstandElement;
         "utrecht-icon-blad": HTMLUtrechtIconBladElement;
         "utrecht-icon-bluesky": HTMLUtrechtIconBlueskyElement;
+        "utrecht-icon-bomen": HTMLUtrechtIconBomenElement;
         "utrecht-icon-bouw-projecten": HTMLUtrechtIconBouwProjectenElement;
         "utrecht-icon-bouwproject": HTMLUtrechtIconBouwprojectElement;
         "utrecht-icon-brandgevaar": HTMLUtrechtIconBrandgevaarElement;
+        "utrecht-icon-brief": HTMLUtrechtIconBriefElement;
         "utrecht-icon-brief-betalen": HTMLUtrechtIconBriefBetalenElement;
+        "utrecht-icon-burgemeester": HTMLUtrechtIconBurgemeesterElement;
         "utrecht-icon-buurtcentra": HTMLUtrechtIconBuurtcentraElement;
+        "utrecht-icon-chat": HTMLUtrechtIconChatElement;
         "utrecht-icon-checkmark": HTMLUtrechtIconCheckmarkElement;
         "utrecht-icon-chevron-down": HTMLUtrechtIconChevronDownElement;
         "utrecht-icon-chevron-left": HTMLUtrechtIconChevronLeftElement;
@@ -3124,6 +4053,9 @@ declare global {
         "utrecht-icon-close": HTMLUtrechtIconCloseElement;
         "utrecht-icon-coffee": HTMLUtrechtIconCoffeeElement;
         "utrecht-icon-college-b-w": HTMLUtrechtIconCollegeBWElement;
+        "utrecht-icon-computer": HTMLUtrechtIconComputerElement;
+        "utrecht-icon-computerregeling": HTMLUtrechtIconComputerregelingElement;
+        "utrecht-icon-contact-gemeente": HTMLUtrechtIconContactGemeenteElement;
         "utrecht-icon-container": HTMLUtrechtIconContainerElement;
         "utrecht-icon-container-bio": HTMLUtrechtIconContainerBioElement;
         "utrecht-icon-container-glas": HTMLUtrechtIconContainerGlasElement;
@@ -3134,33 +4066,47 @@ declare global {
         "utrecht-icon-container-restafval": HTMLUtrechtIconContainerRestafvalElement;
         "utrecht-icon-container-textiel": HTMLUtrechtIconContainerTextielElement;
         "utrecht-icon-cross": HTMLUtrechtIconCrossElement;
+        "utrecht-icon-cultuur": HTMLUtrechtIconCultuurElement;
         "utrecht-icon-dakloos": HTMLUtrechtIconDakloosElement;
         "utrecht-icon-dementie": HTMLUtrechtIconDementieElement;
         "utrecht-icon-digitale-weerbaarheid": HTMLUtrechtIconDigitaleWeerbaarheidElement;
         "utrecht-icon-documenten": HTMLUtrechtIconDocumentenElement;
+        "utrecht-icon-dossier": HTMLUtrechtIconDossierElement;
         "utrecht-icon-duurzaam": HTMLUtrechtIconDuurzaamElement;
+        "utrecht-icon-economie": HTMLUtrechtIconEconomieElement;
         "utrecht-icon-eenzaamheid": HTMLUtrechtIconEenzaamheidElement;
         "utrecht-icon-eikenprocessie": HTMLUtrechtIconEikenprocessieElement;
         "utrecht-icon-elektrisch-rijden": HTMLUtrechtIconElektrischRijdenElement;
         "utrecht-icon-energie-projecten": HTMLUtrechtIconEnergieProjectenElement;
         "utrecht-icon-energie-vergoeding": HTMLUtrechtIconEnergieVergoedingElement;
         "utrecht-icon-energietransitie": HTMLUtrechtIconEnergietransitieElement;
+        "utrecht-icon-enquete": HTMLUtrechtIconEnqueteElement;
+        "utrecht-icon-erfgoed": HTMLUtrechtIconErfgoedElement;
+        "utrecht-icon-erfpacht": HTMLUtrechtIconErfpachtElement;
         "utrecht-icon-error": HTMLUtrechtIconErrorElement;
         "utrecht-icon-evenementen": HTMLUtrechtIconEvenementenElement;
         "utrecht-icon-facebook": HTMLUtrechtIconFacebookElement;
         "utrecht-icon-fiets": HTMLUtrechtIconFietsElement;
         "utrecht-icon-filter": HTMLUtrechtIconFilterElement;
         "utrecht-icon-flickr": HTMLUtrechtIconFlickrElement;
+        "utrecht-icon-formulier": HTMLUtrechtIconFormulierElement;
         "utrecht-icon-geboorte": HTMLUtrechtIconGeboorteElement;
+        "utrecht-icon-gebruiker": HTMLUtrechtIconGebruikerElement;
         "utrecht-icon-gebruiker-centraal": HTMLUtrechtIconGebruikerCentraalElement;
         "utrecht-icon-gebruiker-ingelogd": HTMLUtrechtIconGebruikerIngelogdElement;
+        "utrecht-icon-gebruikersvraag": HTMLUtrechtIconGebruikersvraagElement;
         "utrecht-icon-gegevenswoordenboek": HTMLUtrechtIconGegevenswoordenboekElement;
+        "utrecht-icon-geld": HTMLUtrechtIconGeldElement;
         "utrecht-icon-geluid": HTMLUtrechtIconGeluidElement;
+        "utrecht-icon-gemeente": HTMLUtrechtIconGemeenteElement;
         "utrecht-icon-gemeente-locatie": HTMLUtrechtIconGemeenteLocatieElement;
         "utrecht-icon-gemeenteraad": HTMLUtrechtIconGemeenteraadElement;
+        "utrecht-icon-gemeenteraadsvergadering": HTMLUtrechtIconGemeenteraadsvergaderingElement;
         "utrecht-icon-gereedschap": HTMLUtrechtIconGereedschapElement;
+        "utrecht-icon-gevondenvoorwerpen": HTMLUtrechtIconGevondenvoorwerpenElement;
         "utrecht-icon-gezicht": HTMLUtrechtIconGezichtElement;
         "utrecht-icon-gezin": HTMLUtrechtIconGezinElement;
+        "utrecht-icon-gezondheid": HTMLUtrechtIconGezondheidElement;
         "utrecht-icon-glas-afval": HTMLUtrechtIconGlasAfvalElement;
         "utrecht-icon-glijbaan": HTMLUtrechtIconGlijbaanElement;
         "utrecht-icon-grafiek": HTMLUtrechtIconGrafiekElement;
@@ -3169,7 +4115,10 @@ declare global {
         "utrecht-icon-grofvuil-ophalen": HTMLUtrechtIconGrofvuilOphalenElement;
         "utrecht-icon-hamburger-menu": HTMLUtrechtIconHamburgerMenuElement;
         "utrecht-icon-herdenking": HTMLUtrechtIconHerdenkingElement;
+        "utrecht-icon-hond": HTMLUtrechtIconHondElement;
         "utrecht-icon-hondenbelasting": HTMLUtrechtIconHondenbelastingElement;
+        "utrecht-icon-hoogbouw": HTMLUtrechtIconHoogbouwElement;
+        "utrecht-icon-hoogwater": HTMLUtrechtIconHoogwaterElement;
         "utrecht-icon-horeca": HTMLUtrechtIconHorecaElement;
         "utrecht-icon-horecavergunning": HTMLUtrechtIconHorecavergunningElement;
         "utrecht-icon-huis": HTMLUtrechtIconHuisElement;
@@ -3181,30 +4130,44 @@ declare global {
         "utrecht-icon-hulpmiddelen-gezin": HTMLUtrechtIconHulpmiddelenGezinElement;
         "utrecht-icon-hulpverlening": HTMLUtrechtIconHulpverleningElement;
         "utrecht-icon-idee": HTMLUtrechtIconIdeeElement;
+        "utrecht-icon-idkaart": HTMLUtrechtIconIdkaartElement;
         "utrecht-icon-informatie": HTMLUtrechtIconInformatieElement;
         "utrecht-icon-information": HTMLUtrechtIconInformationElement;
+        "utrecht-icon-inkomen": HTMLUtrechtIconInkomenElement;
+        "utrecht-icon-inloggen": HTMLUtrechtIconInloggenElement;
         "utrecht-icon-innovatie": HTMLUtrechtIconInnovatieElement;
         "utrecht-icon-inspraak-inwoners": HTMLUtrechtIconInspraakInwonersElement;
         "utrecht-icon-instagram": HTMLUtrechtIconInstagramElement;
+        "utrecht-icon-isolatie": HTMLUtrechtIconIsolatieElement;
         "utrecht-icon-kalender": HTMLUtrechtIconKalenderElement;
         "utrecht-icon-kennis": HTMLUtrechtIconKennisElement;
         "utrecht-icon-kerstbomen": HTMLUtrechtIconKerstbomenElement;
         "utrecht-icon-klachten": HTMLUtrechtIconKlachtenElement;
+        "utrecht-icon-kopen-verkopen": HTMLUtrechtIconKopenVerkopenElement;
         "utrecht-icon-kroon": HTMLUtrechtIconKroonElement;
+        "utrecht-icon-laad-station": HTMLUtrechtIconLaadStationElement;
+        "utrecht-icon-laaden-en-lossen": HTMLUtrechtIconLaadenEnLossenElement;
         "utrecht-icon-laadpaal": HTMLUtrechtIconLaadpaalElement;
         "utrecht-icon-language": HTMLUtrechtIconLanguageElement;
         "utrecht-icon-lantaarnpaal": HTMLUtrechtIconLantaarnpaalElement;
         "utrecht-icon-lantaarnpaal-oud": HTMLUtrechtIconLantaarnpaalOudElement;
+        "utrecht-icon-leerlingenvervoer": HTMLUtrechtIconLeerlingenvervoerElement;
         "utrecht-icon-leren": HTMLUtrechtIconLerenElement;
         "utrecht-icon-let-op": HTMLUtrechtIconLetOpElement;
+        "utrecht-icon-levensloop": HTMLUtrechtIconLevensloopElement;
+        "utrecht-icon-liefdadigheid": HTMLUtrechtIconLiefdadigheidElement;
         "utrecht-icon-linkedin": HTMLUtrechtIconLinkedinElement;
         "utrecht-icon-list": HTMLUtrechtIconListElement;
         "utrecht-icon-list-check": HTMLUtrechtIconListCheckElement;
         "utrecht-icon-list-number": HTMLUtrechtIconListNumberElement;
+        "utrecht-icon-locatie": HTMLUtrechtIconLocatieElement;
         "utrecht-icon-loupe": HTMLUtrechtIconLoupeElement;
         "utrecht-icon-mail": HTMLUtrechtIconMailElement;
+        "utrecht-icon-manege": HTMLUtrechtIconManegeElement;
         "utrecht-icon-markt": HTMLUtrechtIconMarktElement;
+        "utrecht-icon-marktgelden": HTMLUtrechtIconMarktgeldenElement;
         "utrecht-icon-mastodon": HTMLUtrechtIconMastodonElement;
+        "utrecht-icon-meeuwenoverlast": HTMLUtrechtIconMeeuwenoverlastElement;
         "utrecht-icon-melding": HTMLUtrechtIconMeldingElement;
         "utrecht-icon-melding-boom": HTMLUtrechtIconMeldingBoomElement;
         "utrecht-icon-melding-klacht": HTMLUtrechtIconMeldingKlachtElement;
@@ -3220,52 +4183,92 @@ declare global {
         "utrecht-icon-minus": HTMLUtrechtIconMinusElement;
         "utrecht-icon-minus-vertical": HTMLUtrechtIconMinusVerticalElement;
         "utrecht-icon-mobiliteit": HTMLUtrechtIconMobiliteitElement;
+        "utrecht-icon-monitor-agrofood": HTMLUtrechtIconMonitorAgrofoodElement;
+        "utrecht-icon-monitor-duurzaamheid": HTMLUtrechtIconMonitorDuurzaamheidElement;
+        "utrecht-icon-monitor-sociaal": HTMLUtrechtIconMonitorSociaalElement;
+        "utrecht-icon-monitor-virus": HTMLUtrechtIconMonitorVirusElement;
+        "utrecht-icon-monitor-woningmarkt": HTMLUtrechtIconMonitorWoningmarktElement;
+        "utrecht-icon-monument": HTMLUtrechtIconMonumentElement;
+        "utrecht-icon-monument-woning": HTMLUtrechtIconMonumentWoningElement;
+        "utrecht-icon-museum": HTMLUtrechtIconMuseumElement;
         "utrecht-icon-natuur": HTMLUtrechtIconNatuurElement;
         "utrecht-icon-nieuw-huis": HTMLUtrechtIconNieuwHuisElement;
         "utrecht-icon-nieuwsbrief": HTMLUtrechtIconNieuwsbriefElement;
+        "utrecht-icon-nieuwsbrief-digitaal": HTMLUtrechtIconNieuwsbriefDigitaalElement;
         "utrecht-icon-nummerbord": HTMLUtrechtIconNummerbordElement;
         "utrecht-icon-om-het-huis": HTMLUtrechtIconOmHetHuisElement;
         "utrecht-icon-omgeving": HTMLUtrechtIconOmgevingElement;
+        "utrecht-icon-omgevingsvergunning": HTMLUtrechtIconOmgevingsvergunningElement;
         "utrecht-icon-omgevingsvisie": HTMLUtrechtIconOmgevingsvisieElement;
+        "utrecht-icon-omgevingsvisie-1": HTMLUtrechtIconOmgevingsvisie1Element;
         "utrecht-icon-omgevingswet": HTMLUtrechtIconOmgevingswetElement;
         "utrecht-icon-onderhoud": HTMLUtrechtIconOnderhoudElement;
         "utrecht-icon-ondernemen": HTMLUtrechtIconOndernemenElement;
+        "utrecht-icon-onderscheidingen": HTMLUtrechtIconOnderscheidingenElement;
+        "utrecht-icon-onderwijs": HTMLUtrechtIconOnderwijsElement;
+        "utrecht-icon-onderwijs-basis": HTMLUtrechtIconOnderwijsBasisElement;
+        "utrecht-icon-onderwijs-hoger": HTMLUtrechtIconOnderwijsHogerElement;
         "utrecht-icon-openingstijden": HTMLUtrechtIconOpeningstijdenElement;
+        "utrecht-icon-openingstijden-1": HTMLUtrechtIconOpeningstijden1Element;
         "utrecht-icon-over-de-stad": HTMLUtrechtIconOverDeStadElement;
         "utrecht-icon-overlijden": HTMLUtrechtIconOverlijdenElement;
+        "utrecht-icon-overlijden-1": HTMLUtrechtIconOverlijden1Element;
         "utrecht-icon-panden": HTMLUtrechtIconPandenElement;
         "utrecht-icon-park": HTMLUtrechtIconParkElement;
         "utrecht-icon-parkeerkaart": HTMLUtrechtIconParkeerkaartElement;
+        "utrecht-icon-parkeerplattegrond": HTMLUtrechtIconParkeerplattegrondElement;
         "utrecht-icon-parkeervergunning": HTMLUtrechtIconParkeervergunningElement;
+        "utrecht-icon-parkeervoorziening-gehandicapten": HTMLUtrechtIconParkeervoorzieningGehandicaptenElement;
         "utrecht-icon-parken": HTMLUtrechtIconParkenElement;
         "utrecht-icon-parkeren": HTMLUtrechtIconParkerenElement;
         "utrecht-icon-parkeren-bedrijven": HTMLUtrechtIconParkerenBedrijvenElement;
+        "utrecht-icon-parkeren-bedrijven-extra": HTMLUtrechtIconParkerenBedrijvenExtraElement;
         "utrecht-icon-parkeren-betaalautomaat": HTMLUtrechtIconParkerenBetaalautomaatElement;
         "utrecht-icon-parkeren-betalen": HTMLUtrechtIconParkerenBetalenElement;
+        "utrecht-icon-participatie": HTMLUtrechtIconParticipatieElement;
         "utrecht-icon-participatie-campagne": HTMLUtrechtIconParticipatieCampagneElement;
+        "utrecht-icon-participatie-checklist": HTMLUtrechtIconParticipatieChecklistElement;
         "utrecht-icon-participatie-like": HTMLUtrechtIconParticipatieLikeElement;
         "utrecht-icon-participatie-pitch": HTMLUtrechtIconParticipatiePitchElement;
         "utrecht-icon-paspoort": HTMLUtrechtIconPaspoortElement;
+        "utrecht-icon-paspoort-idkaart": HTMLUtrechtIconPaspoortIdkaartElement;
+        "utrecht-icon-paspoort-internationaal": HTMLUtrechtIconPaspoortInternationaalElement;
         "utrecht-icon-phone": HTMLUtrechtIconPhoneElement;
         "utrecht-icon-pinterest": HTMLUtrechtIconPinterestElement;
+        "utrecht-icon-plattegrond": HTMLUtrechtIconPlattegrondElement;
         "utrecht-icon-polarisatie": HTMLUtrechtIconPolarisatieElement;
+        "utrecht-icon-politiek": HTMLUtrechtIconPolitiekElement;
+        "utrecht-icon-portemonnee": HTMLUtrechtIconPortemonneeElement;
         "utrecht-icon-presentatie": HTMLUtrechtIconPresentatieElement;
         "utrecht-icon-prijskaartje": HTMLUtrechtIconPrijskaartjeElement;
         "utrecht-icon-read-aloud": HTMLUtrechtIconReadAloudElement;
+        "utrecht-icon-reclame": HTMLUtrechtIconReclameElement;
+        "utrecht-icon-reclamebelasting": HTMLUtrechtIconReclamebelastingElement;
+        "utrecht-icon-recreatie": HTMLUtrechtIconRecreatieElement;
+        "utrecht-icon-recylce": HTMLUtrechtIconRecylceElement;
+        "utrecht-icon-rekenhulp": HTMLUtrechtIconRekenhulpElement;
         "utrecht-icon-report": HTMLUtrechtIconReportElement;
         "utrecht-icon-rijbewijs": HTMLUtrechtIconRijbewijsElement;
+        "utrecht-icon-riool": HTMLUtrechtIconRioolElement;
         "utrecht-icon-rioolheffing": HTMLUtrechtIconRioolheffingElement;
+        "utrecht-icon-rioolwerkzaamheden": HTMLUtrechtIconRioolwerkzaamhedenElement;
+        "utrecht-icon-roerende-zaakbelasting": HTMLUtrechtIconRoerendeZaakbelastingElement;
         "utrecht-icon-rolstoel": HTMLUtrechtIconRolstoelElement;
         "utrecht-icon-schild-gemeente-utrecht": HTMLUtrechtIconSchildGemeenteUtrechtElement;
+        "utrecht-icon-schoolkostenregeling": HTMLUtrechtIconSchoolkostenregelingElement;
+        "utrecht-icon-schuldhulpverlening": HTMLUtrechtIconSchuldhulpverleningElement;
         "utrecht-icon-search": HTMLUtrechtIconSearchElement;
         "utrecht-icon-shoppen": HTMLUtrechtIconShoppenElement;
         "utrecht-icon-sinterklaas": HTMLUtrechtIconSinterklaasElement;
         "utrecht-icon-slechtziende-hoordende": HTMLUtrechtIconSlechtziendeHoordendeElement;
         "utrecht-icon-sport": HTMLUtrechtIconSportElement;
+        "utrecht-icon-sport-1": HTMLUtrechtIconSport1Element;
         "utrecht-icon-sport-en-cultuur": HTMLUtrechtIconSportEnCultuurElement;
+        "utrecht-icon-sport-en-muziek": HTMLUtrechtIconSportEnMuziekElement;
         "utrecht-icon-sport-voetbal": HTMLUtrechtIconSportVoetbalElement;
         "utrecht-icon-standaard-projecten": HTMLUtrechtIconStandaardProjectenElement;
         "utrecht-icon-stookverbod": HTMLUtrechtIconStookverbodElement;
+        "utrecht-icon-stookverbod-1": HTMLUtrechtIconStookverbod1Element;
         "utrecht-icon-straatintimidatie": HTMLUtrechtIconStraatintimidatieElement;
         "utrecht-icon-strand": HTMLUtrechtIconStrandElement;
         "utrecht-icon-strooien": HTMLUtrechtIconStrooienElement;
@@ -3275,16 +4278,24 @@ declare global {
         "utrecht-icon-threads": HTMLUtrechtIconThreadsElement;
         "utrecht-icon-thuiswerken": HTMLUtrechtIconThuiswerkenElement;
         "utrecht-icon-toeslag": HTMLUtrechtIconToeslagElement;
+        "utrecht-icon-tram": HTMLUtrechtIconTramElement;
         "utrecht-icon-trein": HTMLUtrechtIconTreinElement;
         "utrecht-icon-trouwen": HTMLUtrechtIconTrouwenElement;
+        "utrecht-icon-tuinbouw": HTMLUtrechtIconTuinbouwElement;
         "utrecht-icon-twitter": HTMLUtrechtIconTwitterElement;
+        "utrecht-icon-uittreksel": HTMLUtrechtIconUittrekselElement;
         "utrecht-icon-user": HTMLUtrechtIconUserElement;
+        "utrecht-icon-uw-gemeente": HTMLUtrechtIconUwGemeenteElement;
         "utrecht-icon-uw-wijk": HTMLUtrechtIconUwWijkElement;
         "utrecht-icon-vaccinatie": HTMLUtrechtIconVaccinatieElement;
+        "utrecht-icon-veerboot": HTMLUtrechtIconVeerbootElement;
         "utrecht-icon-veilige-wijk": HTMLUtrechtIconVeiligeWijkElement;
+        "utrecht-icon-veiligheid": HTMLUtrechtIconVeiligheidElement;
         "utrecht-icon-vergaderen": HTMLUtrechtIconVergaderenElement;
+        "utrecht-icon-vergaderen-digitaal": HTMLUtrechtIconVergaderenDigitaalElement;
         "utrecht-icon-vergaderendigitaal": HTMLUtrechtIconVergaderendigitaalElement;
         "utrecht-icon-vergoeding": HTMLUtrechtIconVergoedingElement;
+        "utrecht-icon-vergunning-algemeen": HTMLUtrechtIconVergunningAlgemeenElement;
         "utrecht-icon-verhuizen": HTMLUtrechtIconVerhuizenElement;
         "utrecht-icon-verkeers-projecten": HTMLUtrechtIconVerkeersProjectenElement;
         "utrecht-icon-verkeerslicht": HTMLUtrechtIconVerkeerslichtElement;
@@ -3292,8 +4303,11 @@ declare global {
         "utrecht-icon-verslaving": HTMLUtrechtIconVerslavingElement;
         "utrecht-icon-vervoersvoorziening": HTMLUtrechtIconVervoersvoorzieningElement;
         "utrecht-icon-virus": HTMLUtrechtIconVirusElement;
+        "utrecht-icon-vlag": HTMLUtrechtIconVlagElement;
         "utrecht-icon-vluchtelingen": HTMLUtrechtIconVluchtelingenElement;
+        "utrecht-icon-voeding": HTMLUtrechtIconVoedingElement;
         "utrecht-icon-voorzieningen-vervoer": HTMLUtrechtIconVoorzieningenVervoerElement;
+        "utrecht-icon-vragen": HTMLUtrechtIconVragenElement;
         "utrecht-icon-vrijwilligerswerk": HTMLUtrechtIconVrijwilligerswerkElement;
         "utrecht-icon-vuilnisbak": HTMLUtrechtIconVuilnisbakElement;
         "utrecht-icon-vuilniszak": HTMLUtrechtIconVuilniszakElement;
@@ -3301,7 +4315,9 @@ declare global {
         "utrecht-icon-wandelstok": HTMLUtrechtIconWandelstokElement;
         "utrecht-icon-warm": HTMLUtrechtIconWarmElement;
         "utrecht-icon-warning": HTMLUtrechtIconWarningElement;
+        "utrecht-icon-watertappunt": HTMLUtrechtIconWatertappuntElement;
         "utrecht-icon-weerbaarheid": HTMLUtrechtIconWeerbaarheidElement;
+        "utrecht-icon-welzijnswerk": HTMLUtrechtIconWelzijnswerkElement;
         "utrecht-icon-werken": HTMLUtrechtIconWerkenElement;
         "utrecht-icon-werkzaamheden": HTMLUtrechtIconWerkzaamhedenElement;
         "utrecht-icon-whatsapp": HTMLUtrechtIconWhatsappElement;
@@ -3316,17 +4332,25 @@ declare global {
         "utrecht-icon-wijk-speelplaats": HTMLUtrechtIconWijkSpeelplaatsElement;
         "utrecht-icon-wijk-sport": HTMLUtrechtIconWijkSportElement;
         "utrecht-icon-wijk-zwemmen": HTMLUtrechtIconWijkZwemmenElement;
+        "utrecht-icon-wijkteam": HTMLUtrechtIconWijkteamElement;
+        "utrecht-icon-windenergie": HTMLUtrechtIconWindenergieElement;
+        "utrecht-icon-winkelwagen": HTMLUtrechtIconWinkelwagenElement;
+        "utrecht-icon-wolf": HTMLUtrechtIconWolfElement;
         "utrecht-icon-wonen-kosten": HTMLUtrechtIconWonenKostenElement;
         "utrecht-icon-woning-zoeken": HTMLUtrechtIconWoningZoekenElement;
         "utrecht-icon-x": HTMLUtrechtIconXElement;
         "utrecht-icon-youtube": HTMLUtrechtIconYoutubeElement;
         "utrecht-icon-zelfstandig-wonen": HTMLUtrechtIconZelfstandigWonenElement;
+        "utrecht-icon-zero-emissie": HTMLUtrechtIconZeroEmissieElement;
+        "utrecht-icon-zoeken": HTMLUtrechtIconZoekenElement;
         "utrecht-icon-zoom-minus": HTMLUtrechtIconZoomMinusElement;
         "utrecht-icon-zoom-plus": HTMLUtrechtIconZoomPlusElement;
         "utrecht-icon-zoomin": HTMLUtrechtIconZoominElement;
         "utrecht-icon-zoomout": HTMLUtrechtIconZoomoutElement;
         "utrecht-icon-zorg-huis": HTMLUtrechtIconZorgHuisElement;
+        "utrecht-icon-zorgverzekering": HTMLUtrechtIconZorgverzekeringElement;
         "utrecht-icon-zweefpaal": HTMLUtrechtIconZweefpaalElement;
+        "utrecht-icon-zwemabonnement": HTMLUtrechtIconZwemabonnementElement;
         "utrecht-icon-zwemmen": HTMLUtrechtIconZwemmenElement;
         "utrecht-link": HTMLUtrechtLinkElement;
         "utrecht-link-button": HTMLUtrechtLinkButtonElement;
@@ -3594,6 +4618,10 @@ declare namespace LocalJSX {
     }
     interface UtrechtIcon {
     }
+    interface UtrechtIconAanmelden {
+    }
+    interface UtrechtIconActueel {
+    }
     interface UtrechtIconAfspraakMaken {
     }
     interface UtrechtIconAfval {
@@ -3610,25 +4638,53 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconAfvalkalender {
     }
+    interface UtrechtIconAirborne {
+    }
     interface UtrechtIconAlleen {
+    }
+    interface UtrechtIconArmoede {
     }
     interface UtrechtIconArrow {
     }
+    interface UtrechtIconAsbest {
+    }
+    interface UtrechtIconAttentie {
+    }
     interface UtrechtIconAuto {
     }
+    interface UtrechtIconBed {
+    }
+    interface UtrechtIconBedrijventerrein {
+    }
     interface UtrechtIconBegroting {
+    }
+    interface UtrechtIconBelOns {
+    }
+    interface UtrechtIconBericht {
+    }
+    interface UtrechtIconBeschermdWonen {
     }
     interface UtrechtIconBestemmingsplan {
     }
     interface UtrechtIconBetaaldatum {
     }
+    interface UtrechtIconBevolking {
+    }
+    interface UtrechtIconBevrijding {
+    }
     interface UtrechtIconBewijsstukken {
     }
+    interface UtrechtIconBezwaar {
+    }
     interface UtrechtIconBijstand {
+    }
+    interface UtrechtIconBijzondereBijstand {
     }
     interface UtrechtIconBlad {
     }
     interface UtrechtIconBluesky {
+    }
+    interface UtrechtIconBomen {
     }
     interface UtrechtIconBouwProjecten {
     }
@@ -3636,19 +4692,23 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconBrandgevaar {
     }
+    interface UtrechtIconBrief {
+    }
     interface UtrechtIconBriefBetalen {
     }
+    interface UtrechtIconBurgemeester {
+    }
     interface UtrechtIconBuurtcentra {
+    }
+    interface UtrechtIconChat {
     }
     interface UtrechtIconCheckmark {
     }
     interface UtrechtIconChevronDown {
     }
     interface UtrechtIconChevronLeft {
-        "direction"?: string;
     }
     interface UtrechtIconChevronRight {
-        "direction"?: string;
     }
     interface UtrechtIconChevronUp {
     }
@@ -3657,6 +4717,12 @@ declare namespace LocalJSX {
     interface UtrechtIconCoffee {
     }
     interface UtrechtIconCollegeBW {
+    }
+    interface UtrechtIconComputer {
+    }
+    interface UtrechtIconComputerregeling {
+    }
+    interface UtrechtIconContactGemeente {
     }
     interface UtrechtIconContainer {
     }
@@ -3678,6 +4744,8 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconCross {
     }
+    interface UtrechtIconCultuur {
+    }
     interface UtrechtIconDakloos {
     }
     interface UtrechtIconDementie {
@@ -3686,7 +4754,11 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconDocumenten {
     }
+    interface UtrechtIconDossier {
+    }
     interface UtrechtIconDuurzaam {
+    }
+    interface UtrechtIconEconomie {
     }
     interface UtrechtIconEenzaamheid {
     }
@@ -3700,6 +4772,12 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconEnergietransitie {
     }
+    interface UtrechtIconEnquete {
+    }
+    interface UtrechtIconErfgoed {
+    }
+    interface UtrechtIconErfpacht {
+    }
     interface UtrechtIconError {
     }
     interface UtrechtIconEvenementen {
@@ -3712,25 +4790,41 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconFlickr {
     }
+    interface UtrechtIconFormulier {
+    }
     interface UtrechtIconGeboorte {
+    }
+    interface UtrechtIconGebruiker {
     }
     interface UtrechtIconGebruikerCentraal {
     }
     interface UtrechtIconGebruikerIngelogd {
     }
+    interface UtrechtIconGebruikersvraag {
+    }
     interface UtrechtIconGegevenswoordenboek {
     }
+    interface UtrechtIconGeld {
+    }
     interface UtrechtIconGeluid {
+    }
+    interface UtrechtIconGemeente {
     }
     interface UtrechtIconGemeenteLocatie {
     }
     interface UtrechtIconGemeenteraad {
     }
+    interface UtrechtIconGemeenteraadsvergadering {
+    }
     interface UtrechtIconGereedschap {
+    }
+    interface UtrechtIconGevondenvoorwerpen {
     }
     interface UtrechtIconGezicht {
     }
     interface UtrechtIconGezin {
+    }
+    interface UtrechtIconGezondheid {
     }
     interface UtrechtIconGlasAfval {
     }
@@ -3748,7 +4842,13 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconHerdenking {
     }
+    interface UtrechtIconHond {
+    }
     interface UtrechtIconHondenbelasting {
+    }
+    interface UtrechtIconHoogbouw {
+    }
+    interface UtrechtIconHoogwater {
     }
     interface UtrechtIconHoreca {
     }
@@ -3772,15 +4872,23 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconIdee {
     }
+    interface UtrechtIconIdkaart {
+    }
     interface UtrechtIconInformatie {
     }
     interface UtrechtIconInformation {
+    }
+    interface UtrechtIconInkomen {
+    }
+    interface UtrechtIconInloggen {
     }
     interface UtrechtIconInnovatie {
     }
     interface UtrechtIconInspraakInwoners {
     }
     interface UtrechtIconInstagram {
+    }
+    interface UtrechtIconIsolatie {
     }
     interface UtrechtIconKalender {
     }
@@ -3790,7 +4898,13 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconKlachten {
     }
+    interface UtrechtIconKopenVerkopen {
+    }
     interface UtrechtIconKroon {
+    }
+    interface UtrechtIconLaadStation {
+    }
+    interface UtrechtIconLaadenEnLossen {
     }
     interface UtrechtIconLaadpaal {
     }
@@ -3800,9 +4914,15 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconLantaarnpaalOud {
     }
+    interface UtrechtIconLeerlingenvervoer {
+    }
     interface UtrechtIconLeren {
     }
     interface UtrechtIconLetOp {
+    }
+    interface UtrechtIconLevensloop {
+    }
+    interface UtrechtIconLiefdadigheid {
     }
     interface UtrechtIconLinkedin {
     }
@@ -3812,13 +4932,21 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconListNumber {
     }
+    interface UtrechtIconLocatie {
+    }
     interface UtrechtIconLoupe {
     }
     interface UtrechtIconMail {
     }
+    interface UtrechtIconManege {
+    }
     interface UtrechtIconMarkt {
     }
+    interface UtrechtIconMarktgelden {
+    }
     interface UtrechtIconMastodon {
+    }
+    interface UtrechtIconMeeuwenoverlast {
     }
     interface UtrechtIconMelding {
     }
@@ -3850,11 +4978,29 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconMobiliteit {
     }
+    interface UtrechtIconMonitorAgrofood {
+    }
+    interface UtrechtIconMonitorDuurzaamheid {
+    }
+    interface UtrechtIconMonitorSociaal {
+    }
+    interface UtrechtIconMonitorVirus {
+    }
+    interface UtrechtIconMonitorWoningmarkt {
+    }
+    interface UtrechtIconMonument {
+    }
+    interface UtrechtIconMonumentWoning {
+    }
+    interface UtrechtIconMuseum {
+    }
     interface UtrechtIconNatuur {
     }
     interface UtrechtIconNieuwHuis {
     }
     interface UtrechtIconNieuwsbrief {
+    }
+    interface UtrechtIconNieuwsbriefDigitaal {
     }
     interface UtrechtIconNummerbord {
     }
@@ -3862,7 +5008,11 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconOmgeving {
     }
+    interface UtrechtIconOmgevingsvergunning {
+    }
     interface UtrechtIconOmgevingsvisie {
+    }
+    interface UtrechtIconOmgevingsvisie1 {
     }
     interface UtrechtIconOmgevingswet {
     }
@@ -3870,11 +5020,23 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconOndernemen {
     }
+    interface UtrechtIconOnderscheidingen {
+    }
+    interface UtrechtIconOnderwijs {
+    }
+    interface UtrechtIconOnderwijsBasis {
+    }
+    interface UtrechtIconOnderwijsHoger {
+    }
     interface UtrechtIconOpeningstijden {
+    }
+    interface UtrechtIconOpeningstijden1 {
     }
     interface UtrechtIconOverDeStad {
     }
     interface UtrechtIconOverlijden {
+    }
+    interface UtrechtIconOverlijden1 {
     }
     interface UtrechtIconPanden {
     }
@@ -3882,7 +5044,11 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconParkeerkaart {
     }
+    interface UtrechtIconParkeerplattegrond {
+    }
     interface UtrechtIconParkeervergunning {
+    }
+    interface UtrechtIconParkeervoorzieningGehandicapten {
     }
     interface UtrechtIconParken {
     }
@@ -3890,11 +5056,17 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconParkerenBedrijven {
     }
+    interface UtrechtIconParkerenBedrijvenExtra {
+    }
     interface UtrechtIconParkerenBetaalautomaat {
     }
     interface UtrechtIconParkerenBetalen {
     }
+    interface UtrechtIconParticipatie {
+    }
     interface UtrechtIconParticipatieCampagne {
+    }
+    interface UtrechtIconParticipatieChecklist {
     }
     interface UtrechtIconParticipatieLike {
     }
@@ -3902,11 +5074,21 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconPaspoort {
     }
+    interface UtrechtIconPaspoortIdkaart {
+    }
+    interface UtrechtIconPaspoortInternationaal {
+    }
     interface UtrechtIconPhone {
     }
     interface UtrechtIconPinterest {
     }
+    interface UtrechtIconPlattegrond {
+    }
     interface UtrechtIconPolarisatie {
+    }
+    interface UtrechtIconPolitiek {
+    }
+    interface UtrechtIconPortemonnee {
     }
     interface UtrechtIconPresentatie {
     }
@@ -3914,15 +5096,35 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconReadAloud {
     }
+    interface UtrechtIconReclame {
+    }
+    interface UtrechtIconReclamebelasting {
+    }
+    interface UtrechtIconRecreatie {
+    }
+    interface UtrechtIconRecylce {
+    }
+    interface UtrechtIconRekenhulp {
+    }
     interface UtrechtIconReport {
     }
     interface UtrechtIconRijbewijs {
     }
+    interface UtrechtIconRiool {
+    }
     interface UtrechtIconRioolheffing {
+    }
+    interface UtrechtIconRioolwerkzaamheden {
+    }
+    interface UtrechtIconRoerendeZaakbelasting {
     }
     interface UtrechtIconRolstoel {
     }
     interface UtrechtIconSchildGemeenteUtrecht {
+    }
+    interface UtrechtIconSchoolkostenregeling {
+    }
+    interface UtrechtIconSchuldhulpverlening {
     }
     interface UtrechtIconSearch {
     }
@@ -3934,13 +5136,19 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconSport {
     }
+    interface UtrechtIconSport1 {
+    }
     interface UtrechtIconSportEnCultuur {
+    }
+    interface UtrechtIconSportEnMuziek {
     }
     interface UtrechtIconSportVoetbal {
     }
     interface UtrechtIconStandaardProjecten {
     }
     interface UtrechtIconStookverbod {
+    }
+    interface UtrechtIconStookverbod1 {
     }
     interface UtrechtIconStraatintimidatie {
     }
@@ -3960,25 +5168,41 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconToeslag {
     }
+    interface UtrechtIconTram {
+    }
     interface UtrechtIconTrein {
     }
     interface UtrechtIconTrouwen {
     }
+    interface UtrechtIconTuinbouw {
+    }
     interface UtrechtIconTwitter {
     }
+    interface UtrechtIconUittreksel {
+    }
     interface UtrechtIconUser {
+    }
+    interface UtrechtIconUwGemeente {
     }
     interface UtrechtIconUwWijk {
     }
     interface UtrechtIconVaccinatie {
     }
+    interface UtrechtIconVeerboot {
+    }
     interface UtrechtIconVeiligeWijk {
     }
+    interface UtrechtIconVeiligheid {
+    }
     interface UtrechtIconVergaderen {
+    }
+    interface UtrechtIconVergaderenDigitaal {
     }
     interface UtrechtIconVergaderendigitaal {
     }
     interface UtrechtIconVergoeding {
+    }
+    interface UtrechtIconVergunningAlgemeen {
     }
     interface UtrechtIconVerhuizen {
     }
@@ -3994,9 +5218,15 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconVirus {
     }
+    interface UtrechtIconVlag {
+    }
     interface UtrechtIconVluchtelingen {
     }
+    interface UtrechtIconVoeding {
+    }
     interface UtrechtIconVoorzieningenVervoer {
+    }
+    interface UtrechtIconVragen {
     }
     interface UtrechtIconVrijwilligerswerk {
     }
@@ -4012,7 +5242,11 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconWarning {
     }
+    interface UtrechtIconWatertappunt {
+    }
     interface UtrechtIconWeerbaarheid {
+    }
+    interface UtrechtIconWelzijnswerk {
     }
     interface UtrechtIconWerken {
     }
@@ -4042,6 +5276,14 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconWijkZwemmen {
     }
+    interface UtrechtIconWijkteam {
+    }
+    interface UtrechtIconWindenergie {
+    }
+    interface UtrechtIconWinkelwagen {
+    }
+    interface UtrechtIconWolf {
+    }
     interface UtrechtIconWonenKosten {
     }
     interface UtrechtIconWoningZoeken {
@@ -4051,6 +5293,10 @@ declare namespace LocalJSX {
     interface UtrechtIconYoutube {
     }
     interface UtrechtIconZelfstandigWonen {
+    }
+    interface UtrechtIconZeroEmissie {
+    }
+    interface UtrechtIconZoeken {
     }
     interface UtrechtIconZoomMinus {
     }
@@ -4062,7 +5308,11 @@ declare namespace LocalJSX {
     }
     interface UtrechtIconZorgHuis {
     }
+    interface UtrechtIconZorgverzekering {
+    }
     interface UtrechtIconZweefpaal {
+    }
+    interface UtrechtIconZwemabonnement {
     }
     interface UtrechtIconZwemmen {
     }
@@ -4324,6 +5574,8 @@ declare namespace LocalJSX {
         "utrecht-html-content": UtrechtHtmlContent;
         "utrecht-iban-data": UtrechtIbanData;
         "utrecht-icon": UtrechtIcon;
+        "utrecht-icon-aanmelden": UtrechtIconAanmelden;
+        "utrecht-icon-actueel": UtrechtIconActueel;
         "utrecht-icon-afspraak-maken": UtrechtIconAfspraakMaken;
         "utrecht-icon-afval": UtrechtIconAfval;
         "utrecht-icon-afval-container": UtrechtIconAfvalContainer;
@@ -4332,21 +5584,38 @@ declare namespace LocalJSX {
         "utrecht-icon-afval-pmd": UtrechtIconAfvalPmd;
         "utrecht-icon-afval-scheiden": UtrechtIconAfvalScheiden;
         "utrecht-icon-afvalkalender": UtrechtIconAfvalkalender;
+        "utrecht-icon-airborne": UtrechtIconAirborne;
         "utrecht-icon-alleen": UtrechtIconAlleen;
+        "utrecht-icon-armoede": UtrechtIconArmoede;
         "utrecht-icon-arrow": UtrechtIconArrow;
+        "utrecht-icon-asbest": UtrechtIconAsbest;
+        "utrecht-icon-attentie": UtrechtIconAttentie;
         "utrecht-icon-auto": UtrechtIconAuto;
+        "utrecht-icon-bed": UtrechtIconBed;
+        "utrecht-icon-bedrijventerrein": UtrechtIconBedrijventerrein;
         "utrecht-icon-begroting": UtrechtIconBegroting;
+        "utrecht-icon-bel-ons": UtrechtIconBelOns;
+        "utrecht-icon-bericht": UtrechtIconBericht;
+        "utrecht-icon-beschermd-wonen": UtrechtIconBeschermdWonen;
         "utrecht-icon-bestemmingsplan": UtrechtIconBestemmingsplan;
         "utrecht-icon-betaaldatum": UtrechtIconBetaaldatum;
+        "utrecht-icon-bevolking": UtrechtIconBevolking;
+        "utrecht-icon-bevrijding": UtrechtIconBevrijding;
         "utrecht-icon-bewijsstukken": UtrechtIconBewijsstukken;
+        "utrecht-icon-bezwaar": UtrechtIconBezwaar;
         "utrecht-icon-bijstand": UtrechtIconBijstand;
+        "utrecht-icon-bijzondere-bijstand": UtrechtIconBijzondereBijstand;
         "utrecht-icon-blad": UtrechtIconBlad;
         "utrecht-icon-bluesky": UtrechtIconBluesky;
+        "utrecht-icon-bomen": UtrechtIconBomen;
         "utrecht-icon-bouw-projecten": UtrechtIconBouwProjecten;
         "utrecht-icon-bouwproject": UtrechtIconBouwproject;
         "utrecht-icon-brandgevaar": UtrechtIconBrandgevaar;
+        "utrecht-icon-brief": UtrechtIconBrief;
         "utrecht-icon-brief-betalen": UtrechtIconBriefBetalen;
+        "utrecht-icon-burgemeester": UtrechtIconBurgemeester;
         "utrecht-icon-buurtcentra": UtrechtIconBuurtcentra;
+        "utrecht-icon-chat": UtrechtIconChat;
         "utrecht-icon-checkmark": UtrechtIconCheckmark;
         "utrecht-icon-chevron-down": UtrechtIconChevronDown;
         "utrecht-icon-chevron-left": UtrechtIconChevronLeft;
@@ -4355,6 +5624,9 @@ declare namespace LocalJSX {
         "utrecht-icon-close": UtrechtIconClose;
         "utrecht-icon-coffee": UtrechtIconCoffee;
         "utrecht-icon-college-b-w": UtrechtIconCollegeBW;
+        "utrecht-icon-computer": UtrechtIconComputer;
+        "utrecht-icon-computerregeling": UtrechtIconComputerregeling;
+        "utrecht-icon-contact-gemeente": UtrechtIconContactGemeente;
         "utrecht-icon-container": UtrechtIconContainer;
         "utrecht-icon-container-bio": UtrechtIconContainerBio;
         "utrecht-icon-container-glas": UtrechtIconContainerGlas;
@@ -4365,33 +5637,47 @@ declare namespace LocalJSX {
         "utrecht-icon-container-restafval": UtrechtIconContainerRestafval;
         "utrecht-icon-container-textiel": UtrechtIconContainerTextiel;
         "utrecht-icon-cross": UtrechtIconCross;
+        "utrecht-icon-cultuur": UtrechtIconCultuur;
         "utrecht-icon-dakloos": UtrechtIconDakloos;
         "utrecht-icon-dementie": UtrechtIconDementie;
         "utrecht-icon-digitale-weerbaarheid": UtrechtIconDigitaleWeerbaarheid;
         "utrecht-icon-documenten": UtrechtIconDocumenten;
+        "utrecht-icon-dossier": UtrechtIconDossier;
         "utrecht-icon-duurzaam": UtrechtIconDuurzaam;
+        "utrecht-icon-economie": UtrechtIconEconomie;
         "utrecht-icon-eenzaamheid": UtrechtIconEenzaamheid;
         "utrecht-icon-eikenprocessie": UtrechtIconEikenprocessie;
         "utrecht-icon-elektrisch-rijden": UtrechtIconElektrischRijden;
         "utrecht-icon-energie-projecten": UtrechtIconEnergieProjecten;
         "utrecht-icon-energie-vergoeding": UtrechtIconEnergieVergoeding;
         "utrecht-icon-energietransitie": UtrechtIconEnergietransitie;
+        "utrecht-icon-enquete": UtrechtIconEnquete;
+        "utrecht-icon-erfgoed": UtrechtIconErfgoed;
+        "utrecht-icon-erfpacht": UtrechtIconErfpacht;
         "utrecht-icon-error": UtrechtIconError;
         "utrecht-icon-evenementen": UtrechtIconEvenementen;
         "utrecht-icon-facebook": UtrechtIconFacebook;
         "utrecht-icon-fiets": UtrechtIconFiets;
         "utrecht-icon-filter": UtrechtIconFilter;
         "utrecht-icon-flickr": UtrechtIconFlickr;
+        "utrecht-icon-formulier": UtrechtIconFormulier;
         "utrecht-icon-geboorte": UtrechtIconGeboorte;
+        "utrecht-icon-gebruiker": UtrechtIconGebruiker;
         "utrecht-icon-gebruiker-centraal": UtrechtIconGebruikerCentraal;
         "utrecht-icon-gebruiker-ingelogd": UtrechtIconGebruikerIngelogd;
+        "utrecht-icon-gebruikersvraag": UtrechtIconGebruikersvraag;
         "utrecht-icon-gegevenswoordenboek": UtrechtIconGegevenswoordenboek;
+        "utrecht-icon-geld": UtrechtIconGeld;
         "utrecht-icon-geluid": UtrechtIconGeluid;
+        "utrecht-icon-gemeente": UtrechtIconGemeente;
         "utrecht-icon-gemeente-locatie": UtrechtIconGemeenteLocatie;
         "utrecht-icon-gemeenteraad": UtrechtIconGemeenteraad;
+        "utrecht-icon-gemeenteraadsvergadering": UtrechtIconGemeenteraadsvergadering;
         "utrecht-icon-gereedschap": UtrechtIconGereedschap;
+        "utrecht-icon-gevondenvoorwerpen": UtrechtIconGevondenvoorwerpen;
         "utrecht-icon-gezicht": UtrechtIconGezicht;
         "utrecht-icon-gezin": UtrechtIconGezin;
+        "utrecht-icon-gezondheid": UtrechtIconGezondheid;
         "utrecht-icon-glas-afval": UtrechtIconGlasAfval;
         "utrecht-icon-glijbaan": UtrechtIconGlijbaan;
         "utrecht-icon-grafiek": UtrechtIconGrafiek;
@@ -4400,7 +5686,10 @@ declare namespace LocalJSX {
         "utrecht-icon-grofvuil-ophalen": UtrechtIconGrofvuilOphalen;
         "utrecht-icon-hamburger-menu": UtrechtIconHamburgerMenu;
         "utrecht-icon-herdenking": UtrechtIconHerdenking;
+        "utrecht-icon-hond": UtrechtIconHond;
         "utrecht-icon-hondenbelasting": UtrechtIconHondenbelasting;
+        "utrecht-icon-hoogbouw": UtrechtIconHoogbouw;
+        "utrecht-icon-hoogwater": UtrechtIconHoogwater;
         "utrecht-icon-horeca": UtrechtIconHoreca;
         "utrecht-icon-horecavergunning": UtrechtIconHorecavergunning;
         "utrecht-icon-huis": UtrechtIconHuis;
@@ -4412,30 +5701,44 @@ declare namespace LocalJSX {
         "utrecht-icon-hulpmiddelen-gezin": UtrechtIconHulpmiddelenGezin;
         "utrecht-icon-hulpverlening": UtrechtIconHulpverlening;
         "utrecht-icon-idee": UtrechtIconIdee;
+        "utrecht-icon-idkaart": UtrechtIconIdkaart;
         "utrecht-icon-informatie": UtrechtIconInformatie;
         "utrecht-icon-information": UtrechtIconInformation;
+        "utrecht-icon-inkomen": UtrechtIconInkomen;
+        "utrecht-icon-inloggen": UtrechtIconInloggen;
         "utrecht-icon-innovatie": UtrechtIconInnovatie;
         "utrecht-icon-inspraak-inwoners": UtrechtIconInspraakInwoners;
         "utrecht-icon-instagram": UtrechtIconInstagram;
+        "utrecht-icon-isolatie": UtrechtIconIsolatie;
         "utrecht-icon-kalender": UtrechtIconKalender;
         "utrecht-icon-kennis": UtrechtIconKennis;
         "utrecht-icon-kerstbomen": UtrechtIconKerstbomen;
         "utrecht-icon-klachten": UtrechtIconKlachten;
+        "utrecht-icon-kopen-verkopen": UtrechtIconKopenVerkopen;
         "utrecht-icon-kroon": UtrechtIconKroon;
+        "utrecht-icon-laad-station": UtrechtIconLaadStation;
+        "utrecht-icon-laaden-en-lossen": UtrechtIconLaadenEnLossen;
         "utrecht-icon-laadpaal": UtrechtIconLaadpaal;
         "utrecht-icon-language": UtrechtIconLanguage;
         "utrecht-icon-lantaarnpaal": UtrechtIconLantaarnpaal;
         "utrecht-icon-lantaarnpaal-oud": UtrechtIconLantaarnpaalOud;
+        "utrecht-icon-leerlingenvervoer": UtrechtIconLeerlingenvervoer;
         "utrecht-icon-leren": UtrechtIconLeren;
         "utrecht-icon-let-op": UtrechtIconLetOp;
+        "utrecht-icon-levensloop": UtrechtIconLevensloop;
+        "utrecht-icon-liefdadigheid": UtrechtIconLiefdadigheid;
         "utrecht-icon-linkedin": UtrechtIconLinkedin;
         "utrecht-icon-list": UtrechtIconList;
         "utrecht-icon-list-check": UtrechtIconListCheck;
         "utrecht-icon-list-number": UtrechtIconListNumber;
+        "utrecht-icon-locatie": UtrechtIconLocatie;
         "utrecht-icon-loupe": UtrechtIconLoupe;
         "utrecht-icon-mail": UtrechtIconMail;
+        "utrecht-icon-manege": UtrechtIconManege;
         "utrecht-icon-markt": UtrechtIconMarkt;
+        "utrecht-icon-marktgelden": UtrechtIconMarktgelden;
         "utrecht-icon-mastodon": UtrechtIconMastodon;
+        "utrecht-icon-meeuwenoverlast": UtrechtIconMeeuwenoverlast;
         "utrecht-icon-melding": UtrechtIconMelding;
         "utrecht-icon-melding-boom": UtrechtIconMeldingBoom;
         "utrecht-icon-melding-klacht": UtrechtIconMeldingKlacht;
@@ -4451,52 +5754,92 @@ declare namespace LocalJSX {
         "utrecht-icon-minus": UtrechtIconMinus;
         "utrecht-icon-minus-vertical": UtrechtIconMinusVertical;
         "utrecht-icon-mobiliteit": UtrechtIconMobiliteit;
+        "utrecht-icon-monitor-agrofood": UtrechtIconMonitorAgrofood;
+        "utrecht-icon-monitor-duurzaamheid": UtrechtIconMonitorDuurzaamheid;
+        "utrecht-icon-monitor-sociaal": UtrechtIconMonitorSociaal;
+        "utrecht-icon-monitor-virus": UtrechtIconMonitorVirus;
+        "utrecht-icon-monitor-woningmarkt": UtrechtIconMonitorWoningmarkt;
+        "utrecht-icon-monument": UtrechtIconMonument;
+        "utrecht-icon-monument-woning": UtrechtIconMonumentWoning;
+        "utrecht-icon-museum": UtrechtIconMuseum;
         "utrecht-icon-natuur": UtrechtIconNatuur;
         "utrecht-icon-nieuw-huis": UtrechtIconNieuwHuis;
         "utrecht-icon-nieuwsbrief": UtrechtIconNieuwsbrief;
+        "utrecht-icon-nieuwsbrief-digitaal": UtrechtIconNieuwsbriefDigitaal;
         "utrecht-icon-nummerbord": UtrechtIconNummerbord;
         "utrecht-icon-om-het-huis": UtrechtIconOmHetHuis;
         "utrecht-icon-omgeving": UtrechtIconOmgeving;
+        "utrecht-icon-omgevingsvergunning": UtrechtIconOmgevingsvergunning;
         "utrecht-icon-omgevingsvisie": UtrechtIconOmgevingsvisie;
+        "utrecht-icon-omgevingsvisie-1": UtrechtIconOmgevingsvisie1;
         "utrecht-icon-omgevingswet": UtrechtIconOmgevingswet;
         "utrecht-icon-onderhoud": UtrechtIconOnderhoud;
         "utrecht-icon-ondernemen": UtrechtIconOndernemen;
+        "utrecht-icon-onderscheidingen": UtrechtIconOnderscheidingen;
+        "utrecht-icon-onderwijs": UtrechtIconOnderwijs;
+        "utrecht-icon-onderwijs-basis": UtrechtIconOnderwijsBasis;
+        "utrecht-icon-onderwijs-hoger": UtrechtIconOnderwijsHoger;
         "utrecht-icon-openingstijden": UtrechtIconOpeningstijden;
+        "utrecht-icon-openingstijden-1": UtrechtIconOpeningstijden1;
         "utrecht-icon-over-de-stad": UtrechtIconOverDeStad;
         "utrecht-icon-overlijden": UtrechtIconOverlijden;
+        "utrecht-icon-overlijden-1": UtrechtIconOverlijden1;
         "utrecht-icon-panden": UtrechtIconPanden;
         "utrecht-icon-park": UtrechtIconPark;
         "utrecht-icon-parkeerkaart": UtrechtIconParkeerkaart;
+        "utrecht-icon-parkeerplattegrond": UtrechtIconParkeerplattegrond;
         "utrecht-icon-parkeervergunning": UtrechtIconParkeervergunning;
+        "utrecht-icon-parkeervoorziening-gehandicapten": UtrechtIconParkeervoorzieningGehandicapten;
         "utrecht-icon-parken": UtrechtIconParken;
         "utrecht-icon-parkeren": UtrechtIconParkeren;
         "utrecht-icon-parkeren-bedrijven": UtrechtIconParkerenBedrijven;
+        "utrecht-icon-parkeren-bedrijven-extra": UtrechtIconParkerenBedrijvenExtra;
         "utrecht-icon-parkeren-betaalautomaat": UtrechtIconParkerenBetaalautomaat;
         "utrecht-icon-parkeren-betalen": UtrechtIconParkerenBetalen;
+        "utrecht-icon-participatie": UtrechtIconParticipatie;
         "utrecht-icon-participatie-campagne": UtrechtIconParticipatieCampagne;
+        "utrecht-icon-participatie-checklist": UtrechtIconParticipatieChecklist;
         "utrecht-icon-participatie-like": UtrechtIconParticipatieLike;
         "utrecht-icon-participatie-pitch": UtrechtIconParticipatiePitch;
         "utrecht-icon-paspoort": UtrechtIconPaspoort;
+        "utrecht-icon-paspoort-idkaart": UtrechtIconPaspoortIdkaart;
+        "utrecht-icon-paspoort-internationaal": UtrechtIconPaspoortInternationaal;
         "utrecht-icon-phone": UtrechtIconPhone;
         "utrecht-icon-pinterest": UtrechtIconPinterest;
+        "utrecht-icon-plattegrond": UtrechtIconPlattegrond;
         "utrecht-icon-polarisatie": UtrechtIconPolarisatie;
+        "utrecht-icon-politiek": UtrechtIconPolitiek;
+        "utrecht-icon-portemonnee": UtrechtIconPortemonnee;
         "utrecht-icon-presentatie": UtrechtIconPresentatie;
         "utrecht-icon-prijskaartje": UtrechtIconPrijskaartje;
         "utrecht-icon-read-aloud": UtrechtIconReadAloud;
+        "utrecht-icon-reclame": UtrechtIconReclame;
+        "utrecht-icon-reclamebelasting": UtrechtIconReclamebelasting;
+        "utrecht-icon-recreatie": UtrechtIconRecreatie;
+        "utrecht-icon-recylce": UtrechtIconRecylce;
+        "utrecht-icon-rekenhulp": UtrechtIconRekenhulp;
         "utrecht-icon-report": UtrechtIconReport;
         "utrecht-icon-rijbewijs": UtrechtIconRijbewijs;
+        "utrecht-icon-riool": UtrechtIconRiool;
         "utrecht-icon-rioolheffing": UtrechtIconRioolheffing;
+        "utrecht-icon-rioolwerkzaamheden": UtrechtIconRioolwerkzaamheden;
+        "utrecht-icon-roerende-zaakbelasting": UtrechtIconRoerendeZaakbelasting;
         "utrecht-icon-rolstoel": UtrechtIconRolstoel;
         "utrecht-icon-schild-gemeente-utrecht": UtrechtIconSchildGemeenteUtrecht;
+        "utrecht-icon-schoolkostenregeling": UtrechtIconSchoolkostenregeling;
+        "utrecht-icon-schuldhulpverlening": UtrechtIconSchuldhulpverlening;
         "utrecht-icon-search": UtrechtIconSearch;
         "utrecht-icon-shoppen": UtrechtIconShoppen;
         "utrecht-icon-sinterklaas": UtrechtIconSinterklaas;
         "utrecht-icon-slechtziende-hoordende": UtrechtIconSlechtziendeHoordende;
         "utrecht-icon-sport": UtrechtIconSport;
+        "utrecht-icon-sport-1": UtrechtIconSport1;
         "utrecht-icon-sport-en-cultuur": UtrechtIconSportEnCultuur;
+        "utrecht-icon-sport-en-muziek": UtrechtIconSportEnMuziek;
         "utrecht-icon-sport-voetbal": UtrechtIconSportVoetbal;
         "utrecht-icon-standaard-projecten": UtrechtIconStandaardProjecten;
         "utrecht-icon-stookverbod": UtrechtIconStookverbod;
+        "utrecht-icon-stookverbod-1": UtrechtIconStookverbod1;
         "utrecht-icon-straatintimidatie": UtrechtIconStraatintimidatie;
         "utrecht-icon-strand": UtrechtIconStrand;
         "utrecht-icon-strooien": UtrechtIconStrooien;
@@ -4506,16 +5849,24 @@ declare namespace LocalJSX {
         "utrecht-icon-threads": UtrechtIconThreads;
         "utrecht-icon-thuiswerken": UtrechtIconThuiswerken;
         "utrecht-icon-toeslag": UtrechtIconToeslag;
+        "utrecht-icon-tram": UtrechtIconTram;
         "utrecht-icon-trein": UtrechtIconTrein;
         "utrecht-icon-trouwen": UtrechtIconTrouwen;
+        "utrecht-icon-tuinbouw": UtrechtIconTuinbouw;
         "utrecht-icon-twitter": UtrechtIconTwitter;
+        "utrecht-icon-uittreksel": UtrechtIconUittreksel;
         "utrecht-icon-user": UtrechtIconUser;
+        "utrecht-icon-uw-gemeente": UtrechtIconUwGemeente;
         "utrecht-icon-uw-wijk": UtrechtIconUwWijk;
         "utrecht-icon-vaccinatie": UtrechtIconVaccinatie;
+        "utrecht-icon-veerboot": UtrechtIconVeerboot;
         "utrecht-icon-veilige-wijk": UtrechtIconVeiligeWijk;
+        "utrecht-icon-veiligheid": UtrechtIconVeiligheid;
         "utrecht-icon-vergaderen": UtrechtIconVergaderen;
+        "utrecht-icon-vergaderen-digitaal": UtrechtIconVergaderenDigitaal;
         "utrecht-icon-vergaderendigitaal": UtrechtIconVergaderendigitaal;
         "utrecht-icon-vergoeding": UtrechtIconVergoeding;
+        "utrecht-icon-vergunning-algemeen": UtrechtIconVergunningAlgemeen;
         "utrecht-icon-verhuizen": UtrechtIconVerhuizen;
         "utrecht-icon-verkeers-projecten": UtrechtIconVerkeersProjecten;
         "utrecht-icon-verkeerslicht": UtrechtIconVerkeerslicht;
@@ -4523,8 +5874,11 @@ declare namespace LocalJSX {
         "utrecht-icon-verslaving": UtrechtIconVerslaving;
         "utrecht-icon-vervoersvoorziening": UtrechtIconVervoersvoorziening;
         "utrecht-icon-virus": UtrechtIconVirus;
+        "utrecht-icon-vlag": UtrechtIconVlag;
         "utrecht-icon-vluchtelingen": UtrechtIconVluchtelingen;
+        "utrecht-icon-voeding": UtrechtIconVoeding;
         "utrecht-icon-voorzieningen-vervoer": UtrechtIconVoorzieningenVervoer;
+        "utrecht-icon-vragen": UtrechtIconVragen;
         "utrecht-icon-vrijwilligerswerk": UtrechtIconVrijwilligerswerk;
         "utrecht-icon-vuilnisbak": UtrechtIconVuilnisbak;
         "utrecht-icon-vuilniszak": UtrechtIconVuilniszak;
@@ -4532,7 +5886,9 @@ declare namespace LocalJSX {
         "utrecht-icon-wandelstok": UtrechtIconWandelstok;
         "utrecht-icon-warm": UtrechtIconWarm;
         "utrecht-icon-warning": UtrechtIconWarning;
+        "utrecht-icon-watertappunt": UtrechtIconWatertappunt;
         "utrecht-icon-weerbaarheid": UtrechtIconWeerbaarheid;
+        "utrecht-icon-welzijnswerk": UtrechtIconWelzijnswerk;
         "utrecht-icon-werken": UtrechtIconWerken;
         "utrecht-icon-werkzaamheden": UtrechtIconWerkzaamheden;
         "utrecht-icon-whatsapp": UtrechtIconWhatsapp;
@@ -4547,17 +5903,25 @@ declare namespace LocalJSX {
         "utrecht-icon-wijk-speelplaats": UtrechtIconWijkSpeelplaats;
         "utrecht-icon-wijk-sport": UtrechtIconWijkSport;
         "utrecht-icon-wijk-zwemmen": UtrechtIconWijkZwemmen;
+        "utrecht-icon-wijkteam": UtrechtIconWijkteam;
+        "utrecht-icon-windenergie": UtrechtIconWindenergie;
+        "utrecht-icon-winkelwagen": UtrechtIconWinkelwagen;
+        "utrecht-icon-wolf": UtrechtIconWolf;
         "utrecht-icon-wonen-kosten": UtrechtIconWonenKosten;
         "utrecht-icon-woning-zoeken": UtrechtIconWoningZoeken;
         "utrecht-icon-x": UtrechtIconX;
         "utrecht-icon-youtube": UtrechtIconYoutube;
         "utrecht-icon-zelfstandig-wonen": UtrechtIconZelfstandigWonen;
+        "utrecht-icon-zero-emissie": UtrechtIconZeroEmissie;
+        "utrecht-icon-zoeken": UtrechtIconZoeken;
         "utrecht-icon-zoom-minus": UtrechtIconZoomMinus;
         "utrecht-icon-zoom-plus": UtrechtIconZoomPlus;
         "utrecht-icon-zoomin": UtrechtIconZoomin;
         "utrecht-icon-zoomout": UtrechtIconZoomout;
         "utrecht-icon-zorg-huis": UtrechtIconZorgHuis;
+        "utrecht-icon-zorgverzekering": UtrechtIconZorgverzekering;
         "utrecht-icon-zweefpaal": UtrechtIconZweefpaal;
+        "utrecht-icon-zwemabonnement": UtrechtIconZwemabonnement;
         "utrecht-icon-zwemmen": UtrechtIconZwemmen;
         "utrecht-link": UtrechtLink;
         "utrecht-link-button": UtrechtLinkButton;
@@ -4661,6 +6025,8 @@ declare module "@stencil/core" {
             "utrecht-html-content": LocalJSX.UtrechtHtmlContent & JSXBase.HTMLAttributes<HTMLUtrechtHtmlContentElement>;
             "utrecht-iban-data": LocalJSX.UtrechtIbanData & JSXBase.HTMLAttributes<HTMLUtrechtIbanDataElement>;
             "utrecht-icon": LocalJSX.UtrechtIcon & JSXBase.HTMLAttributes<HTMLUtrechtIconElement>;
+            "utrecht-icon-aanmelden": LocalJSX.UtrechtIconAanmelden & JSXBase.HTMLAttributes<HTMLUtrechtIconAanmeldenElement>;
+            "utrecht-icon-actueel": LocalJSX.UtrechtIconActueel & JSXBase.HTMLAttributes<HTMLUtrechtIconActueelElement>;
             "utrecht-icon-afspraak-maken": LocalJSX.UtrechtIconAfspraakMaken & JSXBase.HTMLAttributes<HTMLUtrechtIconAfspraakMakenElement>;
             "utrecht-icon-afval": LocalJSX.UtrechtIconAfval & JSXBase.HTMLAttributes<HTMLUtrechtIconAfvalElement>;
             "utrecht-icon-afval-container": LocalJSX.UtrechtIconAfvalContainer & JSXBase.HTMLAttributes<HTMLUtrechtIconAfvalContainerElement>;
@@ -4669,21 +6035,38 @@ declare module "@stencil/core" {
             "utrecht-icon-afval-pmd": LocalJSX.UtrechtIconAfvalPmd & JSXBase.HTMLAttributes<HTMLUtrechtIconAfvalPmdElement>;
             "utrecht-icon-afval-scheiden": LocalJSX.UtrechtIconAfvalScheiden & JSXBase.HTMLAttributes<HTMLUtrechtIconAfvalScheidenElement>;
             "utrecht-icon-afvalkalender": LocalJSX.UtrechtIconAfvalkalender & JSXBase.HTMLAttributes<HTMLUtrechtIconAfvalkalenderElement>;
+            "utrecht-icon-airborne": LocalJSX.UtrechtIconAirborne & JSXBase.HTMLAttributes<HTMLUtrechtIconAirborneElement>;
             "utrecht-icon-alleen": LocalJSX.UtrechtIconAlleen & JSXBase.HTMLAttributes<HTMLUtrechtIconAlleenElement>;
+            "utrecht-icon-armoede": LocalJSX.UtrechtIconArmoede & JSXBase.HTMLAttributes<HTMLUtrechtIconArmoedeElement>;
             "utrecht-icon-arrow": LocalJSX.UtrechtIconArrow & JSXBase.HTMLAttributes<HTMLUtrechtIconArrowElement>;
+            "utrecht-icon-asbest": LocalJSX.UtrechtIconAsbest & JSXBase.HTMLAttributes<HTMLUtrechtIconAsbestElement>;
+            "utrecht-icon-attentie": LocalJSX.UtrechtIconAttentie & JSXBase.HTMLAttributes<HTMLUtrechtIconAttentieElement>;
             "utrecht-icon-auto": LocalJSX.UtrechtIconAuto & JSXBase.HTMLAttributes<HTMLUtrechtIconAutoElement>;
+            "utrecht-icon-bed": LocalJSX.UtrechtIconBed & JSXBase.HTMLAttributes<HTMLUtrechtIconBedElement>;
+            "utrecht-icon-bedrijventerrein": LocalJSX.UtrechtIconBedrijventerrein & JSXBase.HTMLAttributes<HTMLUtrechtIconBedrijventerreinElement>;
             "utrecht-icon-begroting": LocalJSX.UtrechtIconBegroting & JSXBase.HTMLAttributes<HTMLUtrechtIconBegrotingElement>;
+            "utrecht-icon-bel-ons": LocalJSX.UtrechtIconBelOns & JSXBase.HTMLAttributes<HTMLUtrechtIconBelOnsElement>;
+            "utrecht-icon-bericht": LocalJSX.UtrechtIconBericht & JSXBase.HTMLAttributes<HTMLUtrechtIconBerichtElement>;
+            "utrecht-icon-beschermd-wonen": LocalJSX.UtrechtIconBeschermdWonen & JSXBase.HTMLAttributes<HTMLUtrechtIconBeschermdWonenElement>;
             "utrecht-icon-bestemmingsplan": LocalJSX.UtrechtIconBestemmingsplan & JSXBase.HTMLAttributes<HTMLUtrechtIconBestemmingsplanElement>;
             "utrecht-icon-betaaldatum": LocalJSX.UtrechtIconBetaaldatum & JSXBase.HTMLAttributes<HTMLUtrechtIconBetaaldatumElement>;
+            "utrecht-icon-bevolking": LocalJSX.UtrechtIconBevolking & JSXBase.HTMLAttributes<HTMLUtrechtIconBevolkingElement>;
+            "utrecht-icon-bevrijding": LocalJSX.UtrechtIconBevrijding & JSXBase.HTMLAttributes<HTMLUtrechtIconBevrijdingElement>;
             "utrecht-icon-bewijsstukken": LocalJSX.UtrechtIconBewijsstukken & JSXBase.HTMLAttributes<HTMLUtrechtIconBewijsstukkenElement>;
+            "utrecht-icon-bezwaar": LocalJSX.UtrechtIconBezwaar & JSXBase.HTMLAttributes<HTMLUtrechtIconBezwaarElement>;
             "utrecht-icon-bijstand": LocalJSX.UtrechtIconBijstand & JSXBase.HTMLAttributes<HTMLUtrechtIconBijstandElement>;
+            "utrecht-icon-bijzondere-bijstand": LocalJSX.UtrechtIconBijzondereBijstand & JSXBase.HTMLAttributes<HTMLUtrechtIconBijzondereBijstandElement>;
             "utrecht-icon-blad": LocalJSX.UtrechtIconBlad & JSXBase.HTMLAttributes<HTMLUtrechtIconBladElement>;
             "utrecht-icon-bluesky": LocalJSX.UtrechtIconBluesky & JSXBase.HTMLAttributes<HTMLUtrechtIconBlueskyElement>;
+            "utrecht-icon-bomen": LocalJSX.UtrechtIconBomen & JSXBase.HTMLAttributes<HTMLUtrechtIconBomenElement>;
             "utrecht-icon-bouw-projecten": LocalJSX.UtrechtIconBouwProjecten & JSXBase.HTMLAttributes<HTMLUtrechtIconBouwProjectenElement>;
             "utrecht-icon-bouwproject": LocalJSX.UtrechtIconBouwproject & JSXBase.HTMLAttributes<HTMLUtrechtIconBouwprojectElement>;
             "utrecht-icon-brandgevaar": LocalJSX.UtrechtIconBrandgevaar & JSXBase.HTMLAttributes<HTMLUtrechtIconBrandgevaarElement>;
+            "utrecht-icon-brief": LocalJSX.UtrechtIconBrief & JSXBase.HTMLAttributes<HTMLUtrechtIconBriefElement>;
             "utrecht-icon-brief-betalen": LocalJSX.UtrechtIconBriefBetalen & JSXBase.HTMLAttributes<HTMLUtrechtIconBriefBetalenElement>;
+            "utrecht-icon-burgemeester": LocalJSX.UtrechtIconBurgemeester & JSXBase.HTMLAttributes<HTMLUtrechtIconBurgemeesterElement>;
             "utrecht-icon-buurtcentra": LocalJSX.UtrechtIconBuurtcentra & JSXBase.HTMLAttributes<HTMLUtrechtIconBuurtcentraElement>;
+            "utrecht-icon-chat": LocalJSX.UtrechtIconChat & JSXBase.HTMLAttributes<HTMLUtrechtIconChatElement>;
             "utrecht-icon-checkmark": LocalJSX.UtrechtIconCheckmark & JSXBase.HTMLAttributes<HTMLUtrechtIconCheckmarkElement>;
             "utrecht-icon-chevron-down": LocalJSX.UtrechtIconChevronDown & JSXBase.HTMLAttributes<HTMLUtrechtIconChevronDownElement>;
             "utrecht-icon-chevron-left": LocalJSX.UtrechtIconChevronLeft & JSXBase.HTMLAttributes<HTMLUtrechtIconChevronLeftElement>;
@@ -4692,6 +6075,9 @@ declare module "@stencil/core" {
             "utrecht-icon-close": LocalJSX.UtrechtIconClose & JSXBase.HTMLAttributes<HTMLUtrechtIconCloseElement>;
             "utrecht-icon-coffee": LocalJSX.UtrechtIconCoffee & JSXBase.HTMLAttributes<HTMLUtrechtIconCoffeeElement>;
             "utrecht-icon-college-b-w": LocalJSX.UtrechtIconCollegeBW & JSXBase.HTMLAttributes<HTMLUtrechtIconCollegeBWElement>;
+            "utrecht-icon-computer": LocalJSX.UtrechtIconComputer & JSXBase.HTMLAttributes<HTMLUtrechtIconComputerElement>;
+            "utrecht-icon-computerregeling": LocalJSX.UtrechtIconComputerregeling & JSXBase.HTMLAttributes<HTMLUtrechtIconComputerregelingElement>;
+            "utrecht-icon-contact-gemeente": LocalJSX.UtrechtIconContactGemeente & JSXBase.HTMLAttributes<HTMLUtrechtIconContactGemeenteElement>;
             "utrecht-icon-container": LocalJSX.UtrechtIconContainer & JSXBase.HTMLAttributes<HTMLUtrechtIconContainerElement>;
             "utrecht-icon-container-bio": LocalJSX.UtrechtIconContainerBio & JSXBase.HTMLAttributes<HTMLUtrechtIconContainerBioElement>;
             "utrecht-icon-container-glas": LocalJSX.UtrechtIconContainerGlas & JSXBase.HTMLAttributes<HTMLUtrechtIconContainerGlasElement>;
@@ -4702,33 +6088,47 @@ declare module "@stencil/core" {
             "utrecht-icon-container-restafval": LocalJSX.UtrechtIconContainerRestafval & JSXBase.HTMLAttributes<HTMLUtrechtIconContainerRestafvalElement>;
             "utrecht-icon-container-textiel": LocalJSX.UtrechtIconContainerTextiel & JSXBase.HTMLAttributes<HTMLUtrechtIconContainerTextielElement>;
             "utrecht-icon-cross": LocalJSX.UtrechtIconCross & JSXBase.HTMLAttributes<HTMLUtrechtIconCrossElement>;
+            "utrecht-icon-cultuur": LocalJSX.UtrechtIconCultuur & JSXBase.HTMLAttributes<HTMLUtrechtIconCultuurElement>;
             "utrecht-icon-dakloos": LocalJSX.UtrechtIconDakloos & JSXBase.HTMLAttributes<HTMLUtrechtIconDakloosElement>;
             "utrecht-icon-dementie": LocalJSX.UtrechtIconDementie & JSXBase.HTMLAttributes<HTMLUtrechtIconDementieElement>;
             "utrecht-icon-digitale-weerbaarheid": LocalJSX.UtrechtIconDigitaleWeerbaarheid & JSXBase.HTMLAttributes<HTMLUtrechtIconDigitaleWeerbaarheidElement>;
             "utrecht-icon-documenten": LocalJSX.UtrechtIconDocumenten & JSXBase.HTMLAttributes<HTMLUtrechtIconDocumentenElement>;
+            "utrecht-icon-dossier": LocalJSX.UtrechtIconDossier & JSXBase.HTMLAttributes<HTMLUtrechtIconDossierElement>;
             "utrecht-icon-duurzaam": LocalJSX.UtrechtIconDuurzaam & JSXBase.HTMLAttributes<HTMLUtrechtIconDuurzaamElement>;
+            "utrecht-icon-economie": LocalJSX.UtrechtIconEconomie & JSXBase.HTMLAttributes<HTMLUtrechtIconEconomieElement>;
             "utrecht-icon-eenzaamheid": LocalJSX.UtrechtIconEenzaamheid & JSXBase.HTMLAttributes<HTMLUtrechtIconEenzaamheidElement>;
             "utrecht-icon-eikenprocessie": LocalJSX.UtrechtIconEikenprocessie & JSXBase.HTMLAttributes<HTMLUtrechtIconEikenprocessieElement>;
             "utrecht-icon-elektrisch-rijden": LocalJSX.UtrechtIconElektrischRijden & JSXBase.HTMLAttributes<HTMLUtrechtIconElektrischRijdenElement>;
             "utrecht-icon-energie-projecten": LocalJSX.UtrechtIconEnergieProjecten & JSXBase.HTMLAttributes<HTMLUtrechtIconEnergieProjectenElement>;
             "utrecht-icon-energie-vergoeding": LocalJSX.UtrechtIconEnergieVergoeding & JSXBase.HTMLAttributes<HTMLUtrechtIconEnergieVergoedingElement>;
             "utrecht-icon-energietransitie": LocalJSX.UtrechtIconEnergietransitie & JSXBase.HTMLAttributes<HTMLUtrechtIconEnergietransitieElement>;
+            "utrecht-icon-enquete": LocalJSX.UtrechtIconEnquete & JSXBase.HTMLAttributes<HTMLUtrechtIconEnqueteElement>;
+            "utrecht-icon-erfgoed": LocalJSX.UtrechtIconErfgoed & JSXBase.HTMLAttributes<HTMLUtrechtIconErfgoedElement>;
+            "utrecht-icon-erfpacht": LocalJSX.UtrechtIconErfpacht & JSXBase.HTMLAttributes<HTMLUtrechtIconErfpachtElement>;
             "utrecht-icon-error": LocalJSX.UtrechtIconError & JSXBase.HTMLAttributes<HTMLUtrechtIconErrorElement>;
             "utrecht-icon-evenementen": LocalJSX.UtrechtIconEvenementen & JSXBase.HTMLAttributes<HTMLUtrechtIconEvenementenElement>;
             "utrecht-icon-facebook": LocalJSX.UtrechtIconFacebook & JSXBase.HTMLAttributes<HTMLUtrechtIconFacebookElement>;
             "utrecht-icon-fiets": LocalJSX.UtrechtIconFiets & JSXBase.HTMLAttributes<HTMLUtrechtIconFietsElement>;
             "utrecht-icon-filter": LocalJSX.UtrechtIconFilter & JSXBase.HTMLAttributes<HTMLUtrechtIconFilterElement>;
             "utrecht-icon-flickr": LocalJSX.UtrechtIconFlickr & JSXBase.HTMLAttributes<HTMLUtrechtIconFlickrElement>;
+            "utrecht-icon-formulier": LocalJSX.UtrechtIconFormulier & JSXBase.HTMLAttributes<HTMLUtrechtIconFormulierElement>;
             "utrecht-icon-geboorte": LocalJSX.UtrechtIconGeboorte & JSXBase.HTMLAttributes<HTMLUtrechtIconGeboorteElement>;
+            "utrecht-icon-gebruiker": LocalJSX.UtrechtIconGebruiker & JSXBase.HTMLAttributes<HTMLUtrechtIconGebruikerElement>;
             "utrecht-icon-gebruiker-centraal": LocalJSX.UtrechtIconGebruikerCentraal & JSXBase.HTMLAttributes<HTMLUtrechtIconGebruikerCentraalElement>;
             "utrecht-icon-gebruiker-ingelogd": LocalJSX.UtrechtIconGebruikerIngelogd & JSXBase.HTMLAttributes<HTMLUtrechtIconGebruikerIngelogdElement>;
+            "utrecht-icon-gebruikersvraag": LocalJSX.UtrechtIconGebruikersvraag & JSXBase.HTMLAttributes<HTMLUtrechtIconGebruikersvraagElement>;
             "utrecht-icon-gegevenswoordenboek": LocalJSX.UtrechtIconGegevenswoordenboek & JSXBase.HTMLAttributes<HTMLUtrechtIconGegevenswoordenboekElement>;
+            "utrecht-icon-geld": LocalJSX.UtrechtIconGeld & JSXBase.HTMLAttributes<HTMLUtrechtIconGeldElement>;
             "utrecht-icon-geluid": LocalJSX.UtrechtIconGeluid & JSXBase.HTMLAttributes<HTMLUtrechtIconGeluidElement>;
+            "utrecht-icon-gemeente": LocalJSX.UtrechtIconGemeente & JSXBase.HTMLAttributes<HTMLUtrechtIconGemeenteElement>;
             "utrecht-icon-gemeente-locatie": LocalJSX.UtrechtIconGemeenteLocatie & JSXBase.HTMLAttributes<HTMLUtrechtIconGemeenteLocatieElement>;
             "utrecht-icon-gemeenteraad": LocalJSX.UtrechtIconGemeenteraad & JSXBase.HTMLAttributes<HTMLUtrechtIconGemeenteraadElement>;
+            "utrecht-icon-gemeenteraadsvergadering": LocalJSX.UtrechtIconGemeenteraadsvergadering & JSXBase.HTMLAttributes<HTMLUtrechtIconGemeenteraadsvergaderingElement>;
             "utrecht-icon-gereedschap": LocalJSX.UtrechtIconGereedschap & JSXBase.HTMLAttributes<HTMLUtrechtIconGereedschapElement>;
+            "utrecht-icon-gevondenvoorwerpen": LocalJSX.UtrechtIconGevondenvoorwerpen & JSXBase.HTMLAttributes<HTMLUtrechtIconGevondenvoorwerpenElement>;
             "utrecht-icon-gezicht": LocalJSX.UtrechtIconGezicht & JSXBase.HTMLAttributes<HTMLUtrechtIconGezichtElement>;
             "utrecht-icon-gezin": LocalJSX.UtrechtIconGezin & JSXBase.HTMLAttributes<HTMLUtrechtIconGezinElement>;
+            "utrecht-icon-gezondheid": LocalJSX.UtrechtIconGezondheid & JSXBase.HTMLAttributes<HTMLUtrechtIconGezondheidElement>;
             "utrecht-icon-glas-afval": LocalJSX.UtrechtIconGlasAfval & JSXBase.HTMLAttributes<HTMLUtrechtIconGlasAfvalElement>;
             "utrecht-icon-glijbaan": LocalJSX.UtrechtIconGlijbaan & JSXBase.HTMLAttributes<HTMLUtrechtIconGlijbaanElement>;
             "utrecht-icon-grafiek": LocalJSX.UtrechtIconGrafiek & JSXBase.HTMLAttributes<HTMLUtrechtIconGrafiekElement>;
@@ -4737,7 +6137,10 @@ declare module "@stencil/core" {
             "utrecht-icon-grofvuil-ophalen": LocalJSX.UtrechtIconGrofvuilOphalen & JSXBase.HTMLAttributes<HTMLUtrechtIconGrofvuilOphalenElement>;
             "utrecht-icon-hamburger-menu": LocalJSX.UtrechtIconHamburgerMenu & JSXBase.HTMLAttributes<HTMLUtrechtIconHamburgerMenuElement>;
             "utrecht-icon-herdenking": LocalJSX.UtrechtIconHerdenking & JSXBase.HTMLAttributes<HTMLUtrechtIconHerdenkingElement>;
+            "utrecht-icon-hond": LocalJSX.UtrechtIconHond & JSXBase.HTMLAttributes<HTMLUtrechtIconHondElement>;
             "utrecht-icon-hondenbelasting": LocalJSX.UtrechtIconHondenbelasting & JSXBase.HTMLAttributes<HTMLUtrechtIconHondenbelastingElement>;
+            "utrecht-icon-hoogbouw": LocalJSX.UtrechtIconHoogbouw & JSXBase.HTMLAttributes<HTMLUtrechtIconHoogbouwElement>;
+            "utrecht-icon-hoogwater": LocalJSX.UtrechtIconHoogwater & JSXBase.HTMLAttributes<HTMLUtrechtIconHoogwaterElement>;
             "utrecht-icon-horeca": LocalJSX.UtrechtIconHoreca & JSXBase.HTMLAttributes<HTMLUtrechtIconHorecaElement>;
             "utrecht-icon-horecavergunning": LocalJSX.UtrechtIconHorecavergunning & JSXBase.HTMLAttributes<HTMLUtrechtIconHorecavergunningElement>;
             "utrecht-icon-huis": LocalJSX.UtrechtIconHuis & JSXBase.HTMLAttributes<HTMLUtrechtIconHuisElement>;
@@ -4749,30 +6152,44 @@ declare module "@stencil/core" {
             "utrecht-icon-hulpmiddelen-gezin": LocalJSX.UtrechtIconHulpmiddelenGezin & JSXBase.HTMLAttributes<HTMLUtrechtIconHulpmiddelenGezinElement>;
             "utrecht-icon-hulpverlening": LocalJSX.UtrechtIconHulpverlening & JSXBase.HTMLAttributes<HTMLUtrechtIconHulpverleningElement>;
             "utrecht-icon-idee": LocalJSX.UtrechtIconIdee & JSXBase.HTMLAttributes<HTMLUtrechtIconIdeeElement>;
+            "utrecht-icon-idkaart": LocalJSX.UtrechtIconIdkaart & JSXBase.HTMLAttributes<HTMLUtrechtIconIdkaartElement>;
             "utrecht-icon-informatie": LocalJSX.UtrechtIconInformatie & JSXBase.HTMLAttributes<HTMLUtrechtIconInformatieElement>;
             "utrecht-icon-information": LocalJSX.UtrechtIconInformation & JSXBase.HTMLAttributes<HTMLUtrechtIconInformationElement>;
+            "utrecht-icon-inkomen": LocalJSX.UtrechtIconInkomen & JSXBase.HTMLAttributes<HTMLUtrechtIconInkomenElement>;
+            "utrecht-icon-inloggen": LocalJSX.UtrechtIconInloggen & JSXBase.HTMLAttributes<HTMLUtrechtIconInloggenElement>;
             "utrecht-icon-innovatie": LocalJSX.UtrechtIconInnovatie & JSXBase.HTMLAttributes<HTMLUtrechtIconInnovatieElement>;
             "utrecht-icon-inspraak-inwoners": LocalJSX.UtrechtIconInspraakInwoners & JSXBase.HTMLAttributes<HTMLUtrechtIconInspraakInwonersElement>;
             "utrecht-icon-instagram": LocalJSX.UtrechtIconInstagram & JSXBase.HTMLAttributes<HTMLUtrechtIconInstagramElement>;
+            "utrecht-icon-isolatie": LocalJSX.UtrechtIconIsolatie & JSXBase.HTMLAttributes<HTMLUtrechtIconIsolatieElement>;
             "utrecht-icon-kalender": LocalJSX.UtrechtIconKalender & JSXBase.HTMLAttributes<HTMLUtrechtIconKalenderElement>;
             "utrecht-icon-kennis": LocalJSX.UtrechtIconKennis & JSXBase.HTMLAttributes<HTMLUtrechtIconKennisElement>;
             "utrecht-icon-kerstbomen": LocalJSX.UtrechtIconKerstbomen & JSXBase.HTMLAttributes<HTMLUtrechtIconKerstbomenElement>;
             "utrecht-icon-klachten": LocalJSX.UtrechtIconKlachten & JSXBase.HTMLAttributes<HTMLUtrechtIconKlachtenElement>;
+            "utrecht-icon-kopen-verkopen": LocalJSX.UtrechtIconKopenVerkopen & JSXBase.HTMLAttributes<HTMLUtrechtIconKopenVerkopenElement>;
             "utrecht-icon-kroon": LocalJSX.UtrechtIconKroon & JSXBase.HTMLAttributes<HTMLUtrechtIconKroonElement>;
+            "utrecht-icon-laad-station": LocalJSX.UtrechtIconLaadStation & JSXBase.HTMLAttributes<HTMLUtrechtIconLaadStationElement>;
+            "utrecht-icon-laaden-en-lossen": LocalJSX.UtrechtIconLaadenEnLossen & JSXBase.HTMLAttributes<HTMLUtrechtIconLaadenEnLossenElement>;
             "utrecht-icon-laadpaal": LocalJSX.UtrechtIconLaadpaal & JSXBase.HTMLAttributes<HTMLUtrechtIconLaadpaalElement>;
             "utrecht-icon-language": LocalJSX.UtrechtIconLanguage & JSXBase.HTMLAttributes<HTMLUtrechtIconLanguageElement>;
             "utrecht-icon-lantaarnpaal": LocalJSX.UtrechtIconLantaarnpaal & JSXBase.HTMLAttributes<HTMLUtrechtIconLantaarnpaalElement>;
             "utrecht-icon-lantaarnpaal-oud": LocalJSX.UtrechtIconLantaarnpaalOud & JSXBase.HTMLAttributes<HTMLUtrechtIconLantaarnpaalOudElement>;
+            "utrecht-icon-leerlingenvervoer": LocalJSX.UtrechtIconLeerlingenvervoer & JSXBase.HTMLAttributes<HTMLUtrechtIconLeerlingenvervoerElement>;
             "utrecht-icon-leren": LocalJSX.UtrechtIconLeren & JSXBase.HTMLAttributes<HTMLUtrechtIconLerenElement>;
             "utrecht-icon-let-op": LocalJSX.UtrechtIconLetOp & JSXBase.HTMLAttributes<HTMLUtrechtIconLetOpElement>;
+            "utrecht-icon-levensloop": LocalJSX.UtrechtIconLevensloop & JSXBase.HTMLAttributes<HTMLUtrechtIconLevensloopElement>;
+            "utrecht-icon-liefdadigheid": LocalJSX.UtrechtIconLiefdadigheid & JSXBase.HTMLAttributes<HTMLUtrechtIconLiefdadigheidElement>;
             "utrecht-icon-linkedin": LocalJSX.UtrechtIconLinkedin & JSXBase.HTMLAttributes<HTMLUtrechtIconLinkedinElement>;
             "utrecht-icon-list": LocalJSX.UtrechtIconList & JSXBase.HTMLAttributes<HTMLUtrechtIconListElement>;
             "utrecht-icon-list-check": LocalJSX.UtrechtIconListCheck & JSXBase.HTMLAttributes<HTMLUtrechtIconListCheckElement>;
             "utrecht-icon-list-number": LocalJSX.UtrechtIconListNumber & JSXBase.HTMLAttributes<HTMLUtrechtIconListNumberElement>;
+            "utrecht-icon-locatie": LocalJSX.UtrechtIconLocatie & JSXBase.HTMLAttributes<HTMLUtrechtIconLocatieElement>;
             "utrecht-icon-loupe": LocalJSX.UtrechtIconLoupe & JSXBase.HTMLAttributes<HTMLUtrechtIconLoupeElement>;
             "utrecht-icon-mail": LocalJSX.UtrechtIconMail & JSXBase.HTMLAttributes<HTMLUtrechtIconMailElement>;
+            "utrecht-icon-manege": LocalJSX.UtrechtIconManege & JSXBase.HTMLAttributes<HTMLUtrechtIconManegeElement>;
             "utrecht-icon-markt": LocalJSX.UtrechtIconMarkt & JSXBase.HTMLAttributes<HTMLUtrechtIconMarktElement>;
+            "utrecht-icon-marktgelden": LocalJSX.UtrechtIconMarktgelden & JSXBase.HTMLAttributes<HTMLUtrechtIconMarktgeldenElement>;
             "utrecht-icon-mastodon": LocalJSX.UtrechtIconMastodon & JSXBase.HTMLAttributes<HTMLUtrechtIconMastodonElement>;
+            "utrecht-icon-meeuwenoverlast": LocalJSX.UtrechtIconMeeuwenoverlast & JSXBase.HTMLAttributes<HTMLUtrechtIconMeeuwenoverlastElement>;
             "utrecht-icon-melding": LocalJSX.UtrechtIconMelding & JSXBase.HTMLAttributes<HTMLUtrechtIconMeldingElement>;
             "utrecht-icon-melding-boom": LocalJSX.UtrechtIconMeldingBoom & JSXBase.HTMLAttributes<HTMLUtrechtIconMeldingBoomElement>;
             "utrecht-icon-melding-klacht": LocalJSX.UtrechtIconMeldingKlacht & JSXBase.HTMLAttributes<HTMLUtrechtIconMeldingKlachtElement>;
@@ -4788,52 +6205,92 @@ declare module "@stencil/core" {
             "utrecht-icon-minus": LocalJSX.UtrechtIconMinus & JSXBase.HTMLAttributes<HTMLUtrechtIconMinusElement>;
             "utrecht-icon-minus-vertical": LocalJSX.UtrechtIconMinusVertical & JSXBase.HTMLAttributes<HTMLUtrechtIconMinusVerticalElement>;
             "utrecht-icon-mobiliteit": LocalJSX.UtrechtIconMobiliteit & JSXBase.HTMLAttributes<HTMLUtrechtIconMobiliteitElement>;
+            "utrecht-icon-monitor-agrofood": LocalJSX.UtrechtIconMonitorAgrofood & JSXBase.HTMLAttributes<HTMLUtrechtIconMonitorAgrofoodElement>;
+            "utrecht-icon-monitor-duurzaamheid": LocalJSX.UtrechtIconMonitorDuurzaamheid & JSXBase.HTMLAttributes<HTMLUtrechtIconMonitorDuurzaamheidElement>;
+            "utrecht-icon-monitor-sociaal": LocalJSX.UtrechtIconMonitorSociaal & JSXBase.HTMLAttributes<HTMLUtrechtIconMonitorSociaalElement>;
+            "utrecht-icon-monitor-virus": LocalJSX.UtrechtIconMonitorVirus & JSXBase.HTMLAttributes<HTMLUtrechtIconMonitorVirusElement>;
+            "utrecht-icon-monitor-woningmarkt": LocalJSX.UtrechtIconMonitorWoningmarkt & JSXBase.HTMLAttributes<HTMLUtrechtIconMonitorWoningmarktElement>;
+            "utrecht-icon-monument": LocalJSX.UtrechtIconMonument & JSXBase.HTMLAttributes<HTMLUtrechtIconMonumentElement>;
+            "utrecht-icon-monument-woning": LocalJSX.UtrechtIconMonumentWoning & JSXBase.HTMLAttributes<HTMLUtrechtIconMonumentWoningElement>;
+            "utrecht-icon-museum": LocalJSX.UtrechtIconMuseum & JSXBase.HTMLAttributes<HTMLUtrechtIconMuseumElement>;
             "utrecht-icon-natuur": LocalJSX.UtrechtIconNatuur & JSXBase.HTMLAttributes<HTMLUtrechtIconNatuurElement>;
             "utrecht-icon-nieuw-huis": LocalJSX.UtrechtIconNieuwHuis & JSXBase.HTMLAttributes<HTMLUtrechtIconNieuwHuisElement>;
             "utrecht-icon-nieuwsbrief": LocalJSX.UtrechtIconNieuwsbrief & JSXBase.HTMLAttributes<HTMLUtrechtIconNieuwsbriefElement>;
+            "utrecht-icon-nieuwsbrief-digitaal": LocalJSX.UtrechtIconNieuwsbriefDigitaal & JSXBase.HTMLAttributes<HTMLUtrechtIconNieuwsbriefDigitaalElement>;
             "utrecht-icon-nummerbord": LocalJSX.UtrechtIconNummerbord & JSXBase.HTMLAttributes<HTMLUtrechtIconNummerbordElement>;
             "utrecht-icon-om-het-huis": LocalJSX.UtrechtIconOmHetHuis & JSXBase.HTMLAttributes<HTMLUtrechtIconOmHetHuisElement>;
             "utrecht-icon-omgeving": LocalJSX.UtrechtIconOmgeving & JSXBase.HTMLAttributes<HTMLUtrechtIconOmgevingElement>;
+            "utrecht-icon-omgevingsvergunning": LocalJSX.UtrechtIconOmgevingsvergunning & JSXBase.HTMLAttributes<HTMLUtrechtIconOmgevingsvergunningElement>;
             "utrecht-icon-omgevingsvisie": LocalJSX.UtrechtIconOmgevingsvisie & JSXBase.HTMLAttributes<HTMLUtrechtIconOmgevingsvisieElement>;
+            "utrecht-icon-omgevingsvisie-1": LocalJSX.UtrechtIconOmgevingsvisie1 & JSXBase.HTMLAttributes<HTMLUtrechtIconOmgevingsvisie1Element>;
             "utrecht-icon-omgevingswet": LocalJSX.UtrechtIconOmgevingswet & JSXBase.HTMLAttributes<HTMLUtrechtIconOmgevingswetElement>;
             "utrecht-icon-onderhoud": LocalJSX.UtrechtIconOnderhoud & JSXBase.HTMLAttributes<HTMLUtrechtIconOnderhoudElement>;
             "utrecht-icon-ondernemen": LocalJSX.UtrechtIconOndernemen & JSXBase.HTMLAttributes<HTMLUtrechtIconOndernemenElement>;
+            "utrecht-icon-onderscheidingen": LocalJSX.UtrechtIconOnderscheidingen & JSXBase.HTMLAttributes<HTMLUtrechtIconOnderscheidingenElement>;
+            "utrecht-icon-onderwijs": LocalJSX.UtrechtIconOnderwijs & JSXBase.HTMLAttributes<HTMLUtrechtIconOnderwijsElement>;
+            "utrecht-icon-onderwijs-basis": LocalJSX.UtrechtIconOnderwijsBasis & JSXBase.HTMLAttributes<HTMLUtrechtIconOnderwijsBasisElement>;
+            "utrecht-icon-onderwijs-hoger": LocalJSX.UtrechtIconOnderwijsHoger & JSXBase.HTMLAttributes<HTMLUtrechtIconOnderwijsHogerElement>;
             "utrecht-icon-openingstijden": LocalJSX.UtrechtIconOpeningstijden & JSXBase.HTMLAttributes<HTMLUtrechtIconOpeningstijdenElement>;
+            "utrecht-icon-openingstijden-1": LocalJSX.UtrechtIconOpeningstijden1 & JSXBase.HTMLAttributes<HTMLUtrechtIconOpeningstijden1Element>;
             "utrecht-icon-over-de-stad": LocalJSX.UtrechtIconOverDeStad & JSXBase.HTMLAttributes<HTMLUtrechtIconOverDeStadElement>;
             "utrecht-icon-overlijden": LocalJSX.UtrechtIconOverlijden & JSXBase.HTMLAttributes<HTMLUtrechtIconOverlijdenElement>;
+            "utrecht-icon-overlijden-1": LocalJSX.UtrechtIconOverlijden1 & JSXBase.HTMLAttributes<HTMLUtrechtIconOverlijden1Element>;
             "utrecht-icon-panden": LocalJSX.UtrechtIconPanden & JSXBase.HTMLAttributes<HTMLUtrechtIconPandenElement>;
             "utrecht-icon-park": LocalJSX.UtrechtIconPark & JSXBase.HTMLAttributes<HTMLUtrechtIconParkElement>;
             "utrecht-icon-parkeerkaart": LocalJSX.UtrechtIconParkeerkaart & JSXBase.HTMLAttributes<HTMLUtrechtIconParkeerkaartElement>;
+            "utrecht-icon-parkeerplattegrond": LocalJSX.UtrechtIconParkeerplattegrond & JSXBase.HTMLAttributes<HTMLUtrechtIconParkeerplattegrondElement>;
             "utrecht-icon-parkeervergunning": LocalJSX.UtrechtIconParkeervergunning & JSXBase.HTMLAttributes<HTMLUtrechtIconParkeervergunningElement>;
+            "utrecht-icon-parkeervoorziening-gehandicapten": LocalJSX.UtrechtIconParkeervoorzieningGehandicapten & JSXBase.HTMLAttributes<HTMLUtrechtIconParkeervoorzieningGehandicaptenElement>;
             "utrecht-icon-parken": LocalJSX.UtrechtIconParken & JSXBase.HTMLAttributes<HTMLUtrechtIconParkenElement>;
             "utrecht-icon-parkeren": LocalJSX.UtrechtIconParkeren & JSXBase.HTMLAttributes<HTMLUtrechtIconParkerenElement>;
             "utrecht-icon-parkeren-bedrijven": LocalJSX.UtrechtIconParkerenBedrijven & JSXBase.HTMLAttributes<HTMLUtrechtIconParkerenBedrijvenElement>;
+            "utrecht-icon-parkeren-bedrijven-extra": LocalJSX.UtrechtIconParkerenBedrijvenExtra & JSXBase.HTMLAttributes<HTMLUtrechtIconParkerenBedrijvenExtraElement>;
             "utrecht-icon-parkeren-betaalautomaat": LocalJSX.UtrechtIconParkerenBetaalautomaat & JSXBase.HTMLAttributes<HTMLUtrechtIconParkerenBetaalautomaatElement>;
             "utrecht-icon-parkeren-betalen": LocalJSX.UtrechtIconParkerenBetalen & JSXBase.HTMLAttributes<HTMLUtrechtIconParkerenBetalenElement>;
+            "utrecht-icon-participatie": LocalJSX.UtrechtIconParticipatie & JSXBase.HTMLAttributes<HTMLUtrechtIconParticipatieElement>;
             "utrecht-icon-participatie-campagne": LocalJSX.UtrechtIconParticipatieCampagne & JSXBase.HTMLAttributes<HTMLUtrechtIconParticipatieCampagneElement>;
+            "utrecht-icon-participatie-checklist": LocalJSX.UtrechtIconParticipatieChecklist & JSXBase.HTMLAttributes<HTMLUtrechtIconParticipatieChecklistElement>;
             "utrecht-icon-participatie-like": LocalJSX.UtrechtIconParticipatieLike & JSXBase.HTMLAttributes<HTMLUtrechtIconParticipatieLikeElement>;
             "utrecht-icon-participatie-pitch": LocalJSX.UtrechtIconParticipatiePitch & JSXBase.HTMLAttributes<HTMLUtrechtIconParticipatiePitchElement>;
             "utrecht-icon-paspoort": LocalJSX.UtrechtIconPaspoort & JSXBase.HTMLAttributes<HTMLUtrechtIconPaspoortElement>;
+            "utrecht-icon-paspoort-idkaart": LocalJSX.UtrechtIconPaspoortIdkaart & JSXBase.HTMLAttributes<HTMLUtrechtIconPaspoortIdkaartElement>;
+            "utrecht-icon-paspoort-internationaal": LocalJSX.UtrechtIconPaspoortInternationaal & JSXBase.HTMLAttributes<HTMLUtrechtIconPaspoortInternationaalElement>;
             "utrecht-icon-phone": LocalJSX.UtrechtIconPhone & JSXBase.HTMLAttributes<HTMLUtrechtIconPhoneElement>;
             "utrecht-icon-pinterest": LocalJSX.UtrechtIconPinterest & JSXBase.HTMLAttributes<HTMLUtrechtIconPinterestElement>;
+            "utrecht-icon-plattegrond": LocalJSX.UtrechtIconPlattegrond & JSXBase.HTMLAttributes<HTMLUtrechtIconPlattegrondElement>;
             "utrecht-icon-polarisatie": LocalJSX.UtrechtIconPolarisatie & JSXBase.HTMLAttributes<HTMLUtrechtIconPolarisatieElement>;
+            "utrecht-icon-politiek": LocalJSX.UtrechtIconPolitiek & JSXBase.HTMLAttributes<HTMLUtrechtIconPolitiekElement>;
+            "utrecht-icon-portemonnee": LocalJSX.UtrechtIconPortemonnee & JSXBase.HTMLAttributes<HTMLUtrechtIconPortemonneeElement>;
             "utrecht-icon-presentatie": LocalJSX.UtrechtIconPresentatie & JSXBase.HTMLAttributes<HTMLUtrechtIconPresentatieElement>;
             "utrecht-icon-prijskaartje": LocalJSX.UtrechtIconPrijskaartje & JSXBase.HTMLAttributes<HTMLUtrechtIconPrijskaartjeElement>;
             "utrecht-icon-read-aloud": LocalJSX.UtrechtIconReadAloud & JSXBase.HTMLAttributes<HTMLUtrechtIconReadAloudElement>;
+            "utrecht-icon-reclame": LocalJSX.UtrechtIconReclame & JSXBase.HTMLAttributes<HTMLUtrechtIconReclameElement>;
+            "utrecht-icon-reclamebelasting": LocalJSX.UtrechtIconReclamebelasting & JSXBase.HTMLAttributes<HTMLUtrechtIconReclamebelastingElement>;
+            "utrecht-icon-recreatie": LocalJSX.UtrechtIconRecreatie & JSXBase.HTMLAttributes<HTMLUtrechtIconRecreatieElement>;
+            "utrecht-icon-recylce": LocalJSX.UtrechtIconRecylce & JSXBase.HTMLAttributes<HTMLUtrechtIconRecylceElement>;
+            "utrecht-icon-rekenhulp": LocalJSX.UtrechtIconRekenhulp & JSXBase.HTMLAttributes<HTMLUtrechtIconRekenhulpElement>;
             "utrecht-icon-report": LocalJSX.UtrechtIconReport & JSXBase.HTMLAttributes<HTMLUtrechtIconReportElement>;
             "utrecht-icon-rijbewijs": LocalJSX.UtrechtIconRijbewijs & JSXBase.HTMLAttributes<HTMLUtrechtIconRijbewijsElement>;
+            "utrecht-icon-riool": LocalJSX.UtrechtIconRiool & JSXBase.HTMLAttributes<HTMLUtrechtIconRioolElement>;
             "utrecht-icon-rioolheffing": LocalJSX.UtrechtIconRioolheffing & JSXBase.HTMLAttributes<HTMLUtrechtIconRioolheffingElement>;
+            "utrecht-icon-rioolwerkzaamheden": LocalJSX.UtrechtIconRioolwerkzaamheden & JSXBase.HTMLAttributes<HTMLUtrechtIconRioolwerkzaamhedenElement>;
+            "utrecht-icon-roerende-zaakbelasting": LocalJSX.UtrechtIconRoerendeZaakbelasting & JSXBase.HTMLAttributes<HTMLUtrechtIconRoerendeZaakbelastingElement>;
             "utrecht-icon-rolstoel": LocalJSX.UtrechtIconRolstoel & JSXBase.HTMLAttributes<HTMLUtrechtIconRolstoelElement>;
             "utrecht-icon-schild-gemeente-utrecht": LocalJSX.UtrechtIconSchildGemeenteUtrecht & JSXBase.HTMLAttributes<HTMLUtrechtIconSchildGemeenteUtrechtElement>;
+            "utrecht-icon-schoolkostenregeling": LocalJSX.UtrechtIconSchoolkostenregeling & JSXBase.HTMLAttributes<HTMLUtrechtIconSchoolkostenregelingElement>;
+            "utrecht-icon-schuldhulpverlening": LocalJSX.UtrechtIconSchuldhulpverlening & JSXBase.HTMLAttributes<HTMLUtrechtIconSchuldhulpverleningElement>;
             "utrecht-icon-search": LocalJSX.UtrechtIconSearch & JSXBase.HTMLAttributes<HTMLUtrechtIconSearchElement>;
             "utrecht-icon-shoppen": LocalJSX.UtrechtIconShoppen & JSXBase.HTMLAttributes<HTMLUtrechtIconShoppenElement>;
             "utrecht-icon-sinterklaas": LocalJSX.UtrechtIconSinterklaas & JSXBase.HTMLAttributes<HTMLUtrechtIconSinterklaasElement>;
             "utrecht-icon-slechtziende-hoordende": LocalJSX.UtrechtIconSlechtziendeHoordende & JSXBase.HTMLAttributes<HTMLUtrechtIconSlechtziendeHoordendeElement>;
             "utrecht-icon-sport": LocalJSX.UtrechtIconSport & JSXBase.HTMLAttributes<HTMLUtrechtIconSportElement>;
+            "utrecht-icon-sport-1": LocalJSX.UtrechtIconSport1 & JSXBase.HTMLAttributes<HTMLUtrechtIconSport1Element>;
             "utrecht-icon-sport-en-cultuur": LocalJSX.UtrechtIconSportEnCultuur & JSXBase.HTMLAttributes<HTMLUtrechtIconSportEnCultuurElement>;
+            "utrecht-icon-sport-en-muziek": LocalJSX.UtrechtIconSportEnMuziek & JSXBase.HTMLAttributes<HTMLUtrechtIconSportEnMuziekElement>;
             "utrecht-icon-sport-voetbal": LocalJSX.UtrechtIconSportVoetbal & JSXBase.HTMLAttributes<HTMLUtrechtIconSportVoetbalElement>;
             "utrecht-icon-standaard-projecten": LocalJSX.UtrechtIconStandaardProjecten & JSXBase.HTMLAttributes<HTMLUtrechtIconStandaardProjectenElement>;
             "utrecht-icon-stookverbod": LocalJSX.UtrechtIconStookverbod & JSXBase.HTMLAttributes<HTMLUtrechtIconStookverbodElement>;
+            "utrecht-icon-stookverbod-1": LocalJSX.UtrechtIconStookverbod1 & JSXBase.HTMLAttributes<HTMLUtrechtIconStookverbod1Element>;
             "utrecht-icon-straatintimidatie": LocalJSX.UtrechtIconStraatintimidatie & JSXBase.HTMLAttributes<HTMLUtrechtIconStraatintimidatieElement>;
             "utrecht-icon-strand": LocalJSX.UtrechtIconStrand & JSXBase.HTMLAttributes<HTMLUtrechtIconStrandElement>;
             "utrecht-icon-strooien": LocalJSX.UtrechtIconStrooien & JSXBase.HTMLAttributes<HTMLUtrechtIconStrooienElement>;
@@ -4843,16 +6300,24 @@ declare module "@stencil/core" {
             "utrecht-icon-threads": LocalJSX.UtrechtIconThreads & JSXBase.HTMLAttributes<HTMLUtrechtIconThreadsElement>;
             "utrecht-icon-thuiswerken": LocalJSX.UtrechtIconThuiswerken & JSXBase.HTMLAttributes<HTMLUtrechtIconThuiswerkenElement>;
             "utrecht-icon-toeslag": LocalJSX.UtrechtIconToeslag & JSXBase.HTMLAttributes<HTMLUtrechtIconToeslagElement>;
+            "utrecht-icon-tram": LocalJSX.UtrechtIconTram & JSXBase.HTMLAttributes<HTMLUtrechtIconTramElement>;
             "utrecht-icon-trein": LocalJSX.UtrechtIconTrein & JSXBase.HTMLAttributes<HTMLUtrechtIconTreinElement>;
             "utrecht-icon-trouwen": LocalJSX.UtrechtIconTrouwen & JSXBase.HTMLAttributes<HTMLUtrechtIconTrouwenElement>;
+            "utrecht-icon-tuinbouw": LocalJSX.UtrechtIconTuinbouw & JSXBase.HTMLAttributes<HTMLUtrechtIconTuinbouwElement>;
             "utrecht-icon-twitter": LocalJSX.UtrechtIconTwitter & JSXBase.HTMLAttributes<HTMLUtrechtIconTwitterElement>;
+            "utrecht-icon-uittreksel": LocalJSX.UtrechtIconUittreksel & JSXBase.HTMLAttributes<HTMLUtrechtIconUittrekselElement>;
             "utrecht-icon-user": LocalJSX.UtrechtIconUser & JSXBase.HTMLAttributes<HTMLUtrechtIconUserElement>;
+            "utrecht-icon-uw-gemeente": LocalJSX.UtrechtIconUwGemeente & JSXBase.HTMLAttributes<HTMLUtrechtIconUwGemeenteElement>;
             "utrecht-icon-uw-wijk": LocalJSX.UtrechtIconUwWijk & JSXBase.HTMLAttributes<HTMLUtrechtIconUwWijkElement>;
             "utrecht-icon-vaccinatie": LocalJSX.UtrechtIconVaccinatie & JSXBase.HTMLAttributes<HTMLUtrechtIconVaccinatieElement>;
+            "utrecht-icon-veerboot": LocalJSX.UtrechtIconVeerboot & JSXBase.HTMLAttributes<HTMLUtrechtIconVeerbootElement>;
             "utrecht-icon-veilige-wijk": LocalJSX.UtrechtIconVeiligeWijk & JSXBase.HTMLAttributes<HTMLUtrechtIconVeiligeWijkElement>;
+            "utrecht-icon-veiligheid": LocalJSX.UtrechtIconVeiligheid & JSXBase.HTMLAttributes<HTMLUtrechtIconVeiligheidElement>;
             "utrecht-icon-vergaderen": LocalJSX.UtrechtIconVergaderen & JSXBase.HTMLAttributes<HTMLUtrechtIconVergaderenElement>;
+            "utrecht-icon-vergaderen-digitaal": LocalJSX.UtrechtIconVergaderenDigitaal & JSXBase.HTMLAttributes<HTMLUtrechtIconVergaderenDigitaalElement>;
             "utrecht-icon-vergaderendigitaal": LocalJSX.UtrechtIconVergaderendigitaal & JSXBase.HTMLAttributes<HTMLUtrechtIconVergaderendigitaalElement>;
             "utrecht-icon-vergoeding": LocalJSX.UtrechtIconVergoeding & JSXBase.HTMLAttributes<HTMLUtrechtIconVergoedingElement>;
+            "utrecht-icon-vergunning-algemeen": LocalJSX.UtrechtIconVergunningAlgemeen & JSXBase.HTMLAttributes<HTMLUtrechtIconVergunningAlgemeenElement>;
             "utrecht-icon-verhuizen": LocalJSX.UtrechtIconVerhuizen & JSXBase.HTMLAttributes<HTMLUtrechtIconVerhuizenElement>;
             "utrecht-icon-verkeers-projecten": LocalJSX.UtrechtIconVerkeersProjecten & JSXBase.HTMLAttributes<HTMLUtrechtIconVerkeersProjectenElement>;
             "utrecht-icon-verkeerslicht": LocalJSX.UtrechtIconVerkeerslicht & JSXBase.HTMLAttributes<HTMLUtrechtIconVerkeerslichtElement>;
@@ -4860,8 +6325,11 @@ declare module "@stencil/core" {
             "utrecht-icon-verslaving": LocalJSX.UtrechtIconVerslaving & JSXBase.HTMLAttributes<HTMLUtrechtIconVerslavingElement>;
             "utrecht-icon-vervoersvoorziening": LocalJSX.UtrechtIconVervoersvoorziening & JSXBase.HTMLAttributes<HTMLUtrechtIconVervoersvoorzieningElement>;
             "utrecht-icon-virus": LocalJSX.UtrechtIconVirus & JSXBase.HTMLAttributes<HTMLUtrechtIconVirusElement>;
+            "utrecht-icon-vlag": LocalJSX.UtrechtIconVlag & JSXBase.HTMLAttributes<HTMLUtrechtIconVlagElement>;
             "utrecht-icon-vluchtelingen": LocalJSX.UtrechtIconVluchtelingen & JSXBase.HTMLAttributes<HTMLUtrechtIconVluchtelingenElement>;
+            "utrecht-icon-voeding": LocalJSX.UtrechtIconVoeding & JSXBase.HTMLAttributes<HTMLUtrechtIconVoedingElement>;
             "utrecht-icon-voorzieningen-vervoer": LocalJSX.UtrechtIconVoorzieningenVervoer & JSXBase.HTMLAttributes<HTMLUtrechtIconVoorzieningenVervoerElement>;
+            "utrecht-icon-vragen": LocalJSX.UtrechtIconVragen & JSXBase.HTMLAttributes<HTMLUtrechtIconVragenElement>;
             "utrecht-icon-vrijwilligerswerk": LocalJSX.UtrechtIconVrijwilligerswerk & JSXBase.HTMLAttributes<HTMLUtrechtIconVrijwilligerswerkElement>;
             "utrecht-icon-vuilnisbak": LocalJSX.UtrechtIconVuilnisbak & JSXBase.HTMLAttributes<HTMLUtrechtIconVuilnisbakElement>;
             "utrecht-icon-vuilniszak": LocalJSX.UtrechtIconVuilniszak & JSXBase.HTMLAttributes<HTMLUtrechtIconVuilniszakElement>;
@@ -4869,7 +6337,9 @@ declare module "@stencil/core" {
             "utrecht-icon-wandelstok": LocalJSX.UtrechtIconWandelstok & JSXBase.HTMLAttributes<HTMLUtrechtIconWandelstokElement>;
             "utrecht-icon-warm": LocalJSX.UtrechtIconWarm & JSXBase.HTMLAttributes<HTMLUtrechtIconWarmElement>;
             "utrecht-icon-warning": LocalJSX.UtrechtIconWarning & JSXBase.HTMLAttributes<HTMLUtrechtIconWarningElement>;
+            "utrecht-icon-watertappunt": LocalJSX.UtrechtIconWatertappunt & JSXBase.HTMLAttributes<HTMLUtrechtIconWatertappuntElement>;
             "utrecht-icon-weerbaarheid": LocalJSX.UtrechtIconWeerbaarheid & JSXBase.HTMLAttributes<HTMLUtrechtIconWeerbaarheidElement>;
+            "utrecht-icon-welzijnswerk": LocalJSX.UtrechtIconWelzijnswerk & JSXBase.HTMLAttributes<HTMLUtrechtIconWelzijnswerkElement>;
             "utrecht-icon-werken": LocalJSX.UtrechtIconWerken & JSXBase.HTMLAttributes<HTMLUtrechtIconWerkenElement>;
             "utrecht-icon-werkzaamheden": LocalJSX.UtrechtIconWerkzaamheden & JSXBase.HTMLAttributes<HTMLUtrechtIconWerkzaamhedenElement>;
             "utrecht-icon-whatsapp": LocalJSX.UtrechtIconWhatsapp & JSXBase.HTMLAttributes<HTMLUtrechtIconWhatsappElement>;
@@ -4884,17 +6354,25 @@ declare module "@stencil/core" {
             "utrecht-icon-wijk-speelplaats": LocalJSX.UtrechtIconWijkSpeelplaats & JSXBase.HTMLAttributes<HTMLUtrechtIconWijkSpeelplaatsElement>;
             "utrecht-icon-wijk-sport": LocalJSX.UtrechtIconWijkSport & JSXBase.HTMLAttributes<HTMLUtrechtIconWijkSportElement>;
             "utrecht-icon-wijk-zwemmen": LocalJSX.UtrechtIconWijkZwemmen & JSXBase.HTMLAttributes<HTMLUtrechtIconWijkZwemmenElement>;
+            "utrecht-icon-wijkteam": LocalJSX.UtrechtIconWijkteam & JSXBase.HTMLAttributes<HTMLUtrechtIconWijkteamElement>;
+            "utrecht-icon-windenergie": LocalJSX.UtrechtIconWindenergie & JSXBase.HTMLAttributes<HTMLUtrechtIconWindenergieElement>;
+            "utrecht-icon-winkelwagen": LocalJSX.UtrechtIconWinkelwagen & JSXBase.HTMLAttributes<HTMLUtrechtIconWinkelwagenElement>;
+            "utrecht-icon-wolf": LocalJSX.UtrechtIconWolf & JSXBase.HTMLAttributes<HTMLUtrechtIconWolfElement>;
             "utrecht-icon-wonen-kosten": LocalJSX.UtrechtIconWonenKosten & JSXBase.HTMLAttributes<HTMLUtrechtIconWonenKostenElement>;
             "utrecht-icon-woning-zoeken": LocalJSX.UtrechtIconWoningZoeken & JSXBase.HTMLAttributes<HTMLUtrechtIconWoningZoekenElement>;
             "utrecht-icon-x": LocalJSX.UtrechtIconX & JSXBase.HTMLAttributes<HTMLUtrechtIconXElement>;
             "utrecht-icon-youtube": LocalJSX.UtrechtIconYoutube & JSXBase.HTMLAttributes<HTMLUtrechtIconYoutubeElement>;
             "utrecht-icon-zelfstandig-wonen": LocalJSX.UtrechtIconZelfstandigWonen & JSXBase.HTMLAttributes<HTMLUtrechtIconZelfstandigWonenElement>;
+            "utrecht-icon-zero-emissie": LocalJSX.UtrechtIconZeroEmissie & JSXBase.HTMLAttributes<HTMLUtrechtIconZeroEmissieElement>;
+            "utrecht-icon-zoeken": LocalJSX.UtrechtIconZoeken & JSXBase.HTMLAttributes<HTMLUtrechtIconZoekenElement>;
             "utrecht-icon-zoom-minus": LocalJSX.UtrechtIconZoomMinus & JSXBase.HTMLAttributes<HTMLUtrechtIconZoomMinusElement>;
             "utrecht-icon-zoom-plus": LocalJSX.UtrechtIconZoomPlus & JSXBase.HTMLAttributes<HTMLUtrechtIconZoomPlusElement>;
             "utrecht-icon-zoomin": LocalJSX.UtrechtIconZoomin & JSXBase.HTMLAttributes<HTMLUtrechtIconZoominElement>;
             "utrecht-icon-zoomout": LocalJSX.UtrechtIconZoomout & JSXBase.HTMLAttributes<HTMLUtrechtIconZoomoutElement>;
             "utrecht-icon-zorg-huis": LocalJSX.UtrechtIconZorgHuis & JSXBase.HTMLAttributes<HTMLUtrechtIconZorgHuisElement>;
+            "utrecht-icon-zorgverzekering": LocalJSX.UtrechtIconZorgverzekering & JSXBase.HTMLAttributes<HTMLUtrechtIconZorgverzekeringElement>;
             "utrecht-icon-zweefpaal": LocalJSX.UtrechtIconZweefpaal & JSXBase.HTMLAttributes<HTMLUtrechtIconZweefpaalElement>;
+            "utrecht-icon-zwemabonnement": LocalJSX.UtrechtIconZwemabonnement & JSXBase.HTMLAttributes<HTMLUtrechtIconZwemabonnementElement>;
             "utrecht-icon-zwemmen": LocalJSX.UtrechtIconZwemmen & JSXBase.HTMLAttributes<HTMLUtrechtIconZwemmenElement>;
             "utrecht-link": LocalJSX.UtrechtLink & JSXBase.HTMLAttributes<HTMLUtrechtLinkElement>;
             "utrecht-link-button": LocalJSX.UtrechtLinkButton & JSXBase.HTMLAttributes<HTMLUtrechtLinkButtonElement>;
