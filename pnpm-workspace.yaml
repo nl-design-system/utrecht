@@ -29,6 +29,15 @@ minimumReleaseAgeExclude:
   - "@nl-rvo/*"
   - "@rijkshuisstijl-community/*"
   - "@utrecht/*"
+  - piscina@4.9.4
+  - proxy-addr@2.0.8
+  - tinypool@2.1.1 || 2.1.2
+  - shell-quote@1.11.0
+  - handlebars@4.7.10
+  - "@storybook/core@8.6.19"
+  - storybook@8.6.19 || 9.1.21 || 10.6.2
+  - next@15.5.28
+  - cross-spawn@7.1.0
 
 overrides:
   websocket-driver@<0.7.5: ">=0.7.5"
