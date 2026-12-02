@@ -69,12 +69,10 @@ export const ContactCard = forwardRef(
     return (
       <div ref={ref} className={clsx('utrecht-contact-card', className)} {...restProps}>
         {(heading || subtitle) && (
-          <div className="utrecht-contact-card__title">
-            <Heading level={2}>
-              {heading}
-              {subtitle && <span className="utrecht-contact-card__subtitle">&nbsp;{subtitle}</span>}
-            </Heading>
-          </div>
+          <hgroup className="utrecht-contact-card__title">
+            <Heading level={2}>{heading}</Heading>
+            {subtitle && <p className="utrecht-contact-card__subtitle">{subtitle}</p>}
+          </hgroup>
         )}
         {sectionCount > 0 && (
           <Grid spacing="md" className="utrecht-contact-card__grid">
