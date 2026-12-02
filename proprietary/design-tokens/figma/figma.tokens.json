@@ -3187,7 +3187,7 @@
           },
           "font-weight": {
             "$type": "fontWeights",
-            "$value": "{basis.text.font-weight.bold}"
+            "$value": "{basis.text.font-weight.semibold}"
           },
           "line-height": {
             "$type": "lineHeights",
@@ -8281,7 +8281,7 @@
         "label": {
           "margin-block-end": {
             "$type": "dimension",
-            "$value": "{basis.space.block.md}"
+            "$value": "{basis.space.block.lg}"
           }
         }
       },
