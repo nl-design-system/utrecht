@@ -137,7 +137,7 @@
     "style-loader": "3.3.4",
     "ts-loader": "9.5.4",
     "typescript": "5.9.3",
-    "vite": "5.0.13"
+    "vite": "8.4.0"
   },
   "scripts": {
     "build": "storybook build --output-dir dist/ --config-dir config/ --quiet",
