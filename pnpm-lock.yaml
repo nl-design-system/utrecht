@@ -5939,7 +5939,7 @@ importers:
         version: 1.0.0-alpha.128
       '@open-formulieren/formio-renderer':
         specifier: 2.0.0
-        version: 2.0.0(30b2e86bca4abfcfba211da1f2388017)
+        version: 2.0.0(70e08187a759cc881b7467840f06bce3)
       '@open-formulieren/leaflet-tools':
         specifier: 1.0.0
         version: 1.0.0(leaflet@1.9.4)
@@ -6948,10 +6948,10 @@ importers:
         version: 0.0.2-alpha.94
       '@open-formulieren/formio-renderer':
         specifier: 3.0.0-alpha.6
-        version: 3.0.0-alpha.6(0fbf57e223a8d43ec688a19d7f62bc8e)
+        version: 3.0.0-alpha.6(9d24fa76b9e8acf938344c0e660b899b)
       '@open-formulieren/sdk':
         specifier: 3.5.10
-        version: 3.5.10(e22c2f4106f17e45e49d576eb6987bfc)
+        version: 3.5.10(036578b0fca74dee55166452010c9310)
       '@react-leaflet/core':
         specifier: 3.0.0
         version: 3.0.0(leaflet@1.9.4)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -15368,8 +15368,8 @@ packages:
   '@unicode/unicode-15.1.0@1.5.2':
     resolution: {integrity: sha512-7PAgnShDr8ziK6XeHB/TUVFboDFEhaQKKyrw55/Kx9o6AQDy1s7dJ9KRpRerW9nrR5qMGUQvOqTXOAek6ZIXkg==}
 
-  '@utrecht/button-css@4.0.1':
-    resolution: {integrity: sha512-FUGMLlIu8p5aRtZrUgPk7KnHUnVaTcwS7dYhCOGGHqau7MUf8I41hKfp1gc77ptxgNAgw3s8EA1vmeH8UdON9w==}
+  '@utrecht/button-css@4.1.0':
+    resolution: {integrity: sha512-N/oL04X5m4uON2HhI7U7u+abP82Gof2D8cQu9mj21QMw8vI8hyaR13xEtP3YIcpNK/eVGxj5a5C/kYH0o/Zuyg==}
 
   '@utrecht/button-group-css@3.0.1':
     resolution: {integrity: sha512-Riw8fMht4t/aYiwHfxQnhTp5ryLI40U7m+zK4PMBq0H735EgT4uCSBvFxzNhCehYuU38247Xdat9ZNZhIN28qQ==}
@@ -15381,8 +15381,8 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@utrecht/button-react@3.0.3':
-    resolution: {integrity: sha512-uinooD8Ybc+qFL4OBkj0mt8MXB8EMuFKM2OQ+ENvWvvnJDJm2FhEVyvV81G64SFlXEZvOaWQeKPlR1Ka4wE2kA==}
+  '@utrecht/button-react@3.0.4':
+    resolution: {integrity: sha512-7fJfI/xGtTAcmuPhuDp9qwbwsmZDf7kWHXFpnUusUjp+hhu6hPzjTAyJC3V6aXJTZ+63ms6TiwRhQe0gXRZDqw==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -15391,8 +15391,8 @@ packages:
   '@utrecht/calendar-css@3.0.1':
     resolution: {integrity: sha512-Yot9Fai6XMtFonR82XTNWcuomuArvnahdmECsAInVcVfcjS+w3MImgtoObGM3ZJLYAnlBCJf8a4t1Jt1WfhUcg==}
 
-  '@utrecht/calendar-react@1.1.5':
-    resolution: {integrity: sha512-jPJfW299WIzEka4fG/7YFftphGQ6AcBqEEJ9MKEiDirhgmJkfeHJkPJXqp+EQVGPFEzp8rb4Cf5WJcqRHEurDA==}
+  '@utrecht/calendar-react@1.1.6':
+    resolution: {integrity: sha512-CCdznfACqLWQR7CDUrBdBU6zLY+liN5H/tCG7JijGO3IYwazozYqLWCFGLMyEaGmgWyPg9qfshT4YJ/PnC/S7w==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -15461,11 +15461,11 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@utrecht/link-css@3.0.1':
-    resolution: {integrity: sha512-Us/X9ziHRiqj2nsWLLedrOVT0K/BMVMV5ASYgg1yqexKqaQlKfizWzq9w1UP6MAqjVKAmX+gKsLLCV+CMllHAg==}
+  '@utrecht/link-css@3.1.0':
+    resolution: {integrity: sha512-qHtZfyG3SMON2YOuAOGNClDYGubd/iNSLXBcAZ+YWMWqAM7IgKJx8ZdtpVx4pDjyiKSx1hKb3Q12M+K2MEaAuQ==}
 
-  '@utrecht/link-react@1.0.12':
-    resolution: {integrity: sha512-Y4yhSguh2YOqhehDYD3JWsiCk5T5CL72dJK+1TI1V45oKJI/zeXH27fw7js5yrf7yXrCLVRuGLWisKK1BGdMCg==}
+  '@utrecht/link-react@1.0.13':
+    resolution: {integrity: sha512-O15kdzBersXZR0r130A/8ZdAbx+MgBFCatnPHYWzCPFMlwtpQYYOHESw+HOtRKSvGh3IQtU8B4hxza5jj20vhA==}
     peerDependencies:
       '@babel/runtime': '*'
       react: ^18.0.0 || ^19.0.0
@@ -17409,8 +17409,8 @@ packages:
     engines: {node: '>=10.14', npm: '>=6', yarn: '>=1'}
     hasBin: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crossvent@1.5.5:
@@ -33548,7 +33548,7 @@ snapshots:
       postcss-preset-env: 10.5.0(postcss@8.5.33)
       terser-webpack-plugin: 5.3.14(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.25.9)(uglify-js@3.17.4)(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
       tslib: 2.8.1
-      url-loader: 4.1.1(file-loader@6.2.0(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
+      url-loader: 4.1.1(file-loader@6.2.0(webpack@5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
       webpack: 5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)
       webpackbar: 6.0.1(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
     transitivePeerDependencies:
@@ -33667,7 +33667,7 @@ snapshots:
       tslib: 2.8.1
       unified: 11.0.5
       unist-util-visit: 5.0.0
-      url-loader: 4.1.1(file-loader@6.2.0(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
+      url-loader: 4.1.1(file-loader@6.2.0(webpack@5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
       vfile: 6.0.3
       webpack: 5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)
     transitivePeerDependencies:
@@ -34236,7 +34236,7 @@ snapshots:
       prompts: 2.4.2
       resolve-pathname: 3.0.0
       tslib: 2.8.1
-      url-loader: 4.1.1(file-loader@6.2.0(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
+      url-loader: 4.1.1(file-loader@6.2.0(webpack@5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
       utility-types: 3.10.0
       webpack: 5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)
     transitivePeerDependencies:
@@ -36087,7 +36087,7 @@ snapshots:
 
   '@open-formulieren/design-tokens@0.66.0': {}
 
-  '@open-formulieren/formio-renderer@1.8.8(6ceee2863a9e856f4039beee8b9c27dd)':
+  '@open-formulieren/formio-renderer@1.8.8(f79843ab73924e6af85167449a9616c6)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@floating-ui/react': 0.27.20(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -36097,14 +36097,14 @@ snapshots:
       '@open-formulieren/types': 1.6.1
       '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/button-react': link:packages/components-react/button-react
-      '@utrecht/calendar-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/calendar-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/component-library-react': link:packages/component-library-react
       '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/form-field-description-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/form-field-react': link:packages/components-react/form-field-react
       '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/link-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/textbox-react': link:packages/components-react/textbox-react
       clsx: 2.1.1
@@ -36135,7 +36135,7 @@ snapshots:
       - prop-types
       - react-dom
 
-  '@open-formulieren/formio-renderer@2.0.0(30b2e86bca4abfcfba211da1f2388017)':
+  '@open-formulieren/formio-renderer@2.0.0(70e08187a759cc881b7467840f06bce3)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@bbt/bem': 1.0.1
@@ -36145,8 +36145,8 @@ snapshots:
       '@open-formulieren/leaflet-tools': 1.0.0(leaflet@1.9.4)
       '@open-formulieren/types': 1.6.1
       '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@utrecht/calendar-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/button-react': 3.0.4(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/calendar-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/component-library-react': link:packages/component-library-react
       '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -36185,7 +36185,7 @@ snapshots:
       - prop-types
       - react-dom
 
-  '@open-formulieren/formio-renderer@3.0.0-alpha.6(0fbf57e223a8d43ec688a19d7f62bc8e)':
+  '@open-formulieren/formio-renderer@3.0.0-alpha.6(9d24fa76b9e8acf938344c0e660b899b)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@bbt/bem': 1.0.1
@@ -36196,7 +36196,7 @@ snapshots:
       '@open-formulieren/types': 1.6.1
       '@utrecht/button-group-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/button-react': link:packages/components-react/button-react
-      '@utrecht/calendar-react': 1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/calendar-react': 1.1.6(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/checkbox-react': 1.0.15(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/component-library-react': link:packages/component-library-react
       '@utrecht/fieldset-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -36204,7 +36204,7 @@ snapshots:
       '@utrecht/form-field-error-message-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/form-field-react': link:packages/components-react/form-field-react
       '@utrecht/form-label-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
-      '@utrecht/link-react': 1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/link-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/radio-button-react': 1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/textbox-react': link:packages/components-react/textbox-react
       clsx: 2.1.1
@@ -36281,14 +36281,14 @@ snapshots:
       leaflet: 1.9.4
       proj4leaflet: 1.0.2
 
-  '@open-formulieren/sdk@3.5.10(e22c2f4106f17e45e49d576eb6987bfc)':
+  '@open-formulieren/sdk@3.5.10(036578b0fca74dee55166452010c9310)':
     dependencies:
       '@date-fns/tz': 1.5.0
       '@floating-ui/react': 0.27.20(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@formio/protected-eval': 1.2.2(formiojs@4.13.12(encoding@0.1.13))
       '@fortawesome/fontawesome-free': 6.4.0
       '@open-formulieren/design-tokens': 0.66.0
-      '@open-formulieren/formio-renderer': 1.8.8(6ceee2863a9e856f4039beee8b9c27dd)
+      '@open-formulieren/formio-renderer': 1.8.8(f79843ab73924e6af85167449a9616c6)
       '@open-formulieren/formiojs': 4.13.14(encoding@0.1.13)
       '@open-formulieren/leaflet-tools': 1.0.0(leaflet@1.9.4)
       '@sentry/react': 8.55.2(react@19.2.4)
@@ -37502,7 +37502,7 @@ snapshots:
   '@storybook/codemod@10.6.3(@babel/preset-env@7.24.8(@babel/core@7.24.9(supports-color@10.2.2))(supports-color@10.2.2))(@types/react@19.2.14)(react@19.2.4)(supports-color@10.2.2)':
     dependencies:
       '@types/cross-spawn': 6.0.6
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       es-toolkit: 1.46.0
       jscodeshift: 0.15.1(@babel/preset-env@7.24.8(@babel/core@7.24.9(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
       prettier: 3.9.6
@@ -38628,7 +38628,7 @@ snapshots:
 
   '@unicode/unicode-15.1.0@1.5.2': {}
 
-  '@utrecht/button-css@4.0.1': {}
+  '@utrecht/button-css@4.1.0': {}
 
   '@utrecht/button-group-css@3.0.1': {}
 
@@ -38640,20 +38640,20 @@ snapshots:
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
-  '@utrecht/button-react@3.0.3(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@utrecht/button-react@3.0.4(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/button-css': 4.0.1
+      '@utrecht/button-css': 4.1.0
       clsx: 2.1.1
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
   '@utrecht/calendar-css@3.0.1': {}
 
-  '@utrecht/calendar-react@1.1.5(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@utrecht/calendar-react@1.1.6(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/button-react': 3.0.3(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      '@utrecht/button-react': 3.0.4(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@utrecht/calendar-css': 3.0.1
       clsx: 2.1.1
       date-fns: 4.1.0
@@ -38724,12 +38724,12 @@ snapshots:
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
-  '@utrecht/link-css@3.0.1': {}
+  '@utrecht/link-css@3.1.0': {}
 
-  '@utrecht/link-react@1.0.12(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@utrecht/link-react@1.0.13(@babel/runtime@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@utrecht/link-css': 3.0.1
+      '@utrecht/link-css': 3.1.0
       clsx: 2.1.1
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
@@ -41496,9 +41496,9 @@ snapshots:
 
   cross-env@7.0.3:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -42908,7 +42908,7 @@ snapshots:
       '@ungap/structured-clone': 1.2.0
       ajv: 6.12.6
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@10.2.2)
       doctrine: 3.0.0
       escape-string-regexp: 4.0.0
@@ -43045,7 +43045,7 @@ snapshots:
 
   execa@4.1.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 5.2.0
       human-signals: 1.1.1
       is-stream: 2.0.1
@@ -43057,7 +43057,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -43069,7 +43069,7 @@ snapshots:
 
   execa@8.0.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 8.0.1
       human-signals: 5.0.0
       is-stream: 3.0.0
@@ -43310,6 +43310,13 @@ snapshots:
       schema-utils: 3.3.0
       webpack: 5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)
 
+  file-loader@6.2.0(webpack@5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)):
+    dependencies:
+      loader-utils: 2.0.4
+      schema-utils: 3.3.0
+      webpack: 5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)
+    optional: true
+
   file-selector@2.1.2:
     dependencies:
       tslib: 2.8.1
@@ -43479,12 +43486,12 @@ snapshots:
 
   foreground-child@3.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   fork-ts-checker-webpack-plugin@8.0.0(typescript@5.9.3)(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.25.9)(uglify-js@3.17.4)):
@@ -52904,14 +52911,14 @@ snapshots:
 
   url-join@4.0.1: {}
 
-  url-loader@4.1.1(file-loader@6.2.0(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)):
+  url-loader@4.1.1(file-loader@6.2.0(webpack@5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)))(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)):
     dependencies:
       loader-utils: 2.0.4
       mime-types: 2.1.35
       schema-utils: 3.3.0
       webpack: 5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4)
     optionalDependencies:
-      file-loader: 6.2.0(webpack@5.101.3(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
+      file-loader: 6.2.0(webpack@5.89.0(@swc/core@1.13.5(@swc/helpers@0.5.17))(esbuild@0.28.2)(uglify-js@3.17.4))
 
   url-parse@1.5.10:
     dependencies:
