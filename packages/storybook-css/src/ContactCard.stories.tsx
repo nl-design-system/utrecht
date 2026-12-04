@@ -31,7 +31,7 @@ const meta = {
     },
     subtitle: {
       control: 'text',
-      description: 'Optional subtitle shown in a <span> after the heading',
+      description: 'Optional subtitle shown in a <p> after the heading, both inside an <hgroup>',
       table: { type: { summary: 'string' }, defaultValue: { summary: '' } },
     },
     sections: {
