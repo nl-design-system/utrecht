@@ -2,6 +2,7 @@
   "of": {
     "tooltip": {
       "max-inline-size": { "$value": "320px" },
+      "font-size": { "$value": "{utrecht.typography.scale.sm.font-size}" },
       "background-color": { "$value": "{utrecht.color.black}" },
       "color": { "$value": "{utrecht.color.white}" },
       "border-radius": { "$value": "{utrecht.border-radius.md}" },
