@@ -143,6 +143,15 @@
     @include utrecht-open-forms-container-multifield-input-container;
   }
 
+  /* Fieldset */
+  .openforms-fieldset {
+    @include utrecht-open-forms-container-fieldset--renderer-1;
+  }
+
+  .openforms-fieldset .openforms-fieldset__legend {
+    @include utrecht-open-forms-container-fieldset-legend--renderer-1;
+  }
+
   /* Error message */
   .utrecht-form-field-description--openforms-errors {
     @include utrecht-open-forms-container-form-field-description-errors;

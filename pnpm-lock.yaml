@@ -996,6 +996,9 @@ importers:
       '@utrecht/heading-2-css':
         specifier: workspace:*
         version: link:../heading-2
+      '@utrecht/heading-3-css':
+        specifier: workspace:*
+        version: link:../heading-3
       '@utrecht/multiline-data-css':
         specifier: workspace:*
         version: link:../multiline-data

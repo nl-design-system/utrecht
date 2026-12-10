@@ -1,5 +1,6 @@
 @use "~@utrecht/textbox-css/src/mixin" as *;
 @use "~@utrecht/heading-2-css/src/mixin" as *;
+@use "~@utrecht/heading-3-css/src/mixin" as *;
 @use "~@utrecht/form-label-css/src/mixin" as *;
 @use "~@utrecht/multiline-data-css/src/mixin" as *;
 @use "~@utrecht/spotlight-section-css/src/mixin" as *;
@@ -73,6 +74,24 @@
 @mixin utrecht-open-forms-container-fieldset-legend {
   @include utrecht-heading-2--distanced;
   @include utrecht-heading-2;
+}
+
+/* Fieldset of formio-renderer 1.8: remove the line above the group.
+ * Only the block-start border, so the border of an invalid fieldset stays. */
+@mixin utrecht-open-forms-container-fieldset--renderer-1 {
+  border-block-start-width: 0;
+}
+
+/* Legend of formio-renderer 1.8: show it as a heading 3 (same size as before, semibold),
+ * with more space above it than below it */
+@mixin utrecht-open-forms-container-fieldset-legend--renderer-1 {
+  @include utrecht-heading-3--distanced;
+  @include utrecht-heading-3;
+
+  margin-block-end: var(--utrecht-space-block-xs);
+  margin-inline-start: 0;
+  padding-block: 0;
+  padding-inline: 0;
 }
 
 /* Tooltip: show it above the icon, aligned to its start, so it stays on screen.
