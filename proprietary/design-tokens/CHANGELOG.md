@@ -1,5 +1,18 @@
 # @utrecht/design-tokens
 
+## 8.3.0
+
+### Minor Changes
+
+- 687a9e2: Add tokens for forms of Open Forms:
+  
+  - `of.form-field-container.gap` (`12px`) for the space between the form fields. Without it, Open Forms uses its default gap of `24px`.
+  - `of.tooltip.font-size` (`14px`), so the tooltip text is smaller than the label. Without it, the tooltip inherits the font size of the label (`16px`).
+
+### Patch Changes
+
+- b776c6e: Remove the empty `utrecht.search-bar.input.border-bottom-width` token from the theme.
+
 ## 8.2.0
 
 ### Minor Changes
