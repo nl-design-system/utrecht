@@ -64,6 +64,10 @@
     @include utrecht-open-forms-container-datepicker-textbox;
   }
 
+  .utrecht-calendar__table-days-item-day--selected:hover {
+    @include utrecht-open-forms-container-calendar-day--selected-hover;
+  }
+
   /* Select */
   .utrecht-select--openforms .rs-input input:focus-visible {
     @include utrecht-open-forms-container-select-input--focus-visible;

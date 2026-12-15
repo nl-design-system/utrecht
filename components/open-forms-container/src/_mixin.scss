@@ -102,6 +102,15 @@
   max-inline-size: var(--utrecht-textbox-max-inline-size, var(--utrecht-form-control-max-inline-size));
 }
 
+/* Calendar: keep the colors of the selected day on hover.
+ * Without this, the hover color (blue) is used on the blue background of the selected day. */
+@mixin utrecht-open-forms-container-calendar-day--selected-hover {
+  --utrecht-calendar-button-hover-background-color: var(
+    --utrecht-calendar-table-days-item-day-selected-background-color
+  );
+  --utrecht-calendar-button-hover-color: var(--utrecht-calendar-table-days-item-day-selected-color);
+}
+
 /* Select: the select already shows a focus ring; hide the one on react-select's inner input. */
 @mixin utrecht-open-forms-container-select-input--focus-visible {
   box-shadow: none;
