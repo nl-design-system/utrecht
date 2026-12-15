@@ -29,6 +29,18 @@
   /* stylelint-enable custom-property-pattern */
 }
 
+/* Card body: the space between the form title and the step title.
+ * Open Forms uses a fixed 40px, without a token. */
+@mixin utrecht-open-forms-container-card-body {
+  margin-block-start: var(--utrecht-space-block-xl);
+}
+
+/* Card header with padding: the space between the step title and the form.
+ * Open Forms uses a fixed 40px, without a token. */
+@mixin utrecht-open-forms-container-card-header--padded {
+  padding-block-end: var(--utrecht-space-block-xl);
+}
+
 /* Radio button label */
 @mixin utrecht-open-forms-container-radio-label {
   @include utrecht-form-label--radio;
@@ -57,6 +69,16 @@
   @include utrecht-spotlight-section-type($spotlight-type);
 
   flex-direction: column;
+
+  /* Only the padding of the spotlight section around the content,
+   * also when the page around the form adds margins to the paragraphs. */
+  > :first-child {
+    margin-block-start: 0;
+  }
+
+  > :last-child {
+    margin-block-end: 0;
+  }
 }
 
 /* Read-only content of a formio.js textarea with an editor */

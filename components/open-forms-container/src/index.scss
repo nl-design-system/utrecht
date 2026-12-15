@@ -116,6 +116,15 @@
     @include utrecht-open-forms-container-app-card;
   }
 
+  /* Space between the form title, the step title and the form */
+  .openforms-card .openforms-card__body {
+    @include utrecht-open-forms-container-card-body;
+  }
+
+  .openforms-card .openforms-card__header--padded {
+    @include utrecht-open-forms-container-card-header--padded;
+  }
+
   /* Summary */
   .utrecht-data-list--openforms > .utrecht-data-list__item {
     @include utrecht-open-forms-container-data-list-item;
