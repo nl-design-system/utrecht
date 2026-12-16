@@ -57,7 +57,7 @@ const AanvragenPaspoort: React.FC = () => {
 
       <Heading3>Stap 3: Maak een afspraak om aan te vragen</Heading3>
       <Paragraph>
-        <Link href="#aanvragen">Maak een afspraak</Link> om uw paspoort aan te vragen.
+        <Link href="#aanvragen">Maak een afspraak</Link> om uw paspoort of ID-kaart aan te vragen.
       </Paragraph>
 
       <Heading3>Stap 4: Maak een afspraak om op te halen of te laten bezorgen</Heading3>
