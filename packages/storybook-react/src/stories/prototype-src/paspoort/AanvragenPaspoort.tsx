@@ -23,54 +23,6 @@ import {
 const advancedLinkClassName =
   'utrecht-link utrecht-link--html-a utrecht-advanced-link utrecht-advanced-link--with-icon';
 
-const stappen = [
-  {
-    titel: 'Lees de voorwaarden',
-    tekst: (
-      <>
-        <Link href="#voorwaarden">Lees eerst de voorwaarden</Link>. Dan weet u zeker of u een paspoort of ID-kaart kunt
-        aanvragen.
-      </>
-    ),
-  },
-  {
-    titel: 'Bekijk wat u meeneemt',
-    tekst: (
-      <>
-        <Link href="#meenemen">Bekijk wat u mee moet nemen naar uw afspraak</Link>. Dan bent u goed voorbereid. Wij
-        kunnen u dan direct helpen.
-      </>
-    ),
-  },
-  {
-    titel: 'Maak een afspraak om aan te vragen',
-    tekst: (
-      <>
-        <Link href="#aanvragen">Maak een afspraak</Link> om uw paspoort aan te vragen.
-      </>
-    ),
-  },
-  {
-    titel: 'Maak een afspraak om op te halen of te laten bezorgen',
-    tekst: (
-      <>
-        Ook om uw paspoort of ID-kaartop te halen <Link href="#ophalen">maakt u een afspraak</Link>. U kunt uw paspoort
-        of ID-kaart ook laten bezorgen.
-      </>
-    ),
-  },
-
-  {
-    titel: 'Kom naar uw afspraak om aan te vragen',
-    tekst: 'Kom langs op uw afspraak. Dan vraagt u uw paspoort of ID-kaart aan.',
-  },
-  {
-    titel: 'Kom naar uw afspraak om op te halen',
-    tekst:
-      'Kom langs op uw afspraak. Dan haalt u uw paspoort of ID-kaart op. Laat u uw paspoort of ID-kaart bezorgen? Dan hoeft u niet langs te komen.',
-  },
-];
-
 const AanvragenPaspoort: React.FC = () => {
   return (
     <>
@@ -91,22 +43,37 @@ const AanvragenPaspoort: React.FC = () => {
 
       <Heading2>Hoe regelt u het?</Heading2>
       <Paragraph>U doet dit in 6 stappen. </Paragraph>
-      {stappen.map(({ titel, href, tekst }, index) => (
-        <React.Fragment key={titel}>
-          <Heading3>
-            {href ? (
-              <Link href={href}>
-                Stap {index + 1}: {titel}
-              </Link>
-            ) : (
-              <>
-                Stap {index + 1}: {titel}
-              </>
-            )}
-          </Heading3>
-          <Paragraph>{tekst}</Paragraph>
-        </React.Fragment>
-      ))}
+      <Heading3>Stap 1: Lees de voorwaarden</Heading3>
+      <Paragraph>
+        <Link href="#voorwaarden">Lees eerst de voorwaarden</Link>. Dan weet u zeker of u een paspoort of ID-kaart kunt
+        aanvragen.
+      </Paragraph>
+
+      <Heading3>Stap 2: Bekijk wat u meeneemt</Heading3>
+      <Paragraph>
+        <Link href="#meenemen">Bekijk wat u mee moet nemen naar uw afspraak</Link>. Dan bent u goed voorbereid. Wij
+        kunnen u dan direct helpen.
+      </Paragraph>
+
+      <Heading3>Stap 3: Maak een afspraak om aan te vragen</Heading3>
+      <Paragraph>
+        <Link href="#aanvragen">Maak een afspraak</Link> om uw paspoort aan te vragen.
+      </Paragraph>
+
+      <Heading3>Stap 4: Maak een afspraak om op te halen of te laten bezorgen</Heading3>
+      <Paragraph>
+        Ook om uw paspoort of ID-kaart op te halen <Link href="#ophalen">maakt u een afspraak</Link>. U kunt uw paspoort
+        of ID-kaart ook laten bezorgen.
+      </Paragraph>
+
+      <Heading3>Stap 5: Kom naar uw afspraak om aan te vragen</Heading3>
+      <Paragraph>Kom langs op uw afspraak. Dan vraagt u uw paspoort of ID-kaart aan.</Paragraph>
+
+      <Heading3>Stap 6: Kom naar uw afspraak om op te halen</Heading3>
+      <Paragraph>
+        Kom langs op uw afspraak. Dan haalt u uw paspoort of ID-kaart op. Laat u uw paspoort of ID-kaart bezorgen? Dan
+        hoeft u niet langs te komen.
+      </Paragraph>
 
       <Heading2 id="voorwaarden">Voorwaarden</Heading2>
       <UnorderedList>
