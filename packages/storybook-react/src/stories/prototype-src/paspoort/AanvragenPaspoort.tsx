@@ -25,32 +25,49 @@ const advancedLinkClassName =
 
 const stappen = [
   {
-    titel: 'lees de voorwaarden',
-    href: '#voorwaarden',
-    tekst: 'Dan weet u zeker of u een paspoort/ID-kaart kunt aanvragen.',
+    titel: 'Lees de voorwaarden',
+    tekst: (
+      <>
+        <Link href="#voorwaarden">Lees eerst de voorwaarden</Link>. Dan weet u zeker of u een paspoort of ID-kaart kunt
+        aanvragen.
+      </>
+    ),
   },
   {
-    titel: 'bekijk wat u meeneemt naar uw afspraak',
-    href: '#meenemen',
-    tekst: 'Misschien hebt u niet alles bij de hand en moet u nog wat informatie opvragen.',
+    titel: 'Bekijk wat u meeneemt',
+    tekst: (
+      <>
+        <Link href="#meenemen">Bekijk wat u mee moet nemen naar uw afspraak</Link>. Dan bent u goed voorbereid. Wij
+        kunnen u dan direct helpen.
+      </>
+    ),
   },
   {
-    titel: 'maak een afspraak voor het aanvragen',
-    href: '#aanvragen',
-    tekst: 'U komt langs om uw paspoort/ID-kaart aan te vragen.',
+    titel: 'Maak een afspraak om aan te vragen',
+    tekst: (
+      <>
+        <Link href="#aanvragen">Maak een afspraak</Link> om uw paspoort aan te vragen.
+      </>
+    ),
   },
   {
-    titel: 'maak een afspraak voor het ophalen of bezorgen',
-    href: '#ophalen',
-    tekst: 'U hebt een afspraak nodig om uw paspoort/ID-kaart op te halen of te laten bezorgen.',
+    titel: 'Maak een afspraak om op te halen of te laten bezorgen',
+    tekst: (
+      <>
+        Ook om uw paspoort of ID-kaartop te halen <Link href="#ophalen">maakt u een afspraak</Link>. U kunt uw paspoort
+        of ID-kaart ook laten bezorgen.
+      </>
+    ),
+  },
+
+  {
+    titel: 'Kom naar uw afspraak om aan te vragen',
+    tekst: 'Kom langs op uw afspraak. Dan vraagt u uw paspoort of ID-kaart aan.',
   },
   {
-    titel: 'kom naar uw afspraak',
-    tekst: 'We zien u graag op de afgesproken dag en tijd.',
-  },
-  {
-    titel: 'haal uw paspoort/ID-kaart op',
-    tekst: 'Kom uw document op de afgesproken dag en tijd ophalen.',
+    titel: 'Kom naar uw afspraak om op te halen',
+    tekst:
+      'Kom langs op uw afspraak. Dan haalt u uw paspoort of ID-kaart op. Laat u uw paspoort of ID-kaart bezorgen? Dan hoeft u niet langs te komen.',
   },
 ];
 
@@ -73,6 +90,7 @@ const AanvragenPaspoort: React.FC = () => {
       </Link>
 
       <Heading2>Hoe regelt u het?</Heading2>
+      <Paragraph>U doet dit in 6 stappen. </Paragraph>
       {stappen.map(({ titel, href, tekst }, index) => (
         <React.Fragment key={titel}>
           <Heading3>
@@ -110,7 +128,7 @@ const AanvragenPaspoort: React.FC = () => {
         </UnorderedListItem>
       </UnorderedList>
 
-      <Heading3>Kinderen</Heading3>
+      <Heading3>Meenemen voor kinderen</Heading3>
       <UnorderedList>
         <UnorderedListItem>
           Kinderen jonger dan 12 jaar hebben toestemming nodig bij de aanvraag van een ID-kaart.
@@ -160,8 +178,8 @@ const AanvragenPaspoort: React.FC = () => {
         </ButtonLink>
       </ButtonGroup>
       <Paragraph>
-        U kunt uw document 6 werkdagen na de aanvraag ophalen. Is uw paspoort of ID-kaart gestolen? Dan kan dit langer
-        duren.
+        U kunt uw document 6 werkdagen na de aanvraag ophalen. U maakt hiervoor ook een afspraak. Is uw paspoort of
+        ID-kaart gestolen? Dan kan dit langer duren.
       </Paragraph>
       <Paragraph>
         Bijvoorbeeld: u vraagt het document op maandag aan. U kunt het dan de week erna vanaf dinsdag ophalen.
