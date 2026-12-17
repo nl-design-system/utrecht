@@ -70,11 +70,8 @@ const AanvragenPaspoort: React.FC = () => {
       <Paragraph>Kom langs op uw afspraak. Dan vraagt u uw paspoort of ID-kaart aan.</Paragraph>
 
       <Heading3>Stap 6: Kom naar uw afspraak om op te halen</Heading3>
-      <Paragraph>
-        Kom langs op uw afspraak. Dan haalt u uw paspoort of ID-kaart op. Laat u uw paspoort of ID-kaart bezorgen? Dan
-        hoeft u niet langs te komen.
-      </Paragraph>
-
+      <Paragraph>Kom langs op uw afspraak. Dan haalt u uw paspoort of ID-kaart op.</Paragraph>
+      <Paragraph>Laat u uw paspoort of ID-kaart bezorgen? Dan hoeft u niet langs te komen. </Paragraph>
       <Heading2 id="voorwaarden">Voorwaarden</Heading2>
       <UnorderedList>
         <UnorderedListItem>U hebt de Nederlandse nationaliteit.</UnorderedListItem>
