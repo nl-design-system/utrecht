@@ -4,7 +4,7 @@
     "baseUrl": ".",
     "types": ["node"],
     "allowSyntheticDefaultImports": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "skipLibCheck": true,
     "paths": {
       "@utrecht/component-library-angular": ["../component-library-angular/src/public-api"]
@@ -14,5 +14,5 @@
     "useDefineForClassFields": false
   },
   "exclude": ["**/node_modules/*", "src/test.ts", "src/**/*.spec.ts"],
-  "include": ["config/preview.ts", "src/**/*.stories.*", "src/**/*.mdx"]
+  "include": ["config/**/*", "src/**/*.stories.*", "src/**/*.mdx"]
 }
