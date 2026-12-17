@@ -62,12 +62,19 @@ const AanvragenPaspoort: React.FC = () => {
 
       <Heading3>Stap 4: Maak een afspraak om op te halen of te laten bezorgen</Heading3>
       <Paragraph>
-        Ook om uw paspoort of ID-kaart op te halen <Link href="#ophalen">maakt u een afspraak</Link>. U kunt uw paspoort
-        of ID-kaart ook laten bezorgen.
+        Ook om uw paspoort of ID-kaart op te halen <Link href="#ophalen">maakt u een afspraak</Link>.
+      </Paragraph>
+
+      <Paragraph>
+        U kunt uw paspoort of ID-kaart ook <Link href="#bezorgen">laten bezorgen</Link>. U hoeft dan geen afspraak te
+        maken om op te halen.
       </Paragraph>
 
       <Heading3>Stap 5: Kom naar uw afspraak om aan te vragen</Heading3>
       <Paragraph>Kom langs op uw afspraak. Dan vraagt u uw paspoort of ID-kaart aan.</Paragraph>
+      <Paragraph>
+        Wilt u uw paspoort of ID-kaart laten bezorgen? Dan geeft u dit aan bij de aanvraag aan de balie.
+      </Paragraph>
 
       <Heading3>Stap 6: Kom naar uw afspraak om op te halen</Heading3>
       <Paragraph>Kom langs op uw afspraak. Dan haalt u uw paspoort of ID-kaart op.</Paragraph>
@@ -160,7 +167,7 @@ const AanvragenPaspoort: React.FC = () => {
         </UnorderedListItem>
       </UnorderedList>
 
-      <Heading3>Laten bezorgen</Heading3>
+      <Heading3 id="bezorgen">Laten bezorgen</Heading3>
       <Paragraph>
         U kunt uw paspoort of ID-kaart ook laten bezorgen. Dit kost € 19,00. Geef dit aan tijdens uw aanvraag aan de
         balie.
