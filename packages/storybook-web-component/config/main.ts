@@ -1,10 +1,7 @@
 import type { StorybookConfig } from '@storybook/react-vite';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
-import { dirname, join, resolve } from 'path';
+import { dirname, join } from 'path';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
 const require = createRequire(import.meta.url);
 
 // Utility to resolve the absolute path of a package
@@ -28,7 +25,6 @@ const config: StorybookConfig = {
   addons: [
     getAbsolutePath('@storybook/addon-docs'),
     getAbsolutePath('@storybook/addon-a11y'),
-    getAbsolutePath('@storybook/preset-scss'),
     getAbsolutePath('@etchteam/storybook-addon-status'),
     // getAbsolutePath('@whitespace/storybook-addon-html'),
     getAbsolutePath('@storybook/addon-links'),
