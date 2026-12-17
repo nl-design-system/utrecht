@@ -11,6 +11,7 @@ export default defineConfig({
     lib: {
       entry: resolve(__dirname, 'src/index.ts'),
       name: 'component-library-vue',
+      cssFileName: 'style',
     },
     rollupOptions: {
       external: ['vue'],
