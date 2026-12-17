@@ -37,7 +37,9 @@
       "esm2022": "./dist/esm2022/utrecht-web-component-library-angular.mjs",
       "esm": "./dist/esm2022/utrecht-web-component-library-angular.mjs",
       "default": "./dist/fesm2022/utrecht-web-component-library-angular.mjs"
-    }
+    },
+    "./CHANGELOG.md": "./CHANGELOG.md",
+    "./CHANGELOG.md?raw": "./CHANGELOG.md"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "18.2.21",
