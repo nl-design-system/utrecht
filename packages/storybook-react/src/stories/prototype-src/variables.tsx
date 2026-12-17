@@ -37,6 +37,9 @@ const urls = {
   partnerschapSoorten: './iframe.html?args=&id=partnerschap-soorten--one&viewMode=story',
   omzettingRegelen: './iframe.html?args=&id=omzetting-regelen--one&viewMode=story',
   omzettingRegelenChecklist: './iframe.html?args=&id=omzetting-regelen--one&viewMode=story#regelwerk',
+  paspoortIntroductie: './iframe.html?args=&id=paspoort-introductie--one&viewMode=story',
+  paspoortScenario: './iframe.html?args=&id=paspoort-scenario--one&viewMode=story',
+  paspoortAanvragen: './iframe.html?args=&id=paspoort-aanvragen--one&viewMode=story',
   volgordeScenario: './iframe.html?globals=&args=&id=volgorde--scenario&viewMode=story',
   volgorde1: './iframe.html?globals=&args=&id=volgorde--verhuizen&viewMode=story',
 };

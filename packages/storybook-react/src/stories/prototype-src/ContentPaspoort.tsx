@@ -19,26 +19,33 @@ import {
   UnorderedList,
   UnorderedListItem,
 } from '../../../../component-library-react/src/index.js';
-const ContentWebpage: React.FC = () => {
+interface ContentPaspoortProps {
+  // Zet op false als de pagina zelf al een kruimelpad toont (bijvoorbeeld met het Breadcrumb-component)
+  showBreadcrumb?: boolean;
+}
+
+const ContentWebpage: React.FC<ContentPaspoortProps> = ({ showBreadcrumb = true }) => {
   return (
     <>
-      <BreadcrumbNav label="Kruimelpad">
-        <BreadcrumbNavLink href="#" index={0} rel="home">
-          Home
-        </BreadcrumbNavLink>
-        <BreadcrumbNavSeparator>
-          <UtrechtIconChevronRight />
-        </BreadcrumbNavSeparator>
-        <BreadcrumbNavLink href="#" index={1}>
-          Online loket
-        </BreadcrumbNavLink>
-        <BreadcrumbNavSeparator>
-          <UtrechtIconChevronRight />
-        </BreadcrumbNavSeparator>
-        <BreadcrumbNavLink current href="#" index={2}>
-          Producten
-        </BreadcrumbNavLink>
-      </BreadcrumbNav>
+      {showBreadcrumb && (
+        <BreadcrumbNav label="Kruimelpad">
+          <BreadcrumbNavLink href="#" index={0} rel="home">
+            Home
+          </BreadcrumbNavLink>
+          <BreadcrumbNavSeparator>
+            <UtrechtIconChevronRight />
+          </BreadcrumbNavSeparator>
+          <BreadcrumbNavLink href="#" index={1}>
+            Online loket
+          </BreadcrumbNavLink>
+          <BreadcrumbNavSeparator>
+            <UtrechtIconChevronRight />
+          </BreadcrumbNavSeparator>
+          <BreadcrumbNavLink current href="#" index={2}>
+            Producten
+          </BreadcrumbNavLink>
+        </BreadcrumbNav>
+      )}
       <Heading1>Paspoort en identiteitskaart aanvragen</Heading1>
       <Paragraph appearance="lead">
         Maak een afspraak om een paspoort of identiteitskaart (ID-kaart) aan te vragen.
