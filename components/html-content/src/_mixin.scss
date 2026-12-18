@@ -79,3 +79,8 @@
 
   --utrecht-space-around: 1;
 }
+
+@mixin utrecht-html-content--margin-trim {
+  --utrecht-margin-trim-block-end: 0;
+  --utrecht-margin-trim-block-start: 0;
+}

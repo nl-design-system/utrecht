@@ -13,6 +13,14 @@
     @include utrecht-unordered-list--level-1;
   }
 
+  ul:first-child {
+    @include utrecht-unordered-list--first-child;
+  }
+
+  ul:last-child {
+    @include utrecht-unordered-list--last-child;
+  }
+
   ul > li {
     @include utrecht-unordered-list__item;
   }
