@@ -11,6 +11,7 @@ setCompodocJson(docJson);
 
 const preview: Preview = {
   decorators: [componentWrapperDecorator((story) => `<div class="utrecht-root utrecht-theme">${story}</div>`)],
+  tags: ['autodocs'],
   parameters: {
     controls: {
       matchers: {

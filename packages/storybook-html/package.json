@@ -29,7 +29,6 @@
     "@storybook/addon-docs": "10.6.3",
     "@storybook/addon-links": "10.6.3",
     "@storybook/cli": "10.6.3",
-    "@storybook/preset-scss": "1.0.3",
     "@storybook/react-vite": "10.6.3",
     "@tabler/icons-react": "2.44.0",
     "@types/lodash": "4.14.202",
@@ -97,12 +96,11 @@
     "require-from-string": "2.0.2",
     "rimraf": "5.0.10",
     "sass": "1.69.7",
-    "sass-loader": "13.3.3",
     "storybook": "10.6.3",
     "storybook-addon-pseudo-states": "10.6.3",
     "style-loader": "3.3.4",
     "typescript": "5.9.3",
-    "vite": "5.0.13"
+    "vite": "7.3.8"
   },
   "scripts": {
     "build": "storybook build --output-dir dist/ --config-dir config/ --quiet",
