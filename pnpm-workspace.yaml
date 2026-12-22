@@ -51,6 +51,8 @@ overrides:
   # Storybook. 1.1.0-alpha.2 (npm `latest`) ships an ES module build. Remove once formio-renderer depends on 1.1.x.
   '@open-formulieren/formio-renderer>react-signature-canvas': '1.1.0-alpha.2'
   dompurify@>=3.4.4 <=3.4.16: '>=3.4.17'
+  vite@>=4.0.0 <6.4.6: 6.4.6
+  vite@>=7.0.0 <7.3.8: 7.3.8
 
 packageExtensions:
   '@vue/test-utils':
