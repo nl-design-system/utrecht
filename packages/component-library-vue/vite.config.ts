@@ -11,6 +11,8 @@ export default defineConfig({
     lib: {
       entry: resolve(__dirname, 'src/index.ts'),
       name: 'component-library-vue',
+      // Vite 6 names this file after the package by default
+      cssFileName: 'style',
     },
     rollupOptions: {
       external: ['vue'],
