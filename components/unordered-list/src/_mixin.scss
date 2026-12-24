@@ -56,10 +56,6 @@
 }
 
 @mixin utrecht-unordered-list__item {
-  /* Margin trim only applies to the outer list, not to nested lists */
-  --utrecht-margin-trim-block-end: initial;
-  --utrecht-margin-trim-block-start: initial;
-
   margin-block-end: var(--utrecht-unordered-list-item-margin-block-end);
   margin-block-start: var(--utrecht-unordered-list-item-margin-block-start);
   padding-inline-start: var(--utrecht-unordered-list-item-padding-inline-start, 1ch);
