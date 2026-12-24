@@ -51,12 +51,10 @@ export class ContactCard {
       >
         <div class="utrecht-contact-card">
           {(this.heading || this.subtitle) && (
-            <div class="utrecht-contact-card__title">
-              <h2 class="utrecht-heading-2">
-                {this.heading}
-                {this.subtitle && <span class="utrecht-contact-card__subtitle">{this.subtitle}</span>}
-              </h2>
-            </div>
+            <hgroup class="utrecht-contact-card__title">
+              <h2 class="utrecht-heading-2">{this.heading}</h2>
+              {this.subtitle && <p class="utrecht-contact-card__subtitle">{this.subtitle}</p>}
+            </hgroup>
           )}
           <div class="utrecht-contact-card__grid">
             <slot />
