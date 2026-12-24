@@ -11,6 +11,14 @@
     @include utrecht-code-block;
   }
 
+  pre:has(> code:only-child):first-child {
+    @include utrecht-code-block--first-child;
+  }
+
+  pre:has(> code:only-child):last-child {
+    @include utrecht-code-block--last-child;
+  }
+
   pre[hidden]:has(> code:only-child) {
     display: none;
   }

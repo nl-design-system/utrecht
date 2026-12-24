@@ -11,3 +11,7 @@
   @include utrecht-html-content;
   @include utrecht-html-content-container;
 }
+
+.utrecht-html--margin-trim {
+  @include utrecht-html-content--margin-trim;
+}

@@ -10,6 +10,14 @@
   figure {
     @include utrecht-figure;
   }
+
+  figure:first-child {
+    @include utrecht-figure--first-child;
+  }
+
+  figure:last-child {
+    @include utrecht-figure--last-child;
+  }
 }
 
 @mixin utrecht-html-figcaption {

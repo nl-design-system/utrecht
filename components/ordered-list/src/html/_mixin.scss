@@ -12,6 +12,14 @@
     @include utrecht-ordered-list--distanced;
   }
 
+  ol:first-child {
+    @include utrecht-ordered-list--first-child;
+  }
+
+  ol:last-child {
+    @include utrecht-ordered-list--last-child;
+  }
+
   ol > li {
     @include utrecht-ordered-list__item;
   }

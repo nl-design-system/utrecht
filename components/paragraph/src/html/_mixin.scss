@@ -16,4 +16,12 @@
   * ~ p {
     @include utrecht-paragraph--distanced;
   }
+
+  p:first-child {
+    @include utrecht-paragraph--first-child;
+  }
+
+  p:last-child {
+    @include utrecht-paragraph--last-child;
+  }
 }
