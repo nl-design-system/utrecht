@@ -11,4 +11,12 @@
     @include utrecht-separator;
     @include utrecht-separator--distanced;
   }
+
+  hr:first-child {
+    @include utrecht-separator--first-child;
+  }
+
+  hr:last-child {
+    @include utrecht-separator--last-child;
+  }
 }

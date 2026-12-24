@@ -30,6 +30,14 @@
   white-space: pre;
 }
 
+@mixin utrecht-code-block--first-child {
+  margin-block-start: calc(var(--utrecht-margin-trim-block-start, 1) * var(--utrecht-code-block-margin-block-start, 0));
+}
+
+@mixin utrecht-code-block--last-child {
+  margin-block-end: calc(var(--utrecht-margin-trim-block-end, 1) * var(--utrecht-code-block-margin-block-end, 0));
+}
+
 @mixin utrecht-code-block__content {
   /* reset effect of <code> */
   font-family: inherit;

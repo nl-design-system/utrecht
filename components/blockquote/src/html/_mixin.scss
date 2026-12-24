@@ -12,4 +12,12 @@
     @include utrecht-blockquote__quote;
     @include utrecht-blockquote--distanced;
   }
+
+  blockquote:first-child {
+    @include utrecht-blockquote--first-child;
+  }
+
+  blockquote:last-child {
+    @include utrecht-blockquote--last-child;
+  }
 }

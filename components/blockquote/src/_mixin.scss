@@ -65,6 +65,19 @@
   --utrecht-space-around: 1;
 }
 
+@mixin utrecht-blockquote--first-child {
+  margin-block-start: calc(
+    var(--utrecht-margin-trim-block-start, var(--utrecht-space-around, 0)) *
+      var(--utrecht-blockquote-margin-block-start, 0)
+  );
+}
+
+@mixin utrecht-blockquote--last-child {
+  margin-block-end: calc(
+    var(--utrecht-margin-trim-block-end, var(--utrecht-space-around, 0)) * var(--utrecht-blockquote-margin-block-end, 0)
+  );
+}
+
 /**
  * Temporarily keep the old name for backwards compatibility.
  *

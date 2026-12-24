@@ -11,4 +11,12 @@
     @include utrecht-heading-4;
     @include utrecht-heading-4--distanced;
   }
+
+  h4:first-child {
+    @include utrecht-heading-4--first-child;
+  }
+
+  h4:last-child {
+    @include utrecht-heading-4--last-child;
+  }
 }

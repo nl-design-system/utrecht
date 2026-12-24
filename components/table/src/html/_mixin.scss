@@ -14,6 +14,14 @@
     @include utrecht-table--distanced;
   }
 
+  table:first-child {
+    @include utrecht-table--first-child;
+  }
+
+  table:last-child {
+    @include utrecht-table--last-child;
+  }
+
   caption {
     @include utrecht-table__caption;
   }
