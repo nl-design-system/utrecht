@@ -47,6 +47,12 @@
   padding-inline-start: var(--utrecht-unordered-list-item-padding-inline-start, 1ch);
 }
 
+/* A list in a list item uses its own tokens, not the margins of a list between paragraphs */
+@mixin utrecht-unordered-list--nested {
+  --utrecht-unordered-list-margin-block-end: var(--utrecht-unordered-list-nested-margin-block-end, 0);
+  --utrecht-unordered-list-margin-block-start: var(--utrecht-unordered-list-nested-margin-block-start, 0);
+}
+
 @mixin utrecht-unordered-list__marker {
   color: var(--utrecht-unordered-list-marker-color);
   font-size: var(--_utrecht-unordered-list-marker-font-size, 1em);

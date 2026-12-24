@@ -61,3 +61,15 @@
     var(--utrecht-unordered-list-item-padding-inline-start, 1ch)
   );
 }
+
+/* A list in a list item uses its own tokens, not the margins of a list between paragraphs */
+@mixin utrecht-ordered-list--nested {
+  --utrecht-ordered-list-margin-block-end: var(
+    --utrecht-ordered-list-nested-margin-block-end,
+    var(--utrecht-unordered-list-nested-margin-block-end, 0)
+  );
+  --utrecht-ordered-list-margin-block-start: var(
+    --utrecht-ordered-list-nested-margin-block-start,
+    var(--utrecht-unordered-list-nested-margin-block-start, 0)
+  );
+}
