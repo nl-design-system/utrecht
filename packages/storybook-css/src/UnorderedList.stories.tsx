@@ -495,4 +495,71 @@ export const NestedMultiline: Story = {
   },
 };
 
+export const NestedMargins: Story = {
+  name: 'Margins van nested lijsten',
+  render: () => (
+    <div style={{ display: 'grid', gap: '2rem' }}>
+      <div>
+        <p className="utrecht-paragraph utrecht-paragraph--distanced">Neem dit mee naar je afspraak:</p>
+        <ul className="utrecht-unordered-list utrecht-unordered-list--distanced">
+          <li className="utrecht-unordered-list__item">
+            Je paspoort of ID-kaart
+            <ul className="utrecht-unordered-list">
+              <li className="utrecht-unordered-list__item">Ook als die verlopen is</li>
+              <li className="utrecht-unordered-list__item">Ook als je er meer dan één hebt</li>
+            </ul>
+          </li>
+          <li className="utrecht-unordered-list__item">Een pasfoto</li>
+        </ul>
+        <p className="utrecht-paragraph utrecht-paragraph--distanced">Zo gaat het:</p>
+        <ol className="utrecht-ordered-list utrecht-ordered-list--distanced">
+          <li className="utrecht-ordered-list__item">
+            Maak een afspraak
+            <ol className="utrecht-ordered-list">
+              <li className="utrecht-ordered-list__item">Kies een datum</li>
+              <li className="utrecht-ordered-list__item">Kies een tijd</li>
+            </ol>
+          </li>
+          <li className="utrecht-ordered-list__item">Kom naar het Stadskantoor</li>
+        </ol>
+        <p className="utrecht-paragraph utrecht-paragraph--distanced">Je kunt pinnen of contant betalen.</p>
+      </div>
+      <div className="utrecht-html">
+        <p>Neem dit mee naar je afspraak:</p>
+        <ul>
+          <li>
+            Je paspoort of ID-kaart
+            <ul>
+              <li>Ook als die verlopen is</li>
+              <li>Ook als je er meer dan één hebt</li>
+            </ul>
+          </li>
+          <li>Een pasfoto</li>
+        </ul>
+        <p>Zo gaat het:</p>
+        <ol>
+          <li>
+            Maak een afspraak
+            <ol>
+              <li>Kies een datum</li>
+              <li>Kies een tijd</li>
+            </ol>
+          </li>
+          <li>Kom naar het Stadskantoor</li>
+        </ol>
+        <p>Je kunt pinnen of contant betalen.</p>
+      </div>
+    </div>
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story:
+          'Een lijst in een lijstitem heeft eigen tokens voor de margin: `--utrecht-unordered-list-nested-margin-block-start` en `--utrecht-unordered-list-nested-margin-block-end`, en dezelfde voor _ordered list_. Zonder waarde zijn ze `0`. Bovenaan staat een lijst met component classes, daaronder een lijst in `utrecht-html`.',
+      },
+    },
+    chromatic: { disableSnapshot: false },
+  },
+};
+
 export const DesignTokens = designTokenStory(meta);

@@ -16,6 +16,10 @@
     @include utrecht-ordered-list__item;
   }
 
+  li > ol {
+    @include utrecht-ordered-list--nested;
+  }
+
   ol:lang(ar) {
     @include utrecht-ordered-list--arabic;
   }
