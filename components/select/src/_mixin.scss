@@ -4,6 +4,8 @@
  * Copyright (c) 2021-2024 Gemeente Utrecht
  */
 
+@use "sass:math";
+
 @use "~@utrecht/focus-ring-css/src/mixin" as *;
 
 $utrecht-support-prince-xml: false !default;
@@ -43,13 +45,116 @@ $utrecht-support-prince-xml: false !default;
 }
 
 @mixin utrecht-select--not-multiple {
+  /*
+   * Chevron: three dots, joined by two lines of the same width.
+   * The sizes are chosen so the chevron is symmetric on whole pixels with a font size of 16px.
+   */
+  --_utrecht-select-chevron-stroke-width: 0.1406em;
+  --_utrecht-select-chevron-arm: 0.4006em;
+  --_utrecht-select-chevron-tip: 1.25em;
+  --_utrecht-select-chevron-flip: 1;
+
+  /* Soft edge of about half a device pixel */
+  --_utrecht-select-chevron-edge: 0.4px;
+
+  /* The lines run at 45deg, with this size their corners end exactly on the dots */
+  --_utrecht-select-chevron-line-size: calc(
+    var(--_utrecht-select-chevron-arm) + var(--_utrecht-select-chevron-stroke-width) * #{math.sin(45deg)}
+  );
+  --_utrecht-select-chevron-tip-x: calc(100% - var(--_utrecht-select-chevron-tip));
+  --_utrecht-select-chevron-left-x: calc(
+    100% - var(--_utrecht-select-chevron-tip) - var(--_utrecht-select-chevron-arm) / 2 +
+      var(--_utrecht-select-chevron-line-size) / 2
+  );
+  --_utrecht-select-chevron-right-x: calc(
+    100% - var(--_utrecht-select-chevron-tip) + var(--_utrecht-select-chevron-arm) / 2 +
+      var(--_utrecht-select-chevron-line-size) / 2
+  );
+  --_utrecht-select-chevron-dot:
+    currentColor calc(var(--_utrecht-select-chevron-stroke-width) / 2 - var(--_utrecht-select-chevron-edge)),
+    transparent calc(var(--_utrecht-select-chevron-stroke-width) / 2 + var(--_utrecht-select-chevron-edge));
+  --_utrecht-select-chevron-line:
+    transparent calc(50% - var(--_utrecht-select-chevron-stroke-width) / 2 - var(--_utrecht-select-chevron-edge)),
+    currentColor calc(50% - var(--_utrecht-select-chevron-stroke-width) / 2 + var(--_utrecht-select-chevron-edge)),
+    currentColor calc(50% + var(--_utrecht-select-chevron-stroke-width) / 2 - var(--_utrecht-select-chevron-edge)),
+    transparent calc(50% + var(--_utrecht-select-chevron-stroke-width) / 2 + var(--_utrecht-select-chevron-edge));
+
   -moz-appearance: none;
   -webkit-appearance: none;
   appearance: none;
-  background-image: var(--utrecht-select-background-image);
-  background-position: 100%;
+  background-image: var(
+    --utrecht-select-background-image,
+    none,
+    radial-gradient(
+      circle at calc(var(--_utrecht-select-chevron-tip-x) - var(--_utrecht-select-chevron-arm))
+        calc(50% - var(--_utrecht-select-chevron-arm) / 2 * var(--_utrecht-select-chevron-flip)),
+      var(--_utrecht-select-chevron-dot)
+    ),
+    radial-gradient(
+      circle at var(--_utrecht-select-chevron-tip-x)
+        calc(50% + var(--_utrecht-select-chevron-arm) / 2 * var(--_utrecht-select-chevron-flip)),
+      var(--_utrecht-select-chevron-dot)
+    ),
+    radial-gradient(
+      circle at calc(var(--_utrecht-select-chevron-tip-x) + var(--_utrecht-select-chevron-arm))
+        calc(50% - var(--_utrecht-select-chevron-arm) / 2 * var(--_utrecht-select-chevron-flip)),
+      var(--_utrecht-select-chevron-dot)
+    ),
+    linear-gradient(calc(45deg * var(--_utrecht-select-chevron-flip)), var(--_utrecht-select-chevron-line)),
+    linear-gradient(calc(-45deg * var(--_utrecht-select-chevron-flip)), var(--_utrecht-select-chevron-line))
+  );
+  background-position:
+    100%,
+    0 0,
+    0 0,
+    0 0,
+    var(--_utrecht-select-chevron-left-x) 50%,
+    var(--_utrecht-select-chevron-right-x) 50%;
   background-repeat: no-repeat;
-  background-size: 1.4em;
+  background-size:
+    1.4em,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    var(--_utrecht-select-chevron-line-size) var(--_utrecht-select-chevron-line-size),
+    var(--_utrecht-select-chevron-line-size) var(--_utrecht-select-chevron-line-size);
+  padding-inline-end: var(--utrecht-select-padding-inline-end, var(--utrecht-form-control-padding-inline-end, 2.4em));
+
+  @media (resolution >= 1.45dppx) {
+    --_utrecht-select-chevron-edge: 0.25px;
+  }
+
+  @media (resolution >= 2.4dppx) {
+    --_utrecht-select-chevron-edge: 0.14px;
+  }
+
+  &:dir(rtl) {
+    --_utrecht-select-chevron-tip-x: var(--_utrecht-select-chevron-tip);
+    --_utrecht-select-chevron-left-x: calc(
+      var(--_utrecht-select-chevron-tip) - var(--_utrecht-select-chevron-arm) /
+        2 - var(--_utrecht-select-chevron-line-size) / 2
+    );
+    --_utrecht-select-chevron-right-x: calc(
+      var(--_utrecht-select-chevron-tip) + var(--_utrecht-select-chevron-arm) /
+        2 - var(--_utrecht-select-chevron-line-size) / 2
+    );
+  }
+
+  /* Point the chevron up while the options are open */
+  &:open {
+    --_utrecht-select-chevron-flip: -1;
+  }
+
+  /* Browsers remove gradients in forced colors mode, so use the native arrow in the system color */
+  @media (forced-colors: active) {
+    appearance: auto;
+    background-image: none;
+
+    /* Separate rule: browsers without `:open` ignore a selector list that contains it */
+    &:open {
+      background-image: none;
+    }
+  }
 }
 
 @mixin utrecht-select--disabled {
