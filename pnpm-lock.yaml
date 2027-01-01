@@ -1543,7 +1543,7 @@ importers:
     devDependencies:
       '@angular-devkit/build-angular':
         specifier: 17.1.4
-        version: 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(@types/express@4.17.21)(@types/node@26.6.11)(chokidar@3.6.0)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3))(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.3.3)(uglify-js@3.17.4)(yaml@2.9.1)
+        version: 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(@types/express@4.17.21)(@types/node@26.6.11)(chokidar@3.6.0)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3))(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.3.3)(uglify-js@3.17.4)(yaml@2.9.1)
       '@angular/animations':
         specifier: 17.1.3
         version: 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
@@ -1554,11 +1554,11 @@ importers:
         specifier: 17.1.3
         version: 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2)
       '@angular/compiler':
-        specifier: 17.1.3
-        version: 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
+        specifier: 22.3.4
+        version: 22.3.4
       '@angular/compiler-cli':
         specifier: 17.1.3
-        version: 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3)
+        version: 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3)
       '@angular/core':
         specifier: 17.1.3
         version: 17.1.3(rxjs@7.8.2)(zone.js@0.14.10)
@@ -1570,7 +1570,7 @@ importers:
         version: 17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
       '@angular/platform-browser-dynamic':
         specifier: 17.1.3
-        version: 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
+        version: 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
       '@angular/router':
         specifier: 17.1.3
         version: 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(rxjs@7.8.2)
@@ -1702,10 +1702,10 @@ importers:
         version: 29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2)
       jest-preset-angular:
         specifier: 13.1.6
-        version: 13.1.6(bd9c03d5a133c03d408e03ab18b1b40a)
+        version: 13.1.6(3083d04d4e76ee61874915d041cb4462)
       ng-packagr:
         specifier: 17.0.3
-        version: 17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3)
+        version: 17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3)
       rxjs:
         specifier: 7.8.2
         version: 7.8.2
@@ -5953,7 +5953,7 @@ importers:
         version: 0.1701.4(chokidar@3.6.0)
       '@angular-devkit/build-angular':
         specifier: 17.1.4
-        version: 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3))(@types/express@4.17.21)(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.9.3)(uglify-js@3.17.4)(yaml@2.9.0)
+        version: 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3))(@types/express@4.17.21)(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.9.3)(uglify-js@3.17.4)(yaml@2.9.0)
       '@angular-devkit/core':
         specifier: 17.1.4
         version: 17.1.4(chokidar@3.6.0)
@@ -5964,11 +5964,11 @@ importers:
         specifier: 17.1.3
         version: 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2)
       '@angular/compiler':
-        specifier: 17.1.3
-        version: 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
+        specifier: 22.3.4
+        version: 22.3.4
       '@angular/compiler-cli':
         specifier: 17.1.3
-        version: 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3)
+        version: 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3)
       '@angular/core':
         specifier: 17.1.3
         version: 17.1.3(rxjs@7.8.2)(zone.js@0.14.10)
@@ -5980,7 +5980,7 @@ importers:
         version: 17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
       '@angular/platform-browser-dynamic':
         specifier: 17.1.3
-        version: 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
+        version: 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
       '@babel/core':
         specifier: 7.24.9
         version: 7.24.9(supports-color@10.2.2)
@@ -6016,7 +6016,7 @@ importers:
         version: 9.1.21(react@19.3.1)(storybook@9.1.21(@testing-library/dom@10.4.1)(prettier@3.9.6)(supports-color@10.2.2)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)))
       '@storybook/angular':
         specifier: 9.1.21
-        version: 9.1.21(096a9a9db6793a27a6a1cd3e96150fe1)
+        version: 9.1.21(d1e3990d50e2292527f4fa8d126f4701)
       '@storybook/mdx2-csf':
         specifier: 1.1.0
         version: 1.1.0
@@ -8202,7 +8202,7 @@ importers:
     devDependencies:
       '@angular-devkit/build-angular':
         specifier: 15.2.11
-        version: 15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)))(ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4))(sass-embedded@1.99.0)(supports-color@10.2.2)(typescript@4.8.4)(uglify-js@3.17.4)
+        version: 15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)))(ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4))(sass-embedded@1.99.0)(supports-color@10.2.2)(typescript@4.8.4)(uglify-js@3.17.4)
       '@angular/animations':
         specifier: 15.2.10
         version: 15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))
@@ -8213,11 +8213,11 @@ importers:
         specifier: 15.2.10
         version: 15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2)
       '@angular/compiler':
-        specifier: 15.2.10
-        version: 15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))
+        specifier: 22.3.4
+        version: 22.3.4
       '@angular/compiler-cli':
         specifier: 15.2.10
-        version: 15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4)
+        version: 15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4)
       '@angular/core':
         specifier: 15.2.10
         version: 15.2.10(rxjs@7.8.2)(zone.js@0.13.3)
@@ -8229,7 +8229,7 @@ importers:
         version: 15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))
       '@angular/platform-browser-dynamic':
         specifier: 15.2.10
-        version: 15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(@angular/platform-browser@15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))
+        version: 15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(@angular/platform-browser@15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))
       '@angular/router':
         specifier: 15.2.10
         version: 15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(@angular/platform-browser@15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(rxjs@7.8.2)
@@ -8238,7 +8238,7 @@ importers:
         version: link:../web-component-library-stencil
       ng-packagr:
         specifier: 15.2.2
-        version: 15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4)
+        version: 15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4)
       rxjs:
         specifier: 7.8.2
         version: 7.8.2
@@ -9078,23 +9078,9 @@ packages:
       '@angular/compiler': 17.1.3
       typescript: '>=5.2 <5.4'
 
-  '@angular/compiler@15.2.10':
-    resolution: {integrity: sha512-M0XkeU0O73UlJZwDvOyp8/apetz9UKj78eTFDseMYJDLcxe6MpkbkxqpsGZnKYDj7LIep8PmCAKEkhtenE82zw==}
-    engines: {node: ^14.20.0 || ^16.13.0 || >=18.10.0}
-    peerDependencies:
-      '@angular/core': 15.2.10
-    peerDependenciesMeta:
-      '@angular/core':
-        optional: true
-
-  '@angular/compiler@17.1.3':
-    resolution: {integrity: sha512-k/s21gPPKStxVOLr6l4Y145OIxyBY7BhTPVOl/qEAgE+IcZ9vkiA8dYl8yjL884Kl1ZKPmFA3AofMJjWjZGNag==}
-    engines: {node: ^18.13.0 || >=20.9.0}
-    peerDependencies:
-      '@angular/core': 17.1.3
-    peerDependenciesMeta:
-      '@angular/core':
-        optional: true
+  '@angular/compiler@22.3.4':
+    resolution: {integrity: sha512-CRW1Ce7HFJzW35JHdK5YDwbvKN8I3sFs8liGN/eAWVqqWr9goCDKGRm6TRtRlmTHWNJhfsjkBhGDKIF9hM8prQ==}
+    engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
 
   '@angular/core@15.2.10':
     resolution: {integrity: sha512-meGGidnitQJGDxYd9/LrqYiVlId+vGaLoiLgJdKBz+o2ZO6OmXQGuNw2VBqf17/Cc0/UjzrOY7+kILNFKkk/WQ==}
@@ -27861,13 +27847,13 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/build-angular@15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)))(ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4))(sass-embedded@1.99.0)(supports-color@10.2.2)(typescript@4.8.4)(uglify-js@3.17.4)':
+  '@angular-devkit/build-angular@15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)))(ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4))(sass-embedded@1.99.0)(supports-color@10.2.2)(typescript@4.8.4)(uglify-js@3.17.4)':
     dependencies:
       '@ampproject/remapping': 2.2.0
       '@angular-devkit/architect': 0.1502.11(chokidar@3.5.3)
       '@angular-devkit/build-webpack': 0.1502.11(chokidar@3.5.3)(webpack-dev-server@4.11.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)))(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))
       '@angular-devkit/core': 15.2.11(chokidar@3.5.3)
-      '@angular/compiler-cli': 15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4)
+      '@angular/compiler-cli': 15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4)
       '@babel/core': 7.20.12(supports-color@10.2.2)
       '@babel/generator': 7.20.14
       '@babel/helper-annotate-as-pure': 7.18.6
@@ -27879,7 +27865,7 @@ snapshots:
       '@babel/runtime': 7.20.13
       '@babel/template': 7.20.7
       '@discoveryjs/json-ext': 0.5.7
-      '@ngtools/webpack': 15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(typescript@4.8.4)(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))
+      '@ngtools/webpack': 15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(typescript@4.8.4)(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))
       ansi-colors: 4.1.3
       autoprefixer: 10.4.13(postcss@8.4.31)
       babel-loader: 9.1.2(@babel/core@7.20.12(supports-color@10.2.2))(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))
@@ -27927,7 +27913,7 @@ snapshots:
       webpack-subresource-integrity: 5.1.0(html-webpack-plugin@5.6.5(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)))(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))
     optionalDependencies:
       esbuild: 0.17.8
-      ng-packagr: 15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4)
+      ng-packagr: 15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4)
     transitivePeerDependencies:
       - '@swc/core'
       - bluebird
@@ -27942,13 +27928,13 @@ snapshots:
       - utf-8-validate
       - webpack-cli
 
-  '@angular-devkit/build-angular@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(@types/express@4.17.21)(@types/node@26.6.11)(chokidar@3.6.0)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3))(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.3.3)(uglify-js@3.17.4)(yaml@2.9.1)':
+  '@angular-devkit/build-angular@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(@types/express@4.17.21)(@types/node@26.6.11)(chokidar@3.6.0)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3))(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.3.3)(uglify-js@3.17.4)(yaml@2.9.1)':
     dependencies:
       '@ampproject/remapping': 2.2.1
       '@angular-devkit/architect': 0.1701.4(chokidar@3.6.0)
       '@angular-devkit/build-webpack': 0.1701.4(chokidar@3.6.0)(webpack-dev-server@4.15.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))
       '@angular-devkit/core': 17.1.4(chokidar@3.6.0)
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3)
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3)
       '@babel/core': 7.23.7(supports-color@10.2.2)
       '@babel/generator': 7.23.6
       '@babel/helper-annotate-as-pure': 7.22.5
@@ -27959,7 +27945,7 @@ snapshots:
       '@babel/preset-env': 7.23.7(@babel/core@7.23.7(supports-color@10.2.2))(supports-color@10.2.2)
       '@babel/runtime': 7.23.7
       '@discoveryjs/json-ext': 0.5.7
-      '@ngtools/webpack': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(typescript@5.3.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))
+      '@ngtools/webpack': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(typescript@5.3.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))
       '@vitejs/plugin-basic-ssl': 1.0.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.26.0)(tsx@4.19.4)(yaml@2.9.1))
       ansi-colors: 4.1.3
       autoprefixer: 10.4.16(postcss@8.4.33)
@@ -28014,7 +28000,7 @@ snapshots:
       esbuild: 0.19.11
       jest: 29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2)
       jest-environment-jsdom: 29.7.0(supports-color@10.2.2)
-      ng-packagr: 17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3)
+      ng-packagr: 17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3)
     transitivePeerDependencies:
       - '@swc/core'
       - '@types/express'
@@ -28037,13 +28023,13 @@ snapshots:
       - webpack-cli
       - yaml
 
-  '@angular-devkit/build-angular@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3))(@types/express@4.17.21)(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.9.3)(uglify-js@3.17.4)(yaml@2.9.0)':
+  '@angular-devkit/build-angular@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3))(@types/express@4.17.21)(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.9.3)(uglify-js@3.17.4)(yaml@2.9.0)':
     dependencies:
       '@ampproject/remapping': 2.2.1
       '@angular-devkit/architect': 0.1701.4(chokidar@3.6.0)
       '@angular-devkit/build-webpack': 0.1701.4(chokidar@3.6.0)(webpack-dev-server@4.15.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))
       '@angular-devkit/core': 17.1.4(chokidar@3.6.0)
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3)
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3)
       '@babel/core': 7.23.7(supports-color@10.2.2)
       '@babel/generator': 7.23.6
       '@babel/helper-annotate-as-pure': 7.22.5
@@ -28054,7 +28040,7 @@ snapshots:
       '@babel/preset-env': 7.23.7(@babel/core@7.23.7(supports-color@10.2.2))(supports-color@10.2.2)
       '@babel/runtime': 7.23.7
       '@discoveryjs/json-ext': 0.5.7
-      '@ngtools/webpack': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))
+      '@ngtools/webpack': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))
       '@vitejs/plugin-basic-ssl': 1.0.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
       ansi-colors: 4.1.3
       autoprefixer: 10.4.16(postcss@8.4.33)
@@ -28283,9 +28269,9 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.6.3
 
-  '@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4)':
+  '@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4)':
     dependencies:
-      '@angular/compiler': 15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))
+      '@angular/compiler': 22.3.4
       '@babel/core': 7.19.3(supports-color@10.2.2)
       '@jridgewell/sourcemap-codec': 1.5.5
       chokidar: 3.5.3
@@ -28300,9 +28286,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3)':
+  '@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3)':
     dependencies:
-      '@angular/compiler': 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
+      '@angular/compiler': 22.3.4
       '@babel/core': 7.23.2(supports-color@10.2.2)
       '@jridgewell/sourcemap-codec': 1.5.5
       chokidar: 3.6.0
@@ -28315,9 +28301,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3)':
+  '@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3)':
     dependencies:
-      '@angular/compiler': 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
+      '@angular/compiler': 22.3.4
       '@babel/core': 7.23.2(supports-color@10.2.2)
       '@jridgewell/sourcemap-codec': 1.5.5
       chokidar: 3.6.0
@@ -28330,17 +28316,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))':
-    dependencies:
-      tslib: 2.8.1
-    optionalDependencies:
-      '@angular/core': 15.2.10(rxjs@7.8.2)(zone.js@0.13.3)
-
-  '@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))':
+  '@angular/compiler@22.3.4':
     dependencies:
       tslib: 2.6.3
-    optionalDependencies:
-      '@angular/core': 17.1.3(rxjs@7.8.2)(zone.js@0.14.10)
 
   '@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)':
     dependencies:
@@ -28370,18 +28348,18 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.6.3
 
-  '@angular/platform-browser-dynamic@15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(@angular/platform-browser@15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))':
+  '@angular/platform-browser-dynamic@15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(@angular/platform-browser@15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))':
     dependencies:
       '@angular/common': 15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2)
-      '@angular/compiler': 15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))
+      '@angular/compiler': 22.3.4
       '@angular/core': 15.2.10(rxjs@7.8.2)(zone.js@0.13.3)
       '@angular/platform-browser': 15.2.10(@angular/animations@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3))
       tslib: 2.8.1
 
-  '@angular/platform-browser-dynamic@17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))':
+  '@angular/platform-browser-dynamic@17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))':
     dependencies:
       '@angular/common': 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2)
-      '@angular/compiler': 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
+      '@angular/compiler': 22.3.4
       '@angular/core': 17.1.3(rxjs@7.8.2)(zone.js@0.14.10)
       '@angular/platform-browser': 17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
       tslib: 2.6.3
@@ -35615,21 +35593,21 @@ snapshots:
   '@next/swc-win32-x64-msvc@15.5.28':
     optional: true
 
-  '@ngtools/webpack@15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(typescript@4.8.4)(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))':
+  '@ngtools/webpack@15.2.11(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(typescript@4.8.4)(webpack@5.76.1(esbuild@0.17.8)(uglify-js@3.17.4))':
     dependencies:
-      '@angular/compiler-cli': 15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4)
+      '@angular/compiler-cli': 15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4)
       typescript: 4.8.4
       webpack: 5.76.1(esbuild@0.17.8)(uglify-js@3.17.4)
 
-  '@ngtools/webpack@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(typescript@5.3.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))':
+  '@ngtools/webpack@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(typescript@5.3.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))':
     dependencies:
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3)
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3)
       typescript: 5.3.3
       webpack: 5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)
 
-  '@ngtools/webpack@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))':
+  '@ngtools/webpack@17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3))(typescript@5.9.3)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4))':
     dependencies:
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3)
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3)
       typescript: 5.9.3
       webpack: 5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)
 
@@ -37255,18 +37233,18 @@ snapshots:
       - '@tmcp/auth'
       - typescript
 
-  '@storybook/angular@9.1.21(096a9a9db6793a27a6a1cd3e96150fe1)':
+  '@storybook/angular@9.1.21(d1e3990d50e2292527f4fa8d126f4701)':
     dependencies:
       '@angular-devkit/architect': 0.1701.4(chokidar@3.6.0)
-      '@angular-devkit/build-angular': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3))(@types/express@4.17.21)(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.9.3)(uglify-js@3.17.4)(yaml@2.9.0)
+      '@angular-devkit/build-angular': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3))(@types/express@4.17.21)(@types/node@26.6.11)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.9.3)(uglify-js@3.17.4)(yaml@2.9.0)
       '@angular-devkit/core': 17.1.4(chokidar@3.6.0)
       '@angular/common': 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2)
-      '@angular/compiler': 17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.9.3)
+      '@angular/compiler': 22.3.4
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.9.3)
       '@angular/core': 17.1.3(rxjs@7.8.2)(zone.js@0.14.10)
       '@angular/forms': 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(rxjs@7.8.2)
       '@angular/platform-browser': 17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))
-      '@angular/platform-browser-dynamic': 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
+      '@angular/platform-browser-dynamic': 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
       '@storybook/builder-webpack5': 9.1.21(esbuild@0.25.9)(storybook@9.1.21(@testing-library/dom@10.4.1)(prettier@3.9.6)(supports-color@10.2.2)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)))(typescript@5.9.3)(uglify-js@3.17.4)
       '@storybook/global': 5.0.0
       rxjs: 7.8.2
@@ -45181,12 +45159,12 @@ snapshots:
     optionalDependencies:
       jest-resolve: 29.7.0
 
-  jest-preset-angular@13.1.6(bd9c03d5a133c03d408e03ab18b1b40a):
+  jest-preset-angular@13.1.6(3083d04d4e76ee61874915d041cb4462):
     dependencies:
-      '@angular-devkit/build-angular': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(@types/express@4.17.21)(@types/node@26.6.11)(chokidar@3.6.0)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3))(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.3.3)(uglify-js@3.17.4)(yaml@2.9.1)
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3)
+      '@angular-devkit/build-angular': 17.1.4(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(@types/express@4.17.21)(@types/node@26.6.11)(chokidar@3.6.0)(debug@4.4.3(supports-color@10.2.2))(html-webpack-plugin@5.6.5(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)))(jest-environment-jsdom@29.7.0(supports-color@10.2.2))(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(jiti@1.21.0)(lightningcss@1.33.0)(ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3))(sass-embedded@1.99.0)(supports-color@10.2.2)(tsx@4.19.4)(typescript@5.3.3)(uglify-js@3.17.4)(yaml@2.9.1)
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3)
       '@angular/core': 17.1.3(rxjs@7.8.2)(zone.js@0.14.10)
-      '@angular/platform-browser-dynamic': 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
+      '@angular/platform-browser-dynamic': 17.1.3(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/compiler@22.3.4)(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@17.1.3(@angular/animations@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))
       bs-logger: 0.2.6
       esbuild-wasm: 0.19.11
       jest: 29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2)
@@ -47320,9 +47298,9 @@ snapshots:
       - babel-plugin-macros
     optional: true
 
-  ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4):
+  ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4):
     dependencies:
-      '@angular/compiler-cli': 15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4)
+      '@angular/compiler-cli': 15.2.10(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@4.8.4)
       '@rollup/plugin-json': 6.1.0(rollup@3.29.4)
       '@rollup/plugin-node-resolve': 15.2.4(rollup@3.29.4)
       ajv: 8.12.0
@@ -47352,9 +47330,9 @@ snapshots:
     optionalDependencies:
       esbuild: 0.17.19
 
-  ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3):
+  ng-packagr@17.0.3(@angular/compiler-cli@17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3))(tslib@2.6.3)(typescript@5.3.3):
     dependencies:
-      '@angular/compiler-cli': 17.1.3(@angular/compiler@17.1.3(@angular/core@17.1.3(rxjs@7.8.2)(zone.js@0.14.10)))(supports-color@10.2.2)(typescript@5.3.3)
+      '@angular/compiler-cli': 17.1.3(@angular/compiler@22.3.4)(supports-color@10.2.2)(typescript@5.3.3)
       '@rollup/plugin-json': 6.1.0(rollup@4.23.0)
       '@rollup/plugin-node-resolve': 15.2.4(rollup@4.23.0)
       '@rollup/wasm-node': 4.9.5
