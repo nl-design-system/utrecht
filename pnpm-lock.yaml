@@ -1502,8 +1502,8 @@ importers:
         specifier: 8.5.33
         version: 8.5.33
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
 
   packages/build-utils-react:
     devDependencies:
@@ -2836,7 +2836,7 @@ importers:
         version: 29.7.0(supports-color@10.2.2)
       next:
         specifier: 15.5.28
-        version: 15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.69.7)
+        version: 15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -2871,8 +2871,8 @@ importers:
         specifier: 0.36.0
         version: 0.36.0(rollup@4.23.0)(typescript@5.9.3)
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       sort-package-json:
         specifier: 2.11.0
         version: 2.11.0
@@ -3049,7 +3049,7 @@ importers:
         version: link:../../components/url-data
       '@vitejs/plugin-vue':
         specifier: 4.5.2
-        version: 4.5.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))(vue@3.3.13(typescript@5.9.3))
+        version: 4.5.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))(vue@3.3.13(typescript@5.9.3))
       '@vue/compiler-dom':
         specifier: 3.3.13
         version: 3.3.13
@@ -3084,8 +3084,8 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       ts-jest:
         specifier: 29.1.5
         version: 29.1.5(@babel/core@7.24.9(supports-color@10.2.2))(@jest/transform@29.7.0(supports-color@10.2.2))(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.24.9(supports-color@10.2.2))(supports-color@10.2.2))(esbuild@0.25.9)(jest@29.7.0(@types/node@26.6.11)(babel-plugin-macros@3.1.0)(supports-color@10.2.2))(typescript@5.9.3)
@@ -3094,10 +3094,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: 6.4.6
-        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
       vite-plugin-dts:
         specifier: 4.5.4
-        version: 4.5.4(@types/node@26.6.11)(rollup@4.50.0)(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+        version: 4.5.4(@types/node@26.6.11)(rollup@4.50.0)(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       vue:
         specifier: 3.3.13
         version: 3.3.13(typescript@5.9.3)
@@ -5422,7 +5422,7 @@ importers:
         version: 1.5.0(supports-color@10.2.2)
       docusaurus-plugin-sass:
         specifier: 0.2.6
-        version: 0.2.6(@docusaurus/core@3.9.2(@mdx-js/react@3.0.1(@types/react@19.3.3)(react@19.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@5.9.3)(uglify-js@3.17.4))(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4))
+        version: 0.2.6(@docusaurus/core@3.9.2(@mdx-js/react@3.0.1(@types/react@19.3.3)(react@19.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@5.9.3)(uglify-js@3.17.4))(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4))
       es-toolkit:
         specifier: 1.46.0
         version: 1.46.0
@@ -5451,11 +5451,11 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       sass-loader:
         specifier: 13.3.3
-        version: 13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4))
+        version: 13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4))
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -5542,7 +5542,7 @@ importers:
         version: 1.1.0
       '@storybook/react-vite':
         specifier: 10.6.3
-        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
+        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
       '@tabler/icons-react':
         specifier: 2.44.0
         version: 2.44.0(react@19.3.1)
@@ -5931,8 +5931,8 @@ importers:
         specifier: 6.0.1
         version: 6.0.1
       sass:
-        specifier: 1.93.3
-        version: 1.93.3
+        specifier: 2.3.0
+        version: 2.3.0
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
@@ -5944,7 +5944,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: 7.3.8
-        version: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+        version: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
 
   packages/storybook-angular:
     devDependencies:
@@ -6142,7 +6142,7 @@ importers:
         version: 1.1.0
       '@storybook/react-vite':
         specifier: 10.6.3
-        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@tabler/icons-react':
         specifier: 2.44.0
         version: 2.44.0(react@19.3.1)
@@ -6615,8 +6615,8 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
@@ -6631,7 +6631,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: 6.4.6
-        version: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+        version: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
   packages/storybook-helpers:
     dependencies:
@@ -6704,10 +6704,10 @@ importers:
         version: 10.6.3(@babel/preset-env@7.24.8(@babel/core@7.24.9(supports-color@10.2.2))(supports-color@10.2.2))(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)(supports-color@10.2.2)
       '@storybook/preset-scss':
         specifier: 1.0.3
-        version: 1.0.3(css-loader@6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(style-loader@3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))
+        version: 1.0.3(css-loader@6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(sass-loader@13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(style-loader@3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))
       '@storybook/react-vite':
         specifier: 10.6.3
-        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@tabler/icons-react':
         specifier: 2.44.0
         version: 2.44.0(react@19.3.1)
@@ -6904,11 +6904,11 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       sass-loader:
         specifier: 13.3.3
-        version: 13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
+        version: 13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
@@ -6923,7 +6923,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: 6.4.6
-        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
   packages/storybook-pdf:
     devDependencies:
@@ -6956,7 +6956,7 @@ importers:
         version: 1.1.0
       '@storybook/react-vite':
         specifier: 10.6.3
-        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@tabler/icons-react':
         specifier: 2.44.0
         version: 2.44.0(react@19.3.1)
@@ -7084,8 +7084,8 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.77.8
-        version: 1.77.8
+        specifier: 2.3.0
+        version: 2.3.0
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
@@ -7094,7 +7094,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: 6.4.6
-        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
   packages/storybook-react:
     devDependencies:
@@ -7130,7 +7130,7 @@ importers:
         version: 3.0.0-alpha.6(9c11566411cec84621a6f2e845c29163)
       '@open-formulieren/sdk':
         specifier: 3.5.10
-        version: 3.5.10(e44fb223b2a1b970ba86331cc7ae8400)
+        version: 3.5.10(15732d130e05ad5c77a9c29e990124cd)
       '@react-leaflet/core':
         specifier: 3.0.0
         version: 3.0.0(leaflet@1.9.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -7154,7 +7154,7 @@ importers:
         version: 1.1.0
       '@storybook/react-vite':
         specifier: 10.6.3
-        version: 10.6.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
+        version: 10.6.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
       '@tabler/icons-react':
         specifier: 2.44.0
         version: 2.44.0(react@19.3.1)
@@ -7499,7 +7499,7 @@ importers:
         version: link:../components-react/youtube-video-react
       '@vitejs/plugin-react':
         specifier: 5.0.4
-        version: 5.0.4(supports-color@10.2.2)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
+        version: 5.0.4(supports-color@10.2.2)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
       babel-loader:
         specifier: 9.1.3
         version: 9.1.3(@babel/core@7.24.9(supports-color@10.2.2))(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
@@ -7543,11 +7543,11 @@ importers:
         specifier: 2.0.2
         version: 2.0.2
       sass:
-        specifier: 1.92.1
-        version: 1.92.1
+        specifier: 2.3.0
+        version: 2.3.0
       sass-loader:
         specifier: 13.3.3
-        version: 13.3.3(sass-embedded@1.99.0)(sass@1.92.1)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
+        version: 13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
@@ -7571,7 +7571,7 @@ importers:
         version: 6.4.2(vega@6.2.0)
       vite:
         specifier: 7.3.8
-        version: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
+        version: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
 
   packages/storybook-vue:
     devDependencies:
@@ -7610,7 +7610,7 @@ importers:
         version: 1.1.0
       '@storybook/vue3-vite':
         specifier: 10.6.3
-        version: 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))
+        version: 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -7775,10 +7775,10 @@ importers:
         version: link:../web-component-library-vue
       '@vitejs/plugin-vue':
         specifier: 6.0.4
-        version: 6.0.4(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))
+        version: 6.0.4(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))
       '@vitejs/plugin-vue-jsx':
         specifier: 5.1.4
-        version: 5.1.4(supports-color@10.2.2)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))
+        version: 5.1.4(supports-color@10.2.2)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))
       '@vue/compiler-sfc':
         specifier: 3.5.27
         version: 3.5.27
@@ -7798,8 +7798,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       sass:
-        specifier: 1.92.1
-        version: 1.92.1
+        specifier: 2.3.0
+        version: 2.3.0
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
@@ -7811,7 +7811,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: 7.3.8
-        version: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+        version: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
       vue:
         specifier: 3.5.27
         version: 3.5.27(typescript@5.9.3)
@@ -7868,10 +7868,10 @@ importers:
         version: 1.1.0
       '@storybook/preset-scss':
         specifier: 1.0.3
-        version: 1.0.3(css-loader@6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(style-loader@3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))
+        version: 1.0.3(css-loader@6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(sass-loader@13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(style-loader@3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))
       '@storybook/react-vite':
         specifier: 10.6.3
-        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+        version: 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@tabler/icons-react':
         specifier: 2.44.0
         version: 2.44.0(react@19.3.1)
@@ -8170,11 +8170,11 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       sass-loader:
         specifier: 13.3.3
-        version: 13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
+        version: 13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
       storybook:
         specifier: 10.6.3
         version: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
@@ -8192,7 +8192,7 @@ importers:
         version: 5.9.3
       vite:
         specifier: 6.4.6
-        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+        version: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
   packages/web-component-library-angular:
     dependencies:
@@ -8687,8 +8687,8 @@ importers:
         specifier: 5.0.10
         version: 5.0.10
       sass:
-        specifier: 1.69.7
-        version: 1.69.7
+        specifier: 2.3.0
+        version: 2.3.0
       style-dictionary:
         specifier: 5.4.0
         version: 5.4.0
@@ -24718,16 +24718,6 @@ packages:
     engines: {node: '>=14.0.0'}
     hasBin: true
 
-  sass@1.77.8:
-    resolution: {integrity: sha512-4UHg6prsrycW20fqLGPShtEvo/WyHRVRHwOP4DzkUrObWoWI05QBSfzU71TVB7PFaL104TwNaHpjlWXAZbQiNQ==}
-    engines: {node: '>=14.0.0'}
-    hasBin: true
-
-  sass@1.92.1:
-    resolution: {integrity: sha512-ffmsdbwqb3XeyR8jJR6KelIXARM9bFQe8A6Q3W4Klmwy5Ckd5gz7jgUNHo4UOqutU5Sk1DtKLbpDP0nLCg1xqQ==}
-    engines: {node: '>=14.0.0'}
-    hasBin: true
-
   sass@1.93.3:
     resolution: {integrity: sha512-elOcIZRTM76dvxNAjqYrucTSI0teAF/L2Lv0s6f6b7FOwcwIuA357bIE871580AjHJuSvLIRUosgV+lIWx6Rgg==}
     engines: {node: '>=14.0.0'}
@@ -24741,6 +24731,11 @@ packages:
   sass@1.99.0:
     resolution: {integrity: sha512-kgW13M54DUB7IsIRM5LvJkNlpH+WhMpooUcaWGFARkF1Tc82v9mIWkCbCYf+MBvpIUBSeSOTilpZjEPr2VYE6Q==}
     engines: {node: '>=14.0.0'}
+    hasBin: true
+
+  sass@2.3.0:
+    resolution: {integrity: sha512-IGnEzj6u5vQjN/ns19Dafwesz8MuO3t4wXB4GkGKSP033LvGbO6k4ttG+0NUZnLsQCsvd6/S4+1pWL8sZguTtA==}
+    engines: {node: '>=20.19.0'}
     hasBin: true
 
   satteri@0.10.5:
@@ -35256,43 +35251,35 @@ snapshots:
       '@types/yargs': 17.0.32
       chalk: 4.1.2
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
       glob: 13.0.6
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
     optionalDependencies:
       typescript: 5.9.3
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
       glob: 13.0.6
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
     optionalDependencies:
       typescript: 5.9.3
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
     dependencies:
       glob: 13.0.6
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
     optionalDependencies:
       typescript: 5.9.3
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
     dependencies:
       glob: 13.0.6
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
-    optionalDependencies:
-      typescript: 5.9.3
-
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
-    dependencies:
-      glob: 13.0.6
-      react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
     optionalDependencies:
       typescript: 5.9.3
 
@@ -36129,7 +36116,7 @@ snapshots:
       leaflet: 1.9.4
       proj4leaflet: 1.0.2
 
-  '@open-formulieren/sdk@3.5.10(e44fb223b2a1b970ba86331cc7ae8400)':
+  '@open-formulieren/sdk@3.5.10(15732d130e05ad5c77a9c29e990124cd)':
     dependencies:
       '@date-fns/tz': 1.5.0
       '@floating-ui/react': 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -36154,7 +36141,7 @@ snapshots:
       leaflet-geosearch: 4.4.0
       leaflet-gesture-handling: 1.2.2
       moment: 2.29.4
-      nuqs: 2.10.2(next@15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.92.1))(react-router-dom@5.3.4(react@19.3.1))(react-router@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      nuqs: 2.10.2(react-router-dom@5.3.4(react@19.3.1))(react-router@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       proj4leaflet: 1.0.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -37286,41 +37273,41 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       ts-dedent: 2.2.0
-      vite: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       ts-dedent: 2.2.0
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       ts-dedent: 2.2.0
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
       ts-dedent: 2.2.0
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
       ts-dedent: 2.2.0
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
 
-  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
+  '@storybook/builder-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
       ts-dedent: 2.2.0
-      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
 
   '@storybook/builder-webpack5@9.1.21(esbuild@0.25.9)(storybook@9.1.21(@testing-library/dom@10.4.1)(prettier@3.9.6)(supports-color@10.2.2)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)))(typescript@5.9.3)(uglify-js@3.17.4)':
     dependencies:
@@ -37454,10 +37441,10 @@ snapshots:
       sass-loader: 13.3.3(sass-embedded@1.99.0)(sass@1.99.0)(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4))
       style-loader: 3.3.4(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4))
 
-  '@storybook/preset-scss@1.0.3(css-loader@6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(style-loader@3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))':
+  '@storybook/preset-scss@1.0.3(css-loader@6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(sass-loader@13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))(style-loader@3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)))':
     dependencies:
       css-loader: 6.8.1(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
-      sass-loader: 13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
+      sass-loader: 13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
       style-loader: 3.3.4(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4))
 
   '@storybook/react-dom-shim@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))':
@@ -37490,11 +37477,11 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       storybook: 9.1.21(@testing-library/dom@10.4.1)(prettier@3.9.6)(supports-color@10.2.2)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
 
-  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)
       empathic: 2.0.0
       magic-string: 1.3.1
@@ -37504,7 +37491,7 @@ snapshots:
       resolve: 1.22.11
       storybook: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       tsconfig-paths: 4.2.0
-      vite: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -37513,11 +37500,11 @@ snapshots:
       - rollup
       - supports-color
 
-  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)
       empathic: 2.0.0
       magic-string: 1.3.1
@@ -37527,7 +37514,7 @@ snapshots:
       resolve: 1.22.11
       storybook: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       tsconfig-paths: 4.2.0
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -37536,11 +37523,11 @@ snapshots:
       - rollup
       - supports-color
 
-  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
+  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
       '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)
       empathic: 2.0.0
       magic-string: 1.3.1
@@ -37550,7 +37537,7 @@ snapshots:
       resolve: 1.22.11
       storybook: 10.6.3(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       tsconfig-paths: 4.2.0
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -37559,11 +37546,11 @@ snapshots:
       - rollup
       - supports-color
 
-  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
+  '@storybook/react-vite@10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)
       empathic: 2.0.0
       magic-string: 1.3.1
@@ -37573,7 +37560,7 @@ snapshots:
       resolve: 1.22.11
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
       tsconfig-paths: 4.2.0
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -37582,11 +37569,11 @@ snapshots:
       - rollup
       - supports-color
 
-  '@storybook/react-vite@10.6.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
+  '@storybook/react-vite@10.6.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.50.0)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(patch_hash=aba21812c68c0ee4c53c49e18b2089441b9ec1e8c30cc16a7a4787cffb740b7d)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
       '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))
       '@storybook/react': 10.6.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(supports-color@10.2.2)(typescript@5.9.3)
       empathic: 2.0.0
       magic-string: 1.3.1
@@ -37596,7 +37583,7 @@ snapshots:
       resolve: 1.22.11
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
       tsconfig-paths: 4.2.0
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -37641,13 +37628,13 @@ snapshots:
     dependencies:
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
 
-  '@storybook/vue3-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))':
+  '@storybook/vue3-vite@10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))':
     dependencies:
-      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
+      '@storybook/builder-vite': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))
       '@storybook/vue3': 10.6.3(storybook@10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1))(typescript@5.9.3)(vue@3.5.27(typescript@5.9.3))
       magic-string: 1.3.1
       storybook: 10.6.3(@types/react@19.3.3)(prettier@3.9.6)(react@19.3.1)
-      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -38612,7 +38599,7 @@ snapshots:
     dependencies:
       vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
 
-  '@vitejs/plugin-react@5.0.4(supports-color@10.2.2)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
+  '@vitejs/plugin-react@5.0.4(supports-color@10.2.2)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0))':
     dependencies:
       '@babel/core': 7.29.0(supports-color@10.2.2)
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.0(supports-color@10.2.2))
@@ -38620,7 +38607,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.38
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
+      vite: 7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -38636,32 +38623,32 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue-jsx@5.1.4(supports-color@10.2.2)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))':
+  '@vitejs/plugin-vue-jsx@5.1.4(supports-color@10.2.2)(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))':
     dependencies:
       '@babel/core': 7.29.0(supports-color@10.2.2)
       '@babel/plugin-syntax-typescript': 7.28.6(@babel/core@7.29.0(supports-color@10.2.2))
       '@babel/plugin-transform-typescript': 7.28.6(@babel/core@7.29.0(supports-color@10.2.2))(supports-color@10.2.2)
       '@rolldown/pluginutils': 1.0.0-rc.4
       '@vue/babel-plugin-jsx': 2.0.1(@babel/core@7.29.0(supports-color@10.2.2))(supports-color@10.2.2)
-      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
       vue: 3.5.27(typescript@5.9.3)
     transitivePeerDependencies:
       - supports-color
-
-  '@vitejs/plugin-vue@4.5.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))(vue@3.3.13(typescript@5.9.3))':
-    dependencies:
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
-      vue: 3.3.13(typescript@5.9.3)
 
   '@vitejs/plugin-vue@4.5.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))(vue@3.3.13(typescript@5.9.3))':
     dependencies:
       vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
       vue: 3.3.13(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@6.0.4(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))':
+  '@vitejs/plugin-vue@4.5.2(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1))(vue@3.3.13(typescript@5.9.3))':
+    dependencies:
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+      vue: 3.3.13(typescript@5.9.3)
+
+  '@vitejs/plugin-vue@6.0.4(vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vue@3.5.27(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-rc.2
-      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
+      vite: 7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1)
       vue: 3.5.27(typescript@5.9.3)
 
   '@vitest/browser-playwright@4.0.12(playwright@1.56.1)(vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1))(vitest@4.1.8)':
@@ -42057,11 +42044,11 @@ snapshots:
 
   doctypes@1.1.0: {}
 
-  docusaurus-plugin-sass@0.2.6(@docusaurus/core@3.9.2(@mdx-js/react@3.0.1(@types/react@19.3.3)(react@19.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@5.9.3)(uglify-js@3.17.4))(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)):
+  docusaurus-plugin-sass@0.2.6(@docusaurus/core@3.9.2(@mdx-js/react@3.0.1(@types/react@19.3.3)(react@19.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@5.9.3)(uglify-js@3.17.4))(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)):
     dependencies:
       '@docusaurus/core': 3.9.2(@mdx-js/react@3.0.1(@types/react@19.3.3)(react@19.3.1))(csso@5.0.5)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@5.9.3)(uglify-js@3.17.4)
-      sass: 1.69.7
-      sass-loader: 16.0.6(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4))
+      sass: 2.3.0
+      sass-loader: 16.0.6(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4))
     transitivePeerDependencies:
       - '@rspack/core'
       - node-sass
@@ -47267,7 +47254,7 @@ snapshots:
 
   neotraverse@1.0.2: {}
 
-  next@15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.69.7):
+  next@15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0):
     dependencies:
       '@next/env': 15.5.28
       '@swc/helpers': 0.5.15
@@ -47286,39 +47273,12 @@ snapshots:
       '@next/swc-win32-arm64-msvc': 15.5.28
       '@next/swc-win32-x64-msvc': 15.5.28
       '@opentelemetry/api': 1.9.0
-      sass: 1.69.7
+      sass: 2.3.0
       sharp: 0.35.5(@types/node@24.10.4)
     transitivePeerDependencies:
       - '@babel/core'
       - '@types/node'
       - babel-plugin-macros
-
-  next@15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.92.1):
-    dependencies:
-      '@next/env': 15.5.28
-      '@swc/helpers': 0.5.15
-      caniuse-lite: 1.0.30001760
-      postcss: 8.4.31
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      styled-jsx: 5.1.6(@babel/core@7.24.9(supports-color@10.2.2))(babel-plugin-macros@3.1.0)(react@19.3.1)
-    optionalDependencies:
-      '@next/swc-darwin-arm64': 15.5.28
-      '@next/swc-darwin-x64': 15.5.28
-      '@next/swc-linux-arm64-gnu': 15.5.28
-      '@next/swc-linux-arm64-musl': 15.5.28
-      '@next/swc-linux-x64-gnu': 15.5.28
-      '@next/swc-linux-x64-musl': 15.5.28
-      '@next/swc-win32-arm64-msvc': 15.5.28
-      '@next/swc-win32-x64-msvc': 15.5.28
-      '@opentelemetry/api': 1.9.0
-      sass: 1.92.1
-      sharp: 0.35.5(@types/node@24.10.4)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@types/node'
-      - babel-plugin-macros
-    optional: true
 
   ng-packagr@15.2.2(@angular/compiler-cli@15.2.10(@angular/compiler@15.2.10(@angular/core@15.2.10(rxjs@7.8.2)(zone.js@0.13.3)))(supports-color@10.2.2)(typescript@4.8.4))(tslib@2.6.3)(typescript@4.8.4):
     dependencies:
@@ -47670,12 +47630,11 @@ snapshots:
       schema-utils: 3.3.0
       webpack: 5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)
 
-  nuqs@2.10.2(next@15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.92.1))(react-router-dom@5.3.4(react@19.3.1))(react-router@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+  nuqs@2.10.2(react-router-dom@5.3.4(react@19.3.1))(react-router@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
     dependencies:
       '@standard-schema/spec': 1.1.0
       react: 19.3.1
     optionalDependencies:
-      next: 15.5.28(@babel/core@7.24.9(supports-color@10.2.2))(@opentelemetry/api@1.9.0)(@types/node@24.10.4)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.92.1)
       react-router: 7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-router-dom: 5.3.4(react@19.3.1)
 
@@ -50707,36 +50666,12 @@ snapshots:
       sass: 1.58.1
       sass-embedded: 1.99.0
 
-  sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)):
-    dependencies:
-      neo-async: 2.6.2
-      webpack: 5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)
-    optionalDependencies:
-      sass: 1.69.7
-      sass-embedded: 1.99.0
-
   sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)):
     dependencies:
       neo-async: 2.6.2
       webpack: 5.89.0(esbuild@0.19.11)(uglify-js@3.17.4)
     optionalDependencies:
       sass: 1.69.7
-      sass-embedded: 1.99.0
-
-  sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)):
-    dependencies:
-      neo-async: 2.6.2
-      webpack: 5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)
-    optionalDependencies:
-      sass: 1.69.7
-      sass-embedded: 1.99.0
-
-  sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.92.1)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)):
-    dependencies:
-      neo-async: 2.6.2
-      webpack: 5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)
-    optionalDependencies:
-      sass: 1.92.1
       sass-embedded: 1.99.0
 
   sass-loader@13.3.3(sass-embedded@1.99.0)(sass@1.99.0)(webpack@5.101.3(esbuild@0.25.9)(uglify-js@3.17.4)):
@@ -50747,11 +50682,27 @@ snapshots:
       sass: 1.99.0
       sass-embedded: 1.99.0
 
-  sass-loader@16.0.6(sass-embedded@1.99.0)(sass@1.69.7)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)):
+  sass-loader@13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)):
+    dependencies:
+      neo-async: 2.6.2
+      webpack: 5.101.3(esbuild@0.28.2)(uglify-js@3.17.4)
+    optionalDependencies:
+      sass: 2.3.0
+      sass-embedded: 1.99.0
+
+  sass-loader@13.3.3(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)):
+    dependencies:
+      neo-async: 2.6.2
+      webpack: 5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)
+    optionalDependencies:
+      sass: 2.3.0
+      sass-embedded: 1.99.0
+
+  sass-loader@16.0.6(sass-embedded@1.99.0)(sass@2.3.0)(webpack@5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)):
     dependencies:
       neo-async: 2.6.2
     optionalDependencies:
-      sass: 1.69.7
+      sass: 2.3.0
       sass-embedded: 1.99.0
       webpack: 5.89.0(esbuild@0.28.2)(uglify-js@3.17.4)
 
@@ -50766,20 +50717,6 @@ snapshots:
       chokidar: 3.6.0
       immutable: 4.3.4
       source-map-js: 1.2.1
-
-  sass@1.77.8:
-    dependencies:
-      chokidar: 3.5.3
-      immutable: 4.3.4
-      source-map-js: 1.2.1
-
-  sass@1.92.1:
-    dependencies:
-      chokidar: 4.0.3
-      immutable: 5.1.3
-      source-map-js: 1.2.1
-    optionalDependencies:
-      '@parcel/watcher': 2.5.1
 
   sass@1.93.3:
     dependencies:
@@ -50806,6 +50743,14 @@ snapshots:
     optionalDependencies:
       '@parcel/watcher': 2.5.1
     optional: true
+
+  sass@2.3.0:
+    dependencies:
+      chokidar: 5.0.0
+      immutable: 5.1.5
+      source-map-js: 1.2.4
+    optionalDependencies:
+      '@parcel/watcher': 2.5.1
 
   satteri@0.10.5:
     dependencies:
@@ -53273,25 +53218,6 @@ snapshots:
       '@egjs/hammerjs': 2.0.17
       component-emitter: 2.0.0
 
-  vite-plugin-dts@4.5.4(@types/node@26.6.11)(rollup@4.50.0)(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)):
-    dependencies:
-      '@microsoft/api-extractor': 7.57.2(@types/node@26.6.11)
-      '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
-      '@volar/typescript': 2.4.27(typescript@5.9.3)
-      '@vue/language-core': 2.2.0(typescript@5.9.3)
-      compare-versions: 6.1.1
-      debug: 4.4.3(supports-color@10.2.2)
-      kolorist: 1.8.0
-      local-pkg: 1.1.2
-      magic-string: 0.30.21
-      typescript: 5.9.3
-    optionalDependencies:
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
-    transitivePeerDependencies:
-      - '@types/node'
-      - rollup
-      - supports-color
-
   vite-plugin-dts@4.5.4(@types/node@26.6.11)(rollup@4.50.0)(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)):
     dependencies:
       '@microsoft/api-extractor': 7.57.2(@types/node@26.6.11)
@@ -53311,25 +53237,24 @@ snapshots:
       - rollup
       - supports-color
 
-  vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1):
+  vite-plugin-dts@4.5.4(@types/node@26.6.11)(rollup@4.50.0)(supports-color@10.2.2)(typescript@5.9.3)(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)):
     dependencies:
-      esbuild: 0.25.9
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
-      postcss: 8.5.34
-      rollup: 4.50.0
-      tinyglobby: 0.2.17
+      '@microsoft/api-extractor': 7.57.2(@types/node@26.6.11)
+      '@rollup/pluginutils': 5.3.0(rollup@4.50.0)
+      '@volar/typescript': 2.4.27(typescript@5.9.3)
+      '@vue/language-core': 2.2.0(typescript@5.9.3)
+      compare-versions: 6.1.1
+      debug: 4.4.3(supports-color@10.2.2)
+      kolorist: 1.8.0
+      local-pkg: 1.1.2
+      magic-string: 0.30.21
+      typescript: 5.9.3
     optionalDependencies:
-      '@types/node': 24.10.4
-      fsevents: 2.3.3
-      jiti: 1.21.0
-      less: 4.2.0
-      lightningcss: 1.33.0
-      sass: 1.69.7
-      sass-embedded: 1.99.0
-      terser: 5.44.0
-      tsx: 4.19.4
-      yaml: 2.9.1
+      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1)
+    transitivePeerDependencies:
+      - '@types/node'
+      - rollup
+      - supports-color
 
   vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0):
     dependencies:
@@ -53351,6 +53276,26 @@ snapshots:
       tsx: 4.19.4
       yaml: 2.9.0
     optional: true
+
+  vite@6.4.6(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1):
+    dependencies:
+      esbuild: 0.25.9
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
+      postcss: 8.5.34
+      rollup: 4.50.0
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 24.10.4
+      fsevents: 2.3.3
+      jiti: 1.21.0
+      less: 4.2.0
+      lightningcss: 1.33.0
+      sass: 2.3.0
+      sass-embedded: 1.99.0
+      terser: 5.44.0
+      tsx: 4.19.4
+      yaml: 2.9.1
 
   vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.26.0)(tsx@4.19.4)(yaml@2.9.0):
     dependencies:
@@ -53389,46 +53334,6 @@ snapshots:
       sass: 1.69.7
       sass-embedded: 1.99.0
       terser: 5.26.0
-      tsx: 4.19.4
-      yaml: 2.9.1
-
-  vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.69.7)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1):
-    dependencies:
-      esbuild: 0.25.9
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
-      postcss: 8.5.34
-      rollup: 4.50.0
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 26.6.11
-      fsevents: 2.3.3
-      jiti: 1.21.0
-      less: 4.2.0
-      lightningcss: 1.33.0
-      sass: 1.69.7
-      sass-embedded: 1.99.0
-      terser: 5.44.0
-      tsx: 4.19.4
-      yaml: 2.9.1
-
-  vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.77.8)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1):
-    dependencies:
-      esbuild: 0.25.9
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
-      postcss: 8.5.34
-      rollup: 4.50.0
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 26.6.11
-      fsevents: 2.3.3
-      jiti: 1.21.0
-      less: 4.2.0
-      lightningcss: 1.33.0
-      sass: 1.77.8
-      sass-embedded: 1.99.0
-      terser: 5.44.0
       tsx: 4.19.4
       yaml: 2.9.1
 
@@ -53472,45 +53377,25 @@ snapshots:
       tsx: 4.19.4
       yaml: 2.9.1
 
-  vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0):
+  vite@6.4.6(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.1):
     dependencies:
-      esbuild: 0.28.2
+      esbuild: 0.25.9
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
-      postcss: 8.5.33
+      postcss: 8.5.34
       rollup: 4.50.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.10.4
+      '@types/node': 26.6.11
       fsevents: 2.3.3
       jiti: 1.21.0
       less: 4.2.0
       lightningcss: 1.33.0
-      sass: 1.92.1
+      sass: 2.3.0
       sass-embedded: 1.99.0
       terser: 5.44.0
       tsx: 4.19.4
-      yaml: 2.9.0
-
-  vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.93.3)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1):
-    dependencies:
-      esbuild: 0.28.2
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
-      postcss: 8.5.33
-      rollup: 4.50.0
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 24.10.4
-      fsevents: 2.3.3
-      jiti: 1.21.0
-      less: 4.2.0
-      lightningcss: 1.33.0
-      sass: 1.93.3
-      sass-embedded: 1.99.0
-      terser: 5.44.0
-      tsx: 4.19.4
-      yaml: 2.8.1
+      yaml: 2.9.1
 
   vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.99.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1):
     dependencies:
@@ -53532,7 +53417,47 @@ snapshots:
       tsx: 4.19.4
       yaml: 2.8.1
 
-  vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@1.92.1)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1):
+  vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1):
+    dependencies:
+      esbuild: 0.28.2
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
+      postcss: 8.5.33
+      rollup: 4.50.0
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 24.10.4
+      fsevents: 2.3.3
+      jiti: 1.21.0
+      less: 4.2.0
+      lightningcss: 1.33.0
+      sass: 2.3.0
+      sass-embedded: 1.99.0
+      terser: 5.44.0
+      tsx: 4.19.4
+      yaml: 2.8.1
+
+  vite@7.3.8(@types/node@24.10.4)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.9.0):
+    dependencies:
+      esbuild: 0.28.2
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
+      postcss: 8.5.33
+      rollup: 4.50.0
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 24.10.4
+      fsevents: 2.3.3
+      jiti: 1.21.0
+      less: 4.2.0
+      lightningcss: 1.33.0
+      sass: 2.3.0
+      sass-embedded: 1.99.0
+      terser: 5.44.0
+      tsx: 4.19.4
+      yaml: 2.9.0
+
+  vite@7.3.8(@types/node@26.6.11)(jiti@1.21.0)(less@4.2.0)(lightningcss@1.33.0)(sass-embedded@1.99.0)(sass@2.3.0)(terser@5.44.0)(tsx@4.19.4)(yaml@2.8.1):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -53546,7 +53471,7 @@ snapshots:
       jiti: 1.21.0
       less: 4.2.0
       lightningcss: 1.33.0
-      sass: 1.92.1
+      sass: 2.3.0
       sass-embedded: 1.99.0
       terser: 5.44.0
       tsx: 4.19.4
