@@ -66,10 +66,10 @@
     "clsx": "2.1.1"
   },
   "devDependencies": {
-    "@testing-library/dom": "10.4.1",
+    "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "6.9.1",
-    "@testing-library/react": "16.3.2",
-    "@testing-library/user-event": "14.6.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
     "@types/jest": "29.5.14",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
@@ -79,12 +79,12 @@
     "jest-environment-jsdom": "29.7.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-vega": "8.0.0",
+    "react-vega": "8.1.0",
     "rollup": "4.23.0",
     "typescript": "5.9.3",
-    "vega": "6.2.0",
+    "vega": "6.5.0",
     "vega-embed": "7.1.0",
-    "vega-lite": "6.4.2"
+    "vega-lite": "6.5.0"
   },
   "peerDependencies": {
     "@babel/runtime": "^7.23.6",

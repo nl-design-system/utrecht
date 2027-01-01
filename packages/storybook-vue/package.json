@@ -26,7 +26,7 @@
     "@storybook/addon-links": "10.6.3",
     "@storybook/mdx2-csf": "1.1.0",
     "@storybook/vue3-vite": "10.6.3",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@utrecht/action-group-css": "workspace:*",
     "@utrecht/alert-dialog-css": "workspace:*",
@@ -81,9 +81,9 @@
     "@utrecht/web-component-library-stencil": "workspace:*",
     "@utrecht/web-component-library-vue": "workspace:*",
     "@vitejs/plugin-vue": "6.0.4",
-    "@vitejs/plugin-vue-jsx": "5.1.4",
-    "@vue/compiler-sfc": "3.5.27",
-    "@vue/tsconfig": "0.8.1",
+    "@vitejs/plugin-vue-jsx": "5.1.8",
+    "@vue/compiler-sfc": "3.5.48",
+    "@vue/tsconfig": "0.9.1",
     "eslint-plugin-storybook": "10.6.3",
     "http-server": "14.1.1",
     "react": "19.3.1",
@@ -93,8 +93,8 @@
     "storybook-addon-pseudo-states": "10.6.3",
     "typescript": "5.9.3",
     "vite": "7.1.12",
-    "vue": "3.5.27",
-    "vue-tsc": "3.0.10"
+    "vue": "3.5.48",
+    "vue-tsc": "3.4.5"
   },
   "scripts": {
     "build": "storybook build --output-dir dist/ --config-dir config/ --quiet",
